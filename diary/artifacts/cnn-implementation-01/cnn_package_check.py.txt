@@ -1,0 +1,77 @@
+"""Verify an extracted separate CNN distribution with no Python in child PATH."""
+import hashlib
+import json
+import os
+import subprocess
+import sys
+import zipfile
+from pathlib import Path
+
+repo = Path(sys.argv[1])
+root = repo / 'benchmark_results/cnn-implementation-2026-10-22'
+archive = repo / 'dist/cnn-package-2026-10-22/HardwareBenchmark-Windows-x64.zip'
+extracted = root / 'extracted distribution'
+if not extracted.exists():
+    extracted.mkdir()
+    with zipfile.ZipFile(archive) as bundle:
+        bundle.extractall(extracted)
+app = extracted / 'HardwareBenchmark'
+exe = app / 'HardwareBenchmarkCLI.exe'
+cwd = root / 'unrelated working directory'
+cwd.mkdir(exist_ok=True)
+env = {k:v for k,v in os.environ.items() if k not in ('PYTHONPATH','PYTHONHOME','VIRTUAL_ENV')}
+windows = os.environ['SYSTEMROOT']
+env['PATH'] = str(Path(windows) / 'System32') + os.pathsep + windows
+results = []
+def run(name, args, expected=0):
+    result = subprocess.run([str(exe), *map(str,args)], cwd=cwd, env=env, capture_output=True, text=True, timeout=180)
+    (root / (name + '-stdout.txt')).write_text(result.stdout, encoding='utf-8')
+    (root / (name + '-stderr.txt')).write_text(result.stderr, encoding='utf-8')
+    results.append({'name':name,'arguments':list(map(str,args)),'exit':result.returncode,'expected':expected})
+    (root / 'package-commands.json').write_text(json.dumps(results,indent=2),encoding='utf-8')
+    assert result.returncode == expected, (name,result.returncode,result.stderr,result.stdout[:1000])
+    print(name, result.returncode, flush=True)
+    return result
+
+profile = root / 'profile with spaces.json'
+run('packaged-list',['cnn-profile','list'])
+preview = run('packaged-preview',['cnn-experiment','preview',profile])
+run('packaged-six-trials',['cnn-experiment','run',profile,'--output',root/'packaged six trials'])
+summary = json.loads((root/'packaged six trials/reports/summary.json').read_text())
+assert summary['coverage']['ok'] == 6
+assert all(t['observations']['quality_pass'] for t in summary['trials'])
+run('packaged-reopen',['cnn-experiment','export',root/'packaged six trials/evidence','--output',root/'packaged reopened'])
+for filename in ['summary.json','report.md','report.html']:
+    assert (root/'packaged six trials/reports'/filename).read_bytes() == (root/'packaged reopened'/filename).read_bytes()
+run('packaged-collision',['cnn-experiment','run',profile,'--output',root/'packaged six trials'],2)
+invalid = root/'invalid profile.json'
+invalid.write_text('{"format":"unsupported"}')
+run('packaged-invalid',['cnn-profile','validate',invalid],2)
+run('packaged-default-cpu',['--output-dir',root/'packaged default cpu'])
+run('packaged-default-rf',['compare-rf','--output-dir',root/'packaged default rf','--host-label','development-machine','--source-revision','cnn-package-acceptance'])
+
+# Exercise the GUI executable's worker route without claiming visible GUI acceptance.
+from hardware_benchmark.experiments.torch_cnn_profiles import load_profile, resolve
+from hardware_benchmark.experiments.torch_execution import prepare, outcomes
+plan = resolve(load_profile(profile))
+folder = root/'packaged GUI worker'
+prepare(plan,folder)
+gui = subprocess.run([str(app/'HardwareBenchmark.exe'),'--torch-cnn-worker',str(folder)],cwd=cwd,env=env,timeout=180)
+assert gui.returncode == 0
+assert all(t['status']=='ok' for t in outcomes(folder))
+before = hashlib.sha256(profile.read_bytes()).hexdigest()
+replacement = root/'replacement extraction'
+replacement.mkdir()
+with zipfile.ZipFile(archive) as bundle:
+    bundle.extractall(replacement)
+assert hashlib.sha256(profile.read_bytes()).hexdigest() == before
+assert (root/'packaged six trials/evidence/session.json').exists()
+report = {'archive_sha256':hashlib.sha256(archive.read_bytes()).hexdigest(),'archive_bytes':archive.stat().st_size,
+    'extracted_bytes':sum(p.stat().st_size for p in app.rglob('*') if p.is_file()),
+    'source_plan_equivalent':json.loads(preview.stdout)==plan.wire(),
+    'six_trials_quality_pass':True,'offline_exports_identical':True,'gui_executable_worker_exit':gui.returncode,
+    'replacement_preserved_external_profile_and_evidence':True,'external_python_in_path':False,
+    'launch_cwd':str(cwd),'commands':results,
+    'limits':'Development host only; GUI worker is not visible-window acceptance; no accelerator or clean-machine/platform claim.'}
+(root/'package-acceptance.json').write_text(json.dumps(report,indent=2),encoding='utf-8')
+print(json.dumps(report,indent=2))

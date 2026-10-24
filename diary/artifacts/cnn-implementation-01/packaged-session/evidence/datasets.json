@@ -1,0 +1,11 @@
+{
+  "hashes": {
+    "train_images": "75f4a1b94afb1ba2a6eebcbbb02405f0b89b19eff920df8890db294bf28e9bba",
+    "train_labels": "b93e3fe0fed2c0c1ea77a6a28fb2bbe3247454e53e5b319f2b0e6cefc0096679",
+    "held_images": "2a5922971551190c6f65fd61ba325567db4b10efac5f7e82ad76a4306bb67f2b",
+    "held_labels": "b60cb39ec0697f337c45388eee57b7105f036f45c1771f9cbb7dff0484504032",
+    "prefix_128_images": "e5b10cd37a3ea92a8c8ad11066c0a61517086972d941ed7e1303754b5282ca25",
+    "prefix_128_labels": "b60cb39ec0697f337c45388eee57b7105f036f45c1771f9cbb7dff0484504032"
+  },
+  "preparation_seconds": 0.0281239
+}

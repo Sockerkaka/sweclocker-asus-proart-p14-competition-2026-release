@@ -1,0 +1,2 @@
+Checked 162 local documentation links/anchors in affected Markdown files.
+

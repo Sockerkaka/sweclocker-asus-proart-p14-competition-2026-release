@@ -1,0 +1,6 @@
+$ C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\.venv\Scripts\python.exe -m hardware_benchmark --rows 16 --columns 16 --seed 42 --output-dir C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\diary\artifacts\cnn-experiment-01\legacy-cpu
+Benchmark status: ok
+Mean workload time: 0.000002400 seconds
+Result saved to: C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\diary\artifacts\cnn-experiment-01\legacy-cpu\cpu-baseline-2026-10-19_22-21-20-465416Z-76ce9bb5-eaf5-42e3-8bd6-d0d77a8fe6d8.json
+
+exit_code=0

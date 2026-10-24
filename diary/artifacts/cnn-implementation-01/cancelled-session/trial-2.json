@@ -1,0 +1,12 @@
+{
+  "format": "torch-cnn-trial-1",
+  "slot": {
+    "expected_steps": 400,
+    "ordinal": 1,
+    "size": 128,
+    "trial_id": "size-128-trial-1"
+  },
+  "status": "not_run",
+  "reason": "Earlier cancellation or failure",
+  "observations": {}
+}

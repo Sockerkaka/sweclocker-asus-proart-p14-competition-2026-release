@@ -1,0 +1,17 @@
+{
+  "format": "rf_experiment_session",
+  "version": "1.0",
+  "session_id": "1b40173b-66d9-4068-ac2b-377dbb8d0db9",
+  "created_at": "2026-10-20T18:48:12.214018+00:00",
+  "plan_file_sha256": "c7ed115af159e049bb035b22b5b6906be5bf7b845da8f99a06a60280655c24c6",
+  "host_label": "development-host",
+  "source_revision": "source-install-0.1.0; desktop-progress-v1; exact Python source hashes recorded",
+  "attempts": [
+    "fd517a42-abae-469b-b487-e24d92b01653",
+    "9011e49f-add4-4747-b1bb-970826d8f2eb",
+    "de0ebe1e-240b-4cf0-a30b-0f34c2deea73",
+    "ac325381-c490-495b-a5ec-df0bcdbe5e95",
+    "f3295d7a-c028-4ba1-969c-a1089db459d1",
+    "dbde776c-3489-462a-9a17-7eb1ae854ff2"
+  ]
+}

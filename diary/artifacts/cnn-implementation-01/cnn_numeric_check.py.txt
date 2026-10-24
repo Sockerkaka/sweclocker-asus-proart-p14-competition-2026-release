@@ -1,0 +1,56 @@
+"""Bounded native gradient and instrumentation observations, not speed assertions."""
+import json
+import sys
+import time
+from pathlib import Path
+import numpy as np
+from hardware_benchmark.benchmarks.torch_runtime import load, array
+from hardware_benchmark.benchmarks.torch_training import fresh, train_trial
+from hardware_benchmark.datasets.torch_cnn import generate
+from hardware_benchmark.experiments.torch_execution import atomic
+
+root = Path(sys.argv[1])
+runtime = load()
+x, y = generate(42, 0, 128)
+xe, ye = generate(42, 3, 128)
+m, opt = fresh(runtime, 43, 0)
+tx, ty = runtime.from_numpy(x[:32].copy()), runtime.from_numpy(y[:32].copy())
+loss = runtime.nn.CrossEntropyLoss()
+opt.zero_grad(set_to_none=True)
+loss(m(tx), ty).backward()
+errors = []
+for parameter in m.parameters():
+    original = array(parameter).copy()
+    analytical = array(parameter.grad).copy()
+    numerical = np.zeros_like(original)
+    for index in np.ndindex(original.shape):
+        plus, minus = original.copy(), original.copy()
+        plus[index] += .001
+        minus[index] -= .001
+        with runtime.no_grad():
+            parameter.copy_(runtime.from_numpy(plus))
+            a = loss(m(tx), ty).item()
+            parameter.copy_(runtime.from_numpy(minus))
+            b = loss(m(tx), ty).item()
+            parameter.copy_(runtime.from_numpy(original))
+        numerical[index] = (a-b)/.002
+    errors.extend(np.abs(analytical - numerical).ravel().tolist())
+assert max(errors) < .001, max(errors)
+
+def no_checkpoint(value):
+    pass
+def persist(value):
+    atomic(value, root / 'instrumentation-checkpoint.json')
+observations = {}
+for label, callback in [('memory_only', no_checkpoint), ('durable_checkpoint', persist)]:
+    start = time.perf_counter()
+    result = train_trial(runtime, x, y, xe, ye, 43, 0, lambda: False, callback)
+    observations[label] = {'total_wall_seconds': time.perf_counter()-start,
+        'epoch_sum_seconds': sum(e['seconds'] for e in result['epochs']),
+        'training_wall_seconds': result['stage_seconds']['training_wall_seconds'],
+        'final_parameters': result['final_parameters'], 'quality_pass': result['quality_pass']}
+assert observations['memory_only']['final_parameters'] == observations['durable_checkpoint']['final_parameters']
+report = {'finite_difference_parameters': len(errors), 'maximum_absolute_gradient_error': max(errors),
+    'observations': observations, 'interpretation': 'Single ordered pair on a development machine with concurrent package build; no causal overhead estimate, correction, speed assertion or hard bound. Durable checkpoint cost appears in stage wall time, not epoch sum.'}
+(root / 'numeric-instrumentation.json').write_text(json.dumps(report, indent=2), encoding='utf-8')
+print(json.dumps(report, indent=2))

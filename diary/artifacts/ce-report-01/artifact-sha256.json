@@ -1,0 +1,20 @@
+{
+  "acceptance.json": "dd5ddad6ae1cb415733111e8cc8543f008af158b99d71958a4451dff76f16c17",
+  "checks.json": "12aef81d1f1f6f6206b01878b1a6fb2af7d2739f664c2e313618bdb130867f91",
+  "diff.log": "edab55c82678d1ad4906bb12259e193e86cea5d71bba14186e11ec995463c36d",
+  "documentation-checks.json": "0877bb78f53c7cef7cf6ccac18dcde1483a0a2dace6cd9abf9a8f08e35ac1649",
+  "example/report.html": "7bdb1647ac21d939f89ea3d3f3a8b321cbb3999883f64d3c18233eac0ac9077d",
+  "example/report.md": "d109cbc1a6af68fe49f9139958f975a1d2bf21e312a20ecfda1357ddf0820579",
+  "example/summary.json": "0ebbee20df4716e106db7fb85a2b2ca2a8c8793c6a74ababd56e1ff2ae6bd0f7",
+  "example-final/report.html": "158b64a4d73059e3ec09d73b03ce0c81428e38fd1b004ac1b58c6b19506d0633",
+  "example-final/report.md": "c8dd8fc7c9ce7a2e7cc47c583cfb106f2bb8235b24cc08050a25d1efbcd47cdb",
+  "example-final/summary.json": "0ebbee20df4716e106db7fb85a2b2ca2a8c8793c6a74ababd56e1ff2ae6bd0f7",
+  "format.log": "3f4bc01295722e49a865b0199cc73320a50730efffc2d8bcaf1597047012ac4c",
+  "offline-example.json": "d380ce977e828a2e2c4d7a10102ce0645ffed386c8f789ef1442e6b12dd34392",
+  "pyright.log": "c584b21ee012de391dc2799d5455db619d3fefbb192ab07ea4ba83fb0d704c14",
+  "pytest.log": "c3667b8b58317899eca0f5657c95b03f739d16184330e0a3dc326468f8bcb4c3",
+  "ruff.log": "a4443afdcfb6d7363adb285762515ccf7cf50473b1a05c20c1a50f6bed4d26b0",
+  "static-chart-1.png": "84ae3c154f9022f0a936ca6679895b7f36e05de51e919c9f3154cee65500fa67",
+  "static-chart-2.png": "3e77a396d91c6320dd07b4bbfd1ff0527e508494bdd8375e36953ca403d0964d",
+  "static-chart-3.png": "ebea7c3767f263a13f12f0dadff9ab087b84248692b8a146c518c25ef32eff47"
+}

@@ -1,0 +1,57 @@
+"""Bounded native integration verification, executed only in qualification environment."""
+import json
+import sys
+import time
+from pathlib import Path
+
+from hardware_benchmark.experiments.torch_cnn_profiles import load_profile, resolve
+from hardware_benchmark.experiments.torch_execution import TorchCnnSupervisor, outcomes
+from hardware_benchmark.reports.torch_report import summarize
+from hardware_benchmark.desktop.torch_controller import TorchController
+
+root = Path(sys.argv[1])
+plan = resolve(load_profile(root / 'profile with spaces.json'))
+summary = summarize(root / 'native verified/evidence')
+assert summary['coverage']['ok'] == 6
+trials = summary['trials']
+assert all(t['observations']['quality_pass'] for t in trials)
+assert len({tuple(t['observations']['initial_parameters']) for t in trials}) == 3
+assert trials[0]['observations']['initial_parameters'] == trials[1]['observations']['initial_parameters']
+for trial in trials:
+    obs = trial['observations']
+    assert obs['completed_steps'] == trial['slot']['expected_steps']
+    assert len(obs['epochs']) == 100 and len(obs['prediction_seconds']) == 5
+    assert obs['initial_parameters'] != obs['final_parameters']
+
+records = {'completed': summary['coverage'], 'quality': [t['observations']['final_held_out_quality'] for t in trials]}
+for name, forced in [('cancelled native', False), ('forced native', True)]:
+    supervisor = TorchCnnSupervisor()
+    supervisor.start(plan, root / name)
+    deadline = time.monotonic() + 60
+    while not (root / name / 'checkpoint-0.json').exists() and supervisor.poll() is None:
+        assert time.monotonic() < deadline, 'worker did not start in test watchdog'
+        time.sleep(.02)
+    if forced:
+        supervisor.stop_now()
+    else:
+        supervisor.cancel()
+        while supervisor.poll() is None:
+            assert time.monotonic() < deadline
+            time.sleep(.05)
+    rows = outcomes(root / name)
+    assert rows[0]['status'] in ('cancelled', 'interrupted')
+    assert all(t['status'] == 'not_run' for t in rows[1:])
+    records[name] = [t['status'] for t in rows]
+
+controller = TorchController()
+path = controller.start_cnn(root, plan)
+deadline = time.monotonic() + 120
+while controller.active:
+    controller.poll()
+    assert time.monotonic() < deadline
+    time.sleep(.1)
+assert controller.outcome['status'] == 'completed', controller.outcome
+assert json.loads((path / 'request.json').read_text()) == plan.wire()
+records['desktop_shared_controller'] = {'path': str(path), 'outcome': controller.outcome, 'equivalent_plan': True}
+(root / 'native-integration.json').write_text(json.dumps(records, indent=2), encoding='utf-8')
+print(json.dumps(records, indent=2))

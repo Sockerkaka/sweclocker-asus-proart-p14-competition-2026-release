@@ -1,0 +1,4495 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Synthetic CPU CNN report</title><style>body{font:16px system-ui;max-width:1050px;margin:2em auto;padding:1em}pre{white-space:pre-wrap;overflow-wrap:anywhere}meter{width:40%}summary{cursor:pointer}button{padding:.6em}</style><h1>Synthetic CPU CNN report</h1><p>Individual training observations (seconds). Missing outcomes have no bar.</p><div>size-128-trial-0: 0.654761 seconds <meter min="0" max="1.2428709" value="0.6547606" aria-label="size-128-trial-0 training seconds"></meter></div><div>size-256-trial-0: 1.181907 seconds <meter min="0" max="1.2428709" value="1.1819066" aria-label="size-256-trial-0 training seconds"></meter></div><div>size-128-trial-1: 0.624174 seconds <meter min="0" max="1.2428709" value="0.6241744" aria-label="size-128-trial-1 training seconds"></meter></div><div>size-256-trial-1: 1.158647 seconds <meter min="0" max="1.2428709" value="1.1586472" aria-label="size-256-trial-1 training seconds"></meter></div><div>size-128-trial-2: 0.614769 seconds <meter min="0" max="1.2428709" value="0.6147688" aria-label="size-128-trial-2 training seconds"></meter></div><div>size-256-trial-2: 1.242871 seconds <meter min="0" max="1.2428709" value="1.2428709" aria-label="size-256-trial-2 training seconds"></meter></div><details open><summary>Readable report and trial outcomes</summary><pre># Synthetic CPU CNN experiment
+
+How does training size affect this synthetic CPU CNN?
+
+Controlled synthetic classification; not evidence of real-world image-model performance.
+
+Varied: training image count. Fixed: 16×16 images, 50 parameters, float32 CPU, SGD 0.1, 100 epochs, batch 32.
+Trials reset models/optimizers; training data are shared. Epochs and five prediction samples are not independent trials.
+Training seconds sum epoch loops; stage wall time also includes checks/checkpoints. Prediction times exclude quality evaluation.
+
+| Trial | Status | Training seconds | Prediction median seconds | Held-out accuracy | Quality |
+| --- | --- | ---: | ---: | ---: | --- |
+| size-128-trial-0 | ok | 0.654761 | 0.000567 | 0.9844 | passed |
+| size-256-trial-0 | ok | 1.181907 | 0.000789 | 1.0000 | passed |
+| size-128-trial-1 | ok | 0.624174 | 0.000818 | 1.0000 | passed |
+| size-256-trial-1 | ok | 1.158647 | 0.000624 | 1.0000 | passed |
+| size-128-trial-2 | ok | 0.614769 | 0.000637 | 1.0000 | passed |
+| size-256-trial-2 | ok | 1.242871 | 0.000657 | 1.0000 | passed |
+
+## Summary populations
+
+Each statistic summarizes the listed successful trial IDs within one size. Sample SD uses n−1 and is absent for n&lt;2. Failed/incomplete trials are excluded with outcomes retained. Low-quality finite trials remain included.
+
+```json
+[
+  {
+    &quot;training_size&quot;: 128,
+    &quot;training_seconds&quot;: {
+      &quot;trial_ids&quot;: [
+        &quot;size-128-trial-0&quot;,
+        &quot;size-128-trial-1&quot;,
+        &quot;size-128-trial-2&quot;
+      ],
+      &quot;n&quot;: 3,
+      &quot;mean&quot;: 0.6312346,
+      &quot;median&quot;: 0.6241744,
+      &quot;min&quot;: 0.6147688,
+      &quot;max&quot;: 0.6547606,
+      &quot;sample_sd&quot;: 0.02090982627474462
+    },
+    &quot;prediction_trial_median_seconds&quot;: {
+      &quot;trial_ids&quot;: [
+        &quot;size-128-trial-0&quot;,
+        &quot;size-128-trial-1&quot;,
+        &quot;size-128-trial-2&quot;
+      ],
+      &quot;n&quot;: 3,
+      &quot;mean&quot;: 0.0006741666666666667,
+      &quot;median&quot;: 0.0006373,
+      &quot;min&quot;: 0.0005673,
+      &quot;max&quot;: 0.0008179,
+      &quot;sample_sd&quot;: 0.0001293037251332433
+    },
+    &quot;held_out_accuracy&quot;: {
+      &quot;trial_ids&quot;: [
+        &quot;size-128-trial-0&quot;,
+        &quot;size-128-trial-1&quot;,
+        &quot;size-128-trial-2&quot;
+      ],
+      &quot;n&quot;: 3,
+      &quot;mean&quot;: 0.9947916666666666,
+      &quot;median&quot;: 1.0,
+      &quot;min&quot;: 0.984375,
+      &quot;max&quot;: 1.0,
+      &quot;sample_sd&quot;: 0.009021097956087902
+    },
+    &quot;held_out_loss&quot;: {
+      &quot;trial_ids&quot;: [
+        &quot;size-128-trial-0&quot;,
+        &quot;size-128-trial-1&quot;,
+        &quot;size-128-trial-2&quot;
+      ],
+      &quot;n&quot;: 3,
+      &quot;mean&quot;: 0.5485820472240448,
+      &quot;median&quot;: 0.5189265012741089,
+      &quot;min&quot;: 0.4900100529193878,
+      &quot;max&quot;: 0.6368095874786377,
+      &quot;sample_sd&quot;: 0.07776319432028671
+    }
+  },
+  {
+    &quot;training_size&quot;: 256,
+    &quot;training_seconds&quot;: {
+      &quot;trial_ids&quot;: [
+        &quot;size-256-trial-0&quot;,
+        &quot;size-256-trial-1&quot;,
+        &quot;size-256-trial-2&quot;
+      ],
+      &quot;n&quot;: 3,
+      &quot;mean&quot;: 1.1944749000000001,
+      &quot;median&quot;: 1.1819066,
+      &quot;min&quot;: 1.1586472,
+      &quot;max&quot;: 1.2428709,
+      &quot;sample_sd&quot;: 0.043495741562709286
+    },
+    &quot;prediction_trial_median_seconds&quot;: {
+      &quot;trial_ids&quot;: [
+        &quot;size-256-trial-0&quot;,
+        &quot;size-256-trial-1&quot;,
+        &quot;size-256-trial-2&quot;
+      ],
+      &quot;n&quot;: 3,
+      &quot;mean&quot;: 0.0006899666666666666,
+      &quot;median&quot;: 0.0006575,
+      &quot;min&quot;: 0.0006238,
+      &quot;max&quot;: 0.0007886,
+      &quot;sample_sd&quot;: 8.706505230764714e-05
+    },
+    &quot;held_out_accuracy&quot;: {
+      &quot;trial_ids&quot;: [
+        &quot;size-256-trial-0&quot;,
+        &quot;size-256-trial-1&quot;,
+        &quot;size-256-trial-2&quot;
+      ],
+      &quot;n&quot;: 3,
+      &quot;mean&quot;: 1.0,
+      &quot;median&quot;: 1.0,
+      &quot;min&quot;: 1.0,
+      &quot;max&quot;: 1.0,
+      &quot;sample_sd&quot;: 0.0
+    },
+    &quot;held_out_loss&quot;: {
+      &quot;trial_ids&quot;: [
+        &quot;size-256-trial-0&quot;,
+        &quot;size-256-trial-1&quot;,
+        &quot;size-256-trial-2&quot;
+      ],
+      &quot;n&quot;: 3,
+      &quot;mean&quot;: 0.19725645581881204,
+      &quot;median&quot;: 0.16418324410915375,
+      &quot;min&quot;: 0.15811647474765778,
+      &quot;max&quot;: 0.26946964859962463,
+      &quot;sample_sd&quot;: 0.06261198233022572
+    }
+  }
+]
+```
+
+Requested runtime threads are not a limit on all OS/library threads. Host architecture, runtime, background load and emulation can affect results. No cross-workload score or ranking is computed.
+</pre></details><details><summary>Exact configuration, context, epoch observations and raw samples</summary><pre>{
+  &quot;format&quot;: &quot;torch-cnn-summary-1&quot;,
+  &quot;plan&quot;: {
+    &quot;format&quot;: &quot;torch-cnn-plan-1&quot;,
+    &quot;identity&quot;: &quot;34d9da4f04e92fe03a17bfb8466a4e5fd6e4d5c28f11648f566cc53e6345eb73&quot;,
+    &quot;profile&quot;: {
+      &quot;dataset_seed&quot;: 42,
+      &quot;format&quot;: &quot;torch-cnn-profile-1&quot;,
+      &quot;model_seed&quot;: 43,
+      &quot;question&quot;: &quot;How does training size affect this synthetic CPU CNN?&quot;,
+      &quot;training_sizes&quot;: [
+        128,
+        256
+      ],
+      &quot;trials_per_case&quot;: 3
+    },
+    &quot;recipe&quot;: {
+      &quot;batch_size&quot;: 32,
+      &quot;dataset&quot;: &quot;synthetic-lines-f32-2&quot;,
+      &quot;deterministic_algorithms&quot;: true,
+      &quot;device&quot;: &quot;cpu&quot;,
+      &quot;dtype&quot;: &quot;float32&quot;,
+      &quot;epochs&quot;: 100,
+      &quot;filters&quot;: 4,
+      &quot;held_out_size&quot;: 128,
+      &quot;held_out_split&quot;: 3,
+      &quot;interop_threads&quot;: 1,
+      &quot;intraop_threads&quot;: 1,
+      &quot;kernel&quot;: 3,
+      &quot;learning_rate&quot;: 0.1,
+      &quot;momentum&quot;: 0,
+      &quot;numpy&quot;: &quot;2.5.4&quot;,
+      &quot;optimizer&quot;: &quot;SGD&quot;,
+      &quot;parameters&quot;: 50,
+      &quot;prediction_samples&quot;: 5,
+      &quot;prediction_warmups&quot;: 1,
+      &quot;runtime&quot;: &quot;torch==2.14.1+cpu&quot;,
+      &quot;shape&quot;: [
+        1,
+        16,
+        16
+      ],
+      &quot;timing&quot;: &quot;epoch-loop-sum-v1&quot;,
+      &quot;training_split&quot;: 0,
+      &quot;warmup_steps&quot;: 1,
+      &quot;weight_decay&quot;: 0,
+      &quot;workload&quot;: &quot;torch-tiny-lines-sgd-cpu-2&quot;
+    },
+    &quot;slots&quot;: [
+      {
+        &quot;expected_steps&quot;: 400,
+        &quot;ordinal&quot;: 0,
+        &quot;size&quot;: 128,
+        &quot;trial_id&quot;: &quot;size-128-trial-0&quot;
+      },
+      {
+        &quot;expected_steps&quot;: 800,
+        &quot;ordinal&quot;: 0,
+        &quot;size&quot;: 256,
+        &quot;trial_id&quot;: &quot;size-256-trial-0&quot;
+      },
+      {
+        &quot;expected_steps&quot;: 400,
+        &quot;ordinal&quot;: 1,
+        &quot;size&quot;: 128,
+        &quot;trial_id&quot;: &quot;size-128-trial-1&quot;
+      },
+      {
+        &quot;expected_steps&quot;: 800,
+        &quot;ordinal&quot;: 1,
+        &quot;size&quot;: 256,
+        &quot;trial_id&quot;: &quot;size-256-trial-1&quot;
+      },
+      {
+        &quot;expected_steps&quot;: 400,
+        &quot;ordinal&quot;: 2,
+        &quot;size&quot;: 128,
+        &quot;trial_id&quot;: &quot;size-128-trial-2&quot;
+      },
+      {
+        &quot;expected_steps&quot;: 800,
+        &quot;ordinal&quot;: 2,
+        &quot;size&quot;: 256,
+        &quot;trial_id&quot;: &quot;size-256-trial-2&quot;
+      }
+    ],
+    &quot;source_profile&quot;: &quot;{\&quot;dataset_seed\&quot;:42,\&quot;format\&quot;:\&quot;torch-cnn-profile-1\&quot;,\&quot;model_seed\&quot;:43,\&quot;question\&quot;:\&quot;How does training size affect this synthetic CPU CNN?\&quot;,\&quot;training_sizes\&quot;:[128,256],\&quot;trials_per_case\&quot;:3}\r\n&quot;,
+    &quot;source_sha256&quot;: &quot;ad954e7d112ed2035fd0d1118fa5619788f15f2db0012f29ef4f16ec7b1a13a7&quot;
+  },
+  &quot;coverage&quot;: {
+    &quot;cancelled&quot;: 0,
+    &quot;error&quot;: 0,
+    &quot;interrupted&quot;: 0,
+    &quot;invalid_result&quot;: 0,
+    &quot;not_run&quot;: 0,
+    &quot;ok&quot;: 6,
+    &quot;unavailable&quot;: 0,
+    &quot;unsupported&quot;: 0
+  },
+  &quot;trials&quot;: [
+    {
+      &quot;format&quot;: &quot;torch-cnn-trial-1&quot;,
+      &quot;slot&quot;: {
+        &quot;expected_steps&quot;: 400,
+        &quot;ordinal&quot;: 0,
+        &quot;size&quot;: 128,
+        &quot;trial_id&quot;: &quot;size-128-trial-0&quot;
+      },
+      &quot;status&quot;: &quot;ok&quot;,
+      &quot;reason&quot;: null,
+      &quot;observations&quot;: {
+        &quot;epochs&quot;: [
+          {
+            &quot;epoch&quot;: 0,
+            &quot;seconds&quot;: 0.0124946,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 1,
+            &quot;seconds&quot;: 0.0079225,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 2,
+            &quot;seconds&quot;: 0.0068307,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 3,
+            &quot;seconds&quot;: 0.0068867,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 4,
+            &quot;seconds&quot;: 0.0091456,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 5,
+            &quot;seconds&quot;: 0.0100852,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 6,
+            &quot;seconds&quot;: 0.0077542,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 7,
+            &quot;seconds&quot;: 0.0057995,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 8,
+            &quot;seconds&quot;: 0.006591,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 9,
+            &quot;seconds&quot;: 0.0081415,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 10,
+            &quot;seconds&quot;: 0.0057728,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 11,
+            &quot;seconds&quot;: 0.0054599,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 12,
+            &quot;seconds&quot;: 0.0078595,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 13,
+            &quot;seconds&quot;: 0.0057564,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 14,
+            &quot;seconds&quot;: 0.0063904,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 15,
+            &quot;seconds&quot;: 0.0082215,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 16,
+            &quot;seconds&quot;: 0.0061149,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 17,
+            &quot;seconds&quot;: 0.0059205,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 18,
+            &quot;seconds&quot;: 0.005127,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 19,
+            &quot;seconds&quot;: 0.0049598,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 20,
+            &quot;seconds&quot;: 0.0052618,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 21,
+            &quot;seconds&quot;: 0.0063634,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 22,
+            &quot;seconds&quot;: 0.0046954,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 23,
+            &quot;seconds&quot;: 0.0067701,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 24,
+            &quot;seconds&quot;: 0.0050294,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 25,
+            &quot;seconds&quot;: 0.0075085,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 26,
+            &quot;seconds&quot;: 0.0049354,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 27,
+            &quot;seconds&quot;: 0.0057481,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 28,
+            &quot;seconds&quot;: 0.0065061,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 29,
+            &quot;seconds&quot;: 0.0065685,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 30,
+            &quot;seconds&quot;: 0.0045661,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 31,
+            &quot;seconds&quot;: 0.0053535,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 32,
+            &quot;seconds&quot;: 0.0046346,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 33,
+            &quot;seconds&quot;: 0.0058773,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 34,
+            &quot;seconds&quot;: 0.0053696,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 35,
+            &quot;seconds&quot;: 0.0049911,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 36,
+            &quot;seconds&quot;: 0.0083645,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 37,
+            &quot;seconds&quot;: 0.0053087,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 38,
+            &quot;seconds&quot;: 0.0047567,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 39,
+            &quot;seconds&quot;: 0.0061898,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 40,
+            &quot;seconds&quot;: 0.0078586,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 41,
+            &quot;seconds&quot;: 0.0154972,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 42,
+            &quot;seconds&quot;: 0.0161655,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 43,
+            &quot;seconds&quot;: 0.0249362,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 44,
+            &quot;seconds&quot;: 0.0067099,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 45,
+            &quot;seconds&quot;: 0.0076333,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 46,
+            &quot;seconds&quot;: 0.0068027,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 47,
+            &quot;seconds&quot;: 0.0057843,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 48,
+            &quot;seconds&quot;: 0.0066027,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 49,
+            &quot;seconds&quot;: 0.0082492,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 50,
+            &quot;seconds&quot;: 0.0064655,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 51,
+            &quot;seconds&quot;: 0.0082473,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 52,
+            &quot;seconds&quot;: 0.0069093,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 53,
+            &quot;seconds&quot;: 0.0051453,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 54,
+            &quot;seconds&quot;: 0.0069713,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 55,
+            &quot;seconds&quot;: 0.0064565,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 56,
+            &quot;seconds&quot;: 0.0051987,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 57,
+            &quot;seconds&quot;: 0.0063406,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 58,
+            &quot;seconds&quot;: 0.0050896,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 59,
+            &quot;seconds&quot;: 0.0058688,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 60,
+            &quot;seconds&quot;: 0.0049952,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 61,
+            &quot;seconds&quot;: 0.0047625,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 62,
+            &quot;seconds&quot;: 0.0053336,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 63,
+            &quot;seconds&quot;: 0.0046507,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 64,
+            &quot;seconds&quot;: 0.0049477,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 65,
+            &quot;seconds&quot;: 0.0045244,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 66,
+            &quot;seconds&quot;: 0.0050439,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 67,
+            &quot;seconds&quot;: 0.0049402,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 68,
+            &quot;seconds&quot;: 0.0054388,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 69,
+            &quot;seconds&quot;: 0.0054155,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 70,
+            &quot;seconds&quot;: 0.0052654,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 71,
+            &quot;seconds&quot;: 0.0052444,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 72,
+            &quot;seconds&quot;: 0.0048041,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 73,
+            &quot;seconds&quot;: 0.0049405,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 74,
+            &quot;seconds&quot;: 0.0058846,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 75,
+            &quot;seconds&quot;: 0.0049614,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 76,
+            &quot;seconds&quot;: 0.0045385,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 77,
+            &quot;seconds&quot;: 0.0053331,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 78,
+            &quot;seconds&quot;: 0.0052573,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 79,
+            &quot;seconds&quot;: 0.0069482,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 80,
+            &quot;seconds&quot;: 0.0053497,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 81,
+            &quot;seconds&quot;: 0.0055667,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 82,
+            &quot;seconds&quot;: 0.0048968,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 83,
+            &quot;seconds&quot;: 0.0059211,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 84,
+            &quot;seconds&quot;: 0.0078004,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 85,
+            &quot;seconds&quot;: 0.0065329,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 86,
+            &quot;seconds&quot;: 0.0044388,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 87,
+            &quot;seconds&quot;: 0.0074522,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 88,
+            &quot;seconds&quot;: 0.0056422,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 89,
+            &quot;seconds&quot;: 0.0059864,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 90,
+            &quot;seconds&quot;: 0.0075401,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 91,
+            &quot;seconds&quot;: 0.0103165,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 92,
+            &quot;seconds&quot;: 0.0062096,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 93,
+            &quot;seconds&quot;: 0.0062319,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 94,
+            &quot;seconds&quot;: 0.0047512,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 95,
+            &quot;seconds&quot;: 0.0053949,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 96,
+            &quot;seconds&quot;: 0.0052811,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 97,
+            &quot;seconds&quot;: 0.0056127,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 98,
+            &quot;seconds&quot;: 0.0072955,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 99,
+            &quot;seconds&quot;: 0.0063446,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          }
+        ],
+        &quot;completed_steps&quot;: 400,
+        &quot;initial_parameters&quot;: [
+          &quot;ba05d6ae017abeb1545bc4b480b70f943f0edb4a12828c621f6437ac04957e1b&quot;,
+          &quot;e286f1cf5870c779cbc68906685a2366863c39c83d1c8902b2d10021a667d443&quot;,
+          &quot;a87918943583c8a3e438bbb1f625e83e60831a11157f17f141c735fc248c8f41&quot;,
+          &quot;14e2f4526e289c6c0c5985adc6c78e47fe384041445d01f35df62ef96637db8c&quot;
+        ],
+        &quot;initial_training_quality&quot;: {
+          &quot;loss&quot;: 0.702807605266571,
+          &quot;accuracy&quot;: 0.53125
+        },
+        &quot;initial_held_out_quality&quot;: {
+          &quot;loss&quot;: 0.7023041248321533,
+          &quot;accuracy&quot;: 0.53125
+        },
+        &quot;stage_seconds&quot;: {
+          &quot;tensor_copy_seconds&quot;: 0.019371,
+          &quot;warmup_seconds&quot;: 0.0429636,
+          &quot;initialization_seconds&quot;: 0.0046206,
+          &quot;initial_quality_seconds&quot;: 0.0069091,
+          &quot;training_wall_seconds&quot;: 1.1901203,
+          &quot;final_quality_seconds&quot;: 0.0030164
+        },
+        &quot;final_training_quality&quot;: {
+          &quot;loss&quot;: 0.49516746401786804,
+          &quot;accuracy&quot;: 0.96875
+        },
+        &quot;final_held_out_quality&quot;: {
+          &quot;loss&quot;: 0.4900100529193878,
+          &quot;accuracy&quot;: 0.984375
+        },
+        &quot;final_parameters&quot;: [
+          &quot;0f9ce7f587e68375bd90cd4e1813dbb6c810d1d805bef4c3040eef35e04807ce&quot;,
+          &quot;ae1b56c3db2e514b0dae1910d8b3ad404cd12d6fd39ba2d7bc99acdecb623902&quot;,
+          &quot;62b32a297dba79d520a32746256ec5570bdab27485901a90b29d54775363ee47&quot;,
+          &quot;fd0b6ee3c802f8875bbb772ffc185ef713c3c1ca43ecfacfcef0a6083acbe3db&quot;
+        ],
+        &quot;prediction_seconds&quot;: [
+          0.0005913,
+          0.0005673,
+          0.0005463,
+          0.0005421,
+          0.0008109
+        ],
+        &quot;quality_pass&quot;: true
+      }
+    },
+    {
+      &quot;format&quot;: &quot;torch-cnn-trial-1&quot;,
+      &quot;slot&quot;: {
+        &quot;expected_steps&quot;: 800,
+        &quot;ordinal&quot;: 0,
+        &quot;size&quot;: 256,
+        &quot;trial_id&quot;: &quot;size-256-trial-0&quot;
+      },
+      &quot;status&quot;: &quot;ok&quot;,
+      &quot;reason&quot;: null,
+      &quot;observations&quot;: {
+        &quot;epochs&quot;: [
+          {
+            &quot;epoch&quot;: 0,
+            &quot;seconds&quot;: 0.0127506,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 1,
+            &quot;seconds&quot;: 0.0137512,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 2,
+            &quot;seconds&quot;: 0.012811,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 3,
+            &quot;seconds&quot;: 0.011811,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 4,
+            &quot;seconds&quot;: 0.0120242,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 5,
+            &quot;seconds&quot;: 0.0107884,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 6,
+            &quot;seconds&quot;: 0.0125309,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 7,
+            &quot;seconds&quot;: 0.0126005,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 8,
+            &quot;seconds&quot;: 0.0106047,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 9,
+            &quot;seconds&quot;: 0.010403,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 10,
+            &quot;seconds&quot;: 0.0122039,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 11,
+            &quot;seconds&quot;: 0.0106923,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 12,
+            &quot;seconds&quot;: 0.0102773,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 13,
+            &quot;seconds&quot;: 0.0114937,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 14,
+            &quot;seconds&quot;: 0.012726,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 15,
+            &quot;seconds&quot;: 0.012515,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 16,
+            &quot;seconds&quot;: 0.0127148,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 17,
+            &quot;seconds&quot;: 0.0119205,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 18,
+            &quot;seconds&quot;: 0.0102023,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 19,
+            &quot;seconds&quot;: 0.0101336,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 20,
+            &quot;seconds&quot;: 0.0100575,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 21,
+            &quot;seconds&quot;: 0.0102188,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 22,
+            &quot;seconds&quot;: 0.0140792,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 23,
+            &quot;seconds&quot;: 0.0107949,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 24,
+            &quot;seconds&quot;: 0.009114,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 25,
+            &quot;seconds&quot;: 0.0126258,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 26,
+            &quot;seconds&quot;: 0.0134578,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 27,
+            &quot;seconds&quot;: 0.0105686,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 28,
+            &quot;seconds&quot;: 0.0100484,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 29,
+            &quot;seconds&quot;: 0.0108843,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 30,
+            &quot;seconds&quot;: 0.0095096,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 31,
+            &quot;seconds&quot;: 0.0134493,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 32,
+            &quot;seconds&quot;: 0.0103429,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 33,
+            &quot;seconds&quot;: 0.0111352,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 34,
+            &quot;seconds&quot;: 0.0112246,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 35,
+            &quot;seconds&quot;: 0.0114005,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 36,
+            &quot;seconds&quot;: 0.0116646,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 37,
+            &quot;seconds&quot;: 0.0148334,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 38,
+            &quot;seconds&quot;: 0.0152014,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 39,
+            &quot;seconds&quot;: 0.0104952,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 40,
+            &quot;seconds&quot;: 0.0103124,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 41,
+            &quot;seconds&quot;: 0.009844,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 42,
+            &quot;seconds&quot;: 0.0111548,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 43,
+            &quot;seconds&quot;: 0.0126048,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 44,
+            &quot;seconds&quot;: 0.0110097,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 45,
+            &quot;seconds&quot;: 0.0123056,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 46,
+            &quot;seconds&quot;: 0.0124333,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 47,
+            &quot;seconds&quot;: 0.014227,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 48,
+            &quot;seconds&quot;: 0.0123784,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 49,
+            &quot;seconds&quot;: 0.0117162,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 50,
+            &quot;seconds&quot;: 0.0114835,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 51,
+            &quot;seconds&quot;: 0.0117491,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 52,
+            &quot;seconds&quot;: 0.0122135,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 53,
+            &quot;seconds&quot;: 0.0163173,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 54,
+            &quot;seconds&quot;: 0.0120727,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 55,
+            &quot;seconds&quot;: 0.0113657,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 56,
+            &quot;seconds&quot;: 0.012446,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 57,
+            &quot;seconds&quot;: 0.0112035,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 58,
+            &quot;seconds&quot;: 0.0139298,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 59,
+            &quot;seconds&quot;: 0.0120066,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 60,
+            &quot;seconds&quot;: 0.0113767,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 61,
+            &quot;seconds&quot;: 0.011435,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 62,
+            &quot;seconds&quot;: 0.0115542,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 63,
+            &quot;seconds&quot;: 0.0101113,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 64,
+            &quot;seconds&quot;: 0.011725,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 65,
+            &quot;seconds&quot;: 0.0108922,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 66,
+            &quot;seconds&quot;: 0.0097639,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 67,
+            &quot;seconds&quot;: 0.0097088,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 68,
+            &quot;seconds&quot;: 0.0139072,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 69,
+            &quot;seconds&quot;: 0.0132396,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 70,
+            &quot;seconds&quot;: 0.0138098,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 71,
+            &quot;seconds&quot;: 0.0126875,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 72,
+            &quot;seconds&quot;: 0.0156143,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 73,
+            &quot;seconds&quot;: 0.0112648,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 74,
+            &quot;seconds&quot;: 0.0116593,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 75,
+            &quot;seconds&quot;: 0.009254,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 76,
+            &quot;seconds&quot;: 0.0136956,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 77,
+            &quot;seconds&quot;: 0.0117774,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 78,
+            &quot;seconds&quot;: 0.0096996,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 79,
+            &quot;seconds&quot;: 0.010457,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 80,
+            &quot;seconds&quot;: 0.008807,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 81,
+            &quot;seconds&quot;: 0.0108369,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 82,
+            &quot;seconds&quot;: 0.0107397,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 83,
+            &quot;seconds&quot;: 0.0113885,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 84,
+            &quot;seconds&quot;: 0.0135204,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 85,
+            &quot;seconds&quot;: 0.0141694,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 86,
+            &quot;seconds&quot;: 0.0107672,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 87,
+            &quot;seconds&quot;: 0.009094,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 88,
+            &quot;seconds&quot;: 0.0102206,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 89,
+            &quot;seconds&quot;: 0.0111318,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 90,
+            &quot;seconds&quot;: 0.010483,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 91,
+            &quot;seconds&quot;: 0.0131021,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 92,
+            &quot;seconds&quot;: 0.0127914,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 93,
+            &quot;seconds&quot;: 0.0130046,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 94,
+            &quot;seconds&quot;: 0.0131212,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 95,
+            &quot;seconds&quot;: 0.0145563,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 96,
+            &quot;seconds&quot;: 0.0130641,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 97,
+            &quot;seconds&quot;: 0.0122196,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 98,
+            &quot;seconds&quot;: 0.0146503,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 99,
+            &quot;seconds&quot;: 0.0117705,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          }
+        ],
+        &quot;completed_steps&quot;: 800,
+        &quot;initial_parameters&quot;: [
+          &quot;ba05d6ae017abeb1545bc4b480b70f943f0edb4a12828c621f6437ac04957e1b&quot;,
+          &quot;e286f1cf5870c779cbc68906685a2366863c39c83d1c8902b2d10021a667d443&quot;,
+          &quot;a87918943583c8a3e438bbb1f625e83e60831a11157f17f141c735fc248c8f41&quot;,
+          &quot;14e2f4526e289c6c0c5985adc6c78e47fe384041445d01f35df62ef96637db8c&quot;
+        ],
+        &quot;initial_training_quality&quot;: {
+          &quot;loss&quot;: 0.7019685506820679,
+          &quot;accuracy&quot;: 0.546875
+        },
+        &quot;initial_held_out_quality&quot;: {
+          &quot;loss&quot;: 0.7023041248321533,
+          &quot;accuracy&quot;: 0.53125
+        },
+        &quot;stage_seconds&quot;: {
+          &quot;tensor_copy_seconds&quot;: 0.0002475,
+          &quot;warmup_seconds&quot;: 0.0022883,
+          &quot;initialization_seconds&quot;: 0.0005487,
+          &quot;initial_quality_seconds&quot;: 0.0034392,
+          &quot;training_wall_seconds&quot;: 1.6821191,
+          &quot;final_quality_seconds&quot;: 0.0032002
+        },
+        &quot;final_training_quality&quot;: {
+          &quot;loss&quot;: 0.17771603167057037,
+          &quot;accuracy&quot;: 0.98046875
+        },
+        &quot;final_held_out_quality&quot;: {
+          &quot;loss&quot;: 0.16418324410915375,
+          &quot;accuracy&quot;: 1.0
+        },
+        &quot;final_parameters&quot;: [
+          &quot;0e980d1478c8b48a583e4d7bad4e10217bc62d3ca21f60e7148a0483f46b9511&quot;,
+          &quot;5b2d7c32670c67cfb7f8d5359078fdeb197803faa063548a22991af6fef7a252&quot;,
+          &quot;8dcef782e32f3dfee3a8646b44cccb590d7860f2fc15199e68cf6b022baeeed9&quot;,
+          &quot;efd4ba73b249f449ffbedb8b685035b031081329daf9b0af551248a5975e4d86&quot;
+        ],
+        &quot;prediction_seconds&quot;: [
+          0.0006539,
+          0.0006458,
+          0.0010347,
+          0.0012161,
+          0.0007886
+        ],
+        &quot;quality_pass&quot;: true
+      }
+    },
+    {
+      &quot;format&quot;: &quot;torch-cnn-trial-1&quot;,
+      &quot;slot&quot;: {
+        &quot;expected_steps&quot;: 400,
+        &quot;ordinal&quot;: 1,
+        &quot;size&quot;: 128,
+        &quot;trial_id&quot;: &quot;size-128-trial-1&quot;
+      },
+      &quot;status&quot;: &quot;ok&quot;,
+      &quot;reason&quot;: null,
+      &quot;observations&quot;: {
+        &quot;epochs&quot;: [
+          {
+            &quot;epoch&quot;: 0,
+            &quot;seconds&quot;: 0.0060999,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 1,
+            &quot;seconds&quot;: 0.0083748,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 2,
+            &quot;seconds&quot;: 0.0081795,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 3,
+            &quot;seconds&quot;: 0.0056594,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 4,
+            &quot;seconds&quot;: 0.0056312,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 5,
+            &quot;seconds&quot;: 0.0056149,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 6,
+            &quot;seconds&quot;: 0.0044364,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 7,
+            &quot;seconds&quot;: 0.0061804,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 8,
+            &quot;seconds&quot;: 0.0067885,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 9,
+            &quot;seconds&quot;: 0.0067476,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 10,
+            &quot;seconds&quot;: 0.0075404,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 11,
+            &quot;seconds&quot;: 0.0060204,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 12,
+            &quot;seconds&quot;: 0.0053724,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 13,
+            &quot;seconds&quot;: 0.0057406,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 14,
+            &quot;seconds&quot;: 0.0051385,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 15,
+            &quot;seconds&quot;: 0.0070503,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 16,
+            &quot;seconds&quot;: 0.0076439,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 17,
+            &quot;seconds&quot;: 0.0084495,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 18,
+            &quot;seconds&quot;: 0.0075247,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 19,
+            &quot;seconds&quot;: 0.0083514,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 20,
+            &quot;seconds&quot;: 0.0071558,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 21,
+            &quot;seconds&quot;: 0.0063053,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 22,
+            &quot;seconds&quot;: 0.0061933,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 23,
+            &quot;seconds&quot;: 0.0059166,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 24,
+            &quot;seconds&quot;: 0.0055498,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 25,
+            &quot;seconds&quot;: 0.0059619,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 26,
+            &quot;seconds&quot;: 0.0061106,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 27,
+            &quot;seconds&quot;: 0.0052285,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 28,
+            &quot;seconds&quot;: 0.0046576,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 29,
+            &quot;seconds&quot;: 0.006381,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 30,
+            &quot;seconds&quot;: 0.0053569,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 31,
+            &quot;seconds&quot;: 0.0055964,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 32,
+            &quot;seconds&quot;: 0.0065164,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 33,
+            &quot;seconds&quot;: 0.0052484,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 34,
+            &quot;seconds&quot;: 0.0049024,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 35,
+            &quot;seconds&quot;: 0.0055434,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 36,
+            &quot;seconds&quot;: 0.0054331,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 37,
+            &quot;seconds&quot;: 0.0055811,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 38,
+            &quot;seconds&quot;: 0.0080657,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 39,
+            &quot;seconds&quot;: 0.0051247,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 40,
+            &quot;seconds&quot;: 0.005632,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 41,
+            &quot;seconds&quot;: 0.005944,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 42,
+            &quot;seconds&quot;: 0.0053777,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 43,
+            &quot;seconds&quot;: 0.0058885,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 44,
+            &quot;seconds&quot;: 0.0050366,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 45,
+            &quot;seconds&quot;: 0.0067995,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 46,
+            &quot;seconds&quot;: 0.0077393,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 47,
+            &quot;seconds&quot;: 0.0056319,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 48,
+            &quot;seconds&quot;: 0.0061294,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 49,
+            &quot;seconds&quot;: 0.005559,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 50,
+            &quot;seconds&quot;: 0.0078952,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 51,
+            &quot;seconds&quot;: 0.0074315,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 52,
+            &quot;seconds&quot;: 0.0052081,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 53,
+            &quot;seconds&quot;: 0.0055661,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 54,
+            &quot;seconds&quot;: 0.0059585,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 55,
+            &quot;seconds&quot;: 0.0046745,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 56,
+            &quot;seconds&quot;: 0.0070686,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 57,
+            &quot;seconds&quot;: 0.0065575,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 58,
+            &quot;seconds&quot;: 0.005559,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 59,
+            &quot;seconds&quot;: 0.0066098,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 60,
+            &quot;seconds&quot;: 0.0070636,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 61,
+            &quot;seconds&quot;: 0.0077644,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 62,
+            &quot;seconds&quot;: 0.0055826,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 63,
+            &quot;seconds&quot;: 0.0052478,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 64,
+            &quot;seconds&quot;: 0.004518,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 65,
+            &quot;seconds&quot;: 0.0057529,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 66,
+            &quot;seconds&quot;: 0.0061598,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 67,
+            &quot;seconds&quot;: 0.0056156,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 68,
+            &quot;seconds&quot;: 0.0072892,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 69,
+            &quot;seconds&quot;: 0.0082088,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 70,
+            &quot;seconds&quot;: 0.005098,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 71,
+            &quot;seconds&quot;: 0.0049047,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 72,
+            &quot;seconds&quot;: 0.0047675,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 73,
+            &quot;seconds&quot;: 0.0059409,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 74,
+            &quot;seconds&quot;: 0.0061826,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 75,
+            &quot;seconds&quot;: 0.0055759,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 76,
+            &quot;seconds&quot;: 0.0054386,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 77,
+            &quot;seconds&quot;: 0.0055859,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 78,
+            &quot;seconds&quot;: 0.0051343,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 79,
+            &quot;seconds&quot;: 0.0063784,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 80,
+            &quot;seconds&quot;: 0.0064618,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 81,
+            &quot;seconds&quot;: 0.005154,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 82,
+            &quot;seconds&quot;: 0.0083948,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 83,
+            &quot;seconds&quot;: 0.0058673,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 84,
+            &quot;seconds&quot;: 0.0057984,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 85,
+            &quot;seconds&quot;: 0.0070881,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 86,
+            &quot;seconds&quot;: 0.0056464,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 87,
+            &quot;seconds&quot;: 0.004841,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 88,
+            &quot;seconds&quot;: 0.0059726,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 89,
+            &quot;seconds&quot;: 0.007777,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 90,
+            &quot;seconds&quot;: 0.0058688,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 91,
+            &quot;seconds&quot;: 0.0069872,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 92,
+            &quot;seconds&quot;: 0.008948,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 93,
+            &quot;seconds&quot;: 0.0081005,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 94,
+            &quot;seconds&quot;: 0.0066848,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 95,
+            &quot;seconds&quot;: 0.0059259,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 96,
+            &quot;seconds&quot;: 0.0079339,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 97,
+            &quot;seconds&quot;: 0.0056941,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 98,
+            &quot;seconds&quot;: 0.0075876,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 99,
+            &quot;seconds&quot;: 0.0075924,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          }
+        ],
+        &quot;completed_steps&quot;: 400,
+        &quot;initial_parameters&quot;: [
+          &quot;34b9faa1f91e01b57fcaf87bb46bff5aad2225b28cf8fb903a16b4e56ea1fbe5&quot;,
+          &quot;e286f1cf5870c779cbc68906685a2366863c39c83d1c8902b2d10021a667d443&quot;,
+          &quot;1f135052ffbb50ce0f705c8bba2a358d582d92e2ac54577c9256b8a3dad57c69&quot;,
+          &quot;14e2f4526e289c6c0c5985adc6c78e47fe384041445d01f35df62ef96637db8c&quot;
+        ],
+        &quot;initial_training_quality&quot;: {
+          &quot;loss&quot;: 0.6996142864227295,
+          &quot;accuracy&quot;: 0.5
+        },
+        &quot;initial_held_out_quality&quot;: {
+          &quot;loss&quot;: 0.6991468667984009,
+          &quot;accuracy&quot;: 0.5
+        },
+        &quot;stage_seconds&quot;: {
+          &quot;tensor_copy_seconds&quot;: 7.85e-05,
+          &quot;warmup_seconds&quot;: 0.0032298,
+          &quot;initialization_seconds&quot;: 0.0008016,
+          &quot;initial_quality_seconds&quot;: 0.0018941,
+          &quot;training_wall_seconds&quot;: 1.125631,
+          &quot;final_quality_seconds&quot;: 0.0022721
+        },
+        &quot;final_training_quality&quot;: {
+          &quot;loss&quot;: 0.521146297454834,
+          &quot;accuracy&quot;: 1.0
+        },
+        &quot;final_held_out_quality&quot;: {
+          &quot;loss&quot;: 0.5189265012741089,
+          &quot;accuracy&quot;: 1.0
+        },
+        &quot;final_parameters&quot;: [
+          &quot;e78472b973ca573b0fc6b4fab14974d3aaae6c5cc1659f8534c393b45cc71a51&quot;,
+          &quot;ae723a0e42c0a81324fe4f4f5c499546eea8ed458dd54a5897aab4afaf419854&quot;,
+          &quot;2f48c8a2d26aba5b4ff3b18df1bf6649b7741b7ebd0a0b6629fda3c6ed09ca12&quot;,
+          &quot;6e42836705bddf08ceed1fc3b1f80471ba22d12af7d0f5e935f6fb976b08a548&quot;
+        ],
+        &quot;prediction_seconds&quot;: [
+          0.0010957,
+          0.0006654,
+          0.00125,
+          0.0008179,
+          0.0006747
+        ],
+        &quot;quality_pass&quot;: true
+      }
+    },
+    {
+      &quot;format&quot;: &quot;torch-cnn-trial-1&quot;,
+      &quot;slot&quot;: {
+        &quot;expected_steps&quot;: 800,
+        &quot;ordinal&quot;: 1,
+        &quot;size&quot;: 256,
+        &quot;trial_id&quot;: &quot;size-256-trial-1&quot;
+      },
+      &quot;status&quot;: &quot;ok&quot;,
+      &quot;reason&quot;: null,
+      &quot;observations&quot;: {
+        &quot;epochs&quot;: [
+          {
+            &quot;epoch&quot;: 0,
+            &quot;seconds&quot;: 0.01437,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 1,
+            &quot;seconds&quot;: 0.0122945,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 2,
+            &quot;seconds&quot;: 0.0120307,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 3,
+            &quot;seconds&quot;: 0.0118789,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 4,
+            &quot;seconds&quot;: 0.0105395,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 5,
+            &quot;seconds&quot;: 0.0109298,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 6,
+            &quot;seconds&quot;: 0.0123585,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 7,
+            &quot;seconds&quot;: 0.0103558,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 8,
+            &quot;seconds&quot;: 0.011603,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 9,
+            &quot;seconds&quot;: 0.011371,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 10,
+            &quot;seconds&quot;: 0.011421,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 11,
+            &quot;seconds&quot;: 0.0101088,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 12,
+            &quot;seconds&quot;: 0.0126502,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 13,
+            &quot;seconds&quot;: 0.0123748,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 14,
+            &quot;seconds&quot;: 0.0147975,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 15,
+            &quot;seconds&quot;: 0.014434,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 16,
+            &quot;seconds&quot;: 0.0122937,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 17,
+            &quot;seconds&quot;: 0.0107937,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 18,
+            &quot;seconds&quot;: 0.0140288,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 19,
+            &quot;seconds&quot;: 0.0103167,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 20,
+            &quot;seconds&quot;: 0.0109664,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 21,
+            &quot;seconds&quot;: 0.0126439,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 22,
+            &quot;seconds&quot;: 0.0136736,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 23,
+            &quot;seconds&quot;: 0.0100479,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 24,
+            &quot;seconds&quot;: 0.013451,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 25,
+            &quot;seconds&quot;: 0.0108861,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 26,
+            &quot;seconds&quot;: 0.0127795,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 27,
+            &quot;seconds&quot;: 0.0111218,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 28,
+            &quot;seconds&quot;: 0.0117313,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 29,
+            &quot;seconds&quot;: 0.0112427,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 30,
+            &quot;seconds&quot;: 0.0120162,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 31,
+            &quot;seconds&quot;: 0.0144411,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 32,
+            &quot;seconds&quot;: 0.0135184,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 33,
+            &quot;seconds&quot;: 0.0097403,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 34,
+            &quot;seconds&quot;: 0.0132801,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 35,
+            &quot;seconds&quot;: 0.0104314,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 36,
+            &quot;seconds&quot;: 0.009365,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 37,
+            &quot;seconds&quot;: 0.0101339,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 38,
+            &quot;seconds&quot;: 0.0114145,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 39,
+            &quot;seconds&quot;: 0.0144651,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 40,
+            &quot;seconds&quot;: 0.0101952,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 41,
+            &quot;seconds&quot;: 0.0105505,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 42,
+            &quot;seconds&quot;: 0.0134772,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 43,
+            &quot;seconds&quot;: 0.0144147,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 44,
+            &quot;seconds&quot;: 0.0100063,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 45,
+            &quot;seconds&quot;: 0.0113341,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 46,
+            &quot;seconds&quot;: 0.0104725,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 47,
+            &quot;seconds&quot;: 0.0095132,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 48,
+            &quot;seconds&quot;: 0.0118442,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 49,
+            &quot;seconds&quot;: 0.0098858,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 50,
+            &quot;seconds&quot;: 0.0101787,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 51,
+            &quot;seconds&quot;: 0.0236552,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 52,
+            &quot;seconds&quot;: 0.0132625,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 53,
+            &quot;seconds&quot;: 0.0128711,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 54,
+            &quot;seconds&quot;: 0.0102908,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 55,
+            &quot;seconds&quot;: 0.0132736,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 56,
+            &quot;seconds&quot;: 0.0092306,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 57,
+            &quot;seconds&quot;: 0.0105234,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 58,
+            &quot;seconds&quot;: 0.0117443,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 59,
+            &quot;seconds&quot;: 0.0133775,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 60,
+            &quot;seconds&quot;: 0.0117237,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 61,
+            &quot;seconds&quot;: 0.0100831,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 62,
+            &quot;seconds&quot;: 0.0104785,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 63,
+            &quot;seconds&quot;: 0.0104982,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 64,
+            &quot;seconds&quot;: 0.009477,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 65,
+            &quot;seconds&quot;: 0.0096786,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 66,
+            &quot;seconds&quot;: 0.0124769,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 67,
+            &quot;seconds&quot;: 0.0122568,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 68,
+            &quot;seconds&quot;: 0.0086978,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 69,
+            &quot;seconds&quot;: 0.0126195,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 70,
+            &quot;seconds&quot;: 0.0108098,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 71,
+            &quot;seconds&quot;: 0.0100759,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 72,
+            &quot;seconds&quot;: 0.0104946,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 73,
+            &quot;seconds&quot;: 0.0106977,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 74,
+            &quot;seconds&quot;: 0.0112687,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 75,
+            &quot;seconds&quot;: 0.0174285,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 76,
+            &quot;seconds&quot;: 0.0105202,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 77,
+            &quot;seconds&quot;: 0.0087251,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 78,
+            &quot;seconds&quot;: 0.0113716,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 79,
+            &quot;seconds&quot;: 0.0093271,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 80,
+            &quot;seconds&quot;: 0.0112555,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 81,
+            &quot;seconds&quot;: 0.0117048,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 82,
+            &quot;seconds&quot;: 0.0112051,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 83,
+            &quot;seconds&quot;: 0.0101517,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 84,
+            &quot;seconds&quot;: 0.0108884,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 85,
+            &quot;seconds&quot;: 0.0120674,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 86,
+            &quot;seconds&quot;: 0.0087339,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 87,
+            &quot;seconds&quot;: 0.0097869,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 88,
+            &quot;seconds&quot;: 0.009656,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 89,
+            &quot;seconds&quot;: 0.0128464,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 90,
+            &quot;seconds&quot;: 0.0096407,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 91,
+            &quot;seconds&quot;: 0.0133604,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 92,
+            &quot;seconds&quot;: 0.0099241,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 93,
+            &quot;seconds&quot;: 0.0119284,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 94,
+            &quot;seconds&quot;: 0.0098314,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 95,
+            &quot;seconds&quot;: 0.0129812,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 96,
+            &quot;seconds&quot;: 0.0110477,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 97,
+            &quot;seconds&quot;: 0.01322,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 98,
+            &quot;seconds&quot;: 0.0105367,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 99,
+            &quot;seconds&quot;: 0.0107687,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          }
+        ],
+        &quot;completed_steps&quot;: 800,
+        &quot;initial_parameters&quot;: [
+          &quot;34b9faa1f91e01b57fcaf87bb46bff5aad2225b28cf8fb903a16b4e56ea1fbe5&quot;,
+          &quot;e286f1cf5870c779cbc68906685a2366863c39c83d1c8902b2d10021a667d443&quot;,
+          &quot;1f135052ffbb50ce0f705c8bba2a358d582d92e2ac54577c9256b8a3dad57c69&quot;,
+          &quot;14e2f4526e289c6c0c5985adc6c78e47fe384041445d01f35df62ef96637db8c&quot;
+        ],
+        &quot;initial_training_quality&quot;: {
+          &quot;loss&quot;: 0.6994184255599976,
+          &quot;accuracy&quot;: 0.5
+        },
+        &quot;initial_held_out_quality&quot;: {
+          &quot;loss&quot;: 0.6991468667984009,
+          &quot;accuracy&quot;: 0.5
+        },
+        &quot;stage_seconds&quot;: {
+          &quot;tensor_copy_seconds&quot;: 0.0001912,
+          &quot;warmup_seconds&quot;: 0.0025873,
+          &quot;initialization_seconds&quot;: 0.0006234,
+          &quot;initial_quality_seconds&quot;: 0.0024075,
+          &quot;training_wall_seconds&quot;: 1.6969577,
+          &quot;final_quality_seconds&quot;: 0.0024333
+        },
+        &quot;final_training_quality&quot;: {
+          &quot;loss&quot;: 0.1611282378435135,
+          &quot;accuracy&quot;: 1.0
+        },
+        &quot;final_held_out_quality&quot;: {
+          &quot;loss&quot;: 0.15811647474765778,
+          &quot;accuracy&quot;: 1.0
+        },
+        &quot;final_parameters&quot;: [
+          &quot;d574c10d1114e2b750401b8349d8875aec9222aa7769b375dfc423a10633cd67&quot;,
+          &quot;b7db5a7d0e5dc96591e6930a2d4786192ed9e556b2e1d5753161ed04af6f0dfe&quot;,
+          &quot;c4add27274435d0d8d8080781e0a83972a1075eb2bef0216d57bccb919ceaf0f&quot;,
+          &quot;9bab353a0a29989ec088562424eb06f167a5d5909064cdc57aec6335f2c751e5&quot;
+        ],
+        &quot;prediction_seconds&quot;: [
+          0.0006458,
+          0.0006299,
+          0.0006232,
+          0.0006238,
+          0.000617
+        ],
+        &quot;quality_pass&quot;: true
+      }
+    },
+    {
+      &quot;format&quot;: &quot;torch-cnn-trial-1&quot;,
+      &quot;slot&quot;: {
+        &quot;expected_steps&quot;: 400,
+        &quot;ordinal&quot;: 2,
+        &quot;size&quot;: 128,
+        &quot;trial_id&quot;: &quot;size-128-trial-2&quot;
+      },
+      &quot;status&quot;: &quot;ok&quot;,
+      &quot;reason&quot;: null,
+      &quot;observations&quot;: {
+        &quot;epochs&quot;: [
+          {
+            &quot;epoch&quot;: 0,
+            &quot;seconds&quot;: 0.004978,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 1,
+            &quot;seconds&quot;: 0.0052155,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 2,
+            &quot;seconds&quot;: 0.0060959,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 3,
+            &quot;seconds&quot;: 0.0080284,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 4,
+            &quot;seconds&quot;: 0.0095647,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 5,
+            &quot;seconds&quot;: 0.0076243,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 6,
+            &quot;seconds&quot;: 0.0053864,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 7,
+            &quot;seconds&quot;: 0.0063185,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 8,
+            &quot;seconds&quot;: 0.0065201,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 9,
+            &quot;seconds&quot;: 0.0064806,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 10,
+            &quot;seconds&quot;: 0.0046608,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 11,
+            &quot;seconds&quot;: 0.0064658,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 12,
+            &quot;seconds&quot;: 0.0067664,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 13,
+            &quot;seconds&quot;: 0.0045943,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 14,
+            &quot;seconds&quot;: 0.0058482,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 15,
+            &quot;seconds&quot;: 0.004837,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 16,
+            &quot;seconds&quot;: 0.0051762,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 17,
+            &quot;seconds&quot;: 0.0044769,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 18,
+            &quot;seconds&quot;: 0.0070633,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 19,
+            &quot;seconds&quot;: 0.0082021,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 20,
+            &quot;seconds&quot;: 0.0072811,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 21,
+            &quot;seconds&quot;: 0.0057438,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 22,
+            &quot;seconds&quot;: 0.0055547,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 23,
+            &quot;seconds&quot;: 0.0052397,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 24,
+            &quot;seconds&quot;: 0.0058735,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 25,
+            &quot;seconds&quot;: 0.0047009,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 26,
+            &quot;seconds&quot;: 0.0066007,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 27,
+            &quot;seconds&quot;: 0.005385,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 28,
+            &quot;seconds&quot;: 0.0055514,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 29,
+            &quot;seconds&quot;: 0.0058956,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 30,
+            &quot;seconds&quot;: 0.0061442,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 31,
+            &quot;seconds&quot;: 0.0076366,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 32,
+            &quot;seconds&quot;: 0.0070676,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 33,
+            &quot;seconds&quot;: 0.006173,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 34,
+            &quot;seconds&quot;: 0.0058601,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 35,
+            &quot;seconds&quot;: 0.0051143,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 36,
+            &quot;seconds&quot;: 0.006758,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 37,
+            &quot;seconds&quot;: 0.0068969,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 38,
+            &quot;seconds&quot;: 0.0048362,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 39,
+            &quot;seconds&quot;: 0.0065294,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 40,
+            &quot;seconds&quot;: 0.0051372,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 41,
+            &quot;seconds&quot;: 0.0054392,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 42,
+            &quot;seconds&quot;: 0.0100511,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 43,
+            &quot;seconds&quot;: 0.0057065,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 44,
+            &quot;seconds&quot;: 0.0055556,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 45,
+            &quot;seconds&quot;: 0.0061555,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 46,
+            &quot;seconds&quot;: 0.0057014,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 47,
+            &quot;seconds&quot;: 0.0054988,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 48,
+            &quot;seconds&quot;: 0.0052773,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 49,
+            &quot;seconds&quot;: 0.0063379,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 50,
+            &quot;seconds&quot;: 0.0062031,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 51,
+            &quot;seconds&quot;: 0.0050421,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 52,
+            &quot;seconds&quot;: 0.0061392,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 53,
+            &quot;seconds&quot;: 0.0063096,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 54,
+            &quot;seconds&quot;: 0.0052664,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 55,
+            &quot;seconds&quot;: 0.0056658,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 56,
+            &quot;seconds&quot;: 0.0050433,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 57,
+            &quot;seconds&quot;: 0.0056478,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 58,
+            &quot;seconds&quot;: 0.00523,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 59,
+            &quot;seconds&quot;: 0.0070782,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 60,
+            &quot;seconds&quot;: 0.0045869,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 61,
+            &quot;seconds&quot;: 0.0066725,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 62,
+            &quot;seconds&quot;: 0.0054396,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 63,
+            &quot;seconds&quot;: 0.0053396,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 64,
+            &quot;seconds&quot;: 0.0051889,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 65,
+            &quot;seconds&quot;: 0.0050732,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 66,
+            &quot;seconds&quot;: 0.00667,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 67,
+            &quot;seconds&quot;: 0.0055122,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 68,
+            &quot;seconds&quot;: 0.0055736,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 69,
+            &quot;seconds&quot;: 0.0061052,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 70,
+            &quot;seconds&quot;: 0.0050187,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 71,
+            &quot;seconds&quot;: 0.0059002,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 72,
+            &quot;seconds&quot;: 0.0049163,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 73,
+            &quot;seconds&quot;: 0.0052069,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 74,
+            &quot;seconds&quot;: 0.0048472,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 75,
+            &quot;seconds&quot;: 0.0083077,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 76,
+            &quot;seconds&quot;: 0.0047688,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 77,
+            &quot;seconds&quot;: 0.0042572,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 78,
+            &quot;seconds&quot;: 0.006468,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 79,
+            &quot;seconds&quot;: 0.0067061,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 80,
+            &quot;seconds&quot;: 0.0052997,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 81,
+            &quot;seconds&quot;: 0.0070005,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 82,
+            &quot;seconds&quot;: 0.0062723,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 83,
+            &quot;seconds&quot;: 0.0061422,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 84,
+            &quot;seconds&quot;: 0.0053007,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 85,
+            &quot;seconds&quot;: 0.0107621,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 86,
+            &quot;seconds&quot;: 0.0056329,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 87,
+            &quot;seconds&quot;: 0.0075044,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 88,
+            &quot;seconds&quot;: 0.004649,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 89,
+            &quot;seconds&quot;: 0.0079726,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 90,
+            &quot;seconds&quot;: 0.0057251,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 91,
+            &quot;seconds&quot;: 0.0057374,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 92,
+            &quot;seconds&quot;: 0.0087768,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 93,
+            &quot;seconds&quot;: 0.0056273,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 94,
+            &quot;seconds&quot;: 0.0139439,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 95,
+            &quot;seconds&quot;: 0.0059169,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 96,
+            &quot;seconds&quot;: 0.00581,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 97,
+            &quot;seconds&quot;: 0.0081459,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 98,
+            &quot;seconds&quot;: 0.006497,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 99,
+            &quot;seconds&quot;: 0.0058612,
+            &quot;steps&quot;: 4,
+            &quot;status&quot;: &quot;ok&quot;
+          }
+        ],
+        &quot;completed_steps&quot;: 400,
+        &quot;initial_parameters&quot;: [
+          &quot;c1f6232c6f7fdf1b3c39128a97b56bcbe1eadd4225e58ad993ae68b795cb8359&quot;,
+          &quot;e286f1cf5870c779cbc68906685a2366863c39c83d1c8902b2d10021a667d443&quot;,
+          &quot;f80b5c024b6bc1140f1621dc0eb5e3d41e8187960c6e83d81bbb6c7ed0b9998a&quot;,
+          &quot;14e2f4526e289c6c0c5985adc6c78e47fe384041445d01f35df62ef96637db8c&quot;
+        ],
+        &quot;initial_training_quality&quot;: {
+          &quot;loss&quot;: 0.704017698764801,
+          &quot;accuracy&quot;: 0.125
+        },
+        &quot;initial_held_out_quality&quot;: {
+          &quot;loss&quot;: 0.7038382887840271,
+          &quot;accuracy&quot;: 0.0546875
+        },
+        &quot;stage_seconds&quot;: {
+          &quot;tensor_copy_seconds&quot;: 9.19e-05,
+          &quot;warmup_seconds&quot;: 0.0024316,
+          &quot;initialization_seconds&quot;: 0.0005961,
+          &quot;initial_quality_seconds&quot;: 0.0020371,
+          &quot;training_wall_seconds&quot;: 1.116246,
+          &quot;final_quality_seconds&quot;: 0.0022354
+        },
+        &quot;final_training_quality&quot;: {
+          &quot;loss&quot;: 0.636814534664154,
+          &quot;accuracy&quot;: 1.0
+        },
+        &quot;final_held_out_quality&quot;: {
+          &quot;loss&quot;: 0.6368095874786377,
+          &quot;accuracy&quot;: 1.0
+        },
+        &quot;final_parameters&quot;: [
+          &quot;8f17b11aa6e7048d04c243e910bd41a5cf608d3555f301f47ae26bdbba4e9e7b&quot;,
+          &quot;77613100bbbe5a5974b03cb785bbbf1a2a5f9f67208d22d972ca118482a0ca1a&quot;,
+          &quot;5b1f8281c297fa0aaead3f346191b5a107ce95f3c3ff55bf062e99dc50460942&quot;,
+          &quot;cd89c6dba6da88803dd32bb4f92007a25121d38710e16723264c96698a60b9c7&quot;
+        ],
+        &quot;prediction_seconds&quot;: [
+          0.000773,
+          0.0006508,
+          0.0006373,
+          0.0006342,
+          0.0006277
+        ],
+        &quot;quality_pass&quot;: true
+      }
+    },
+    {
+      &quot;format&quot;: &quot;torch-cnn-trial-1&quot;,
+      &quot;slot&quot;: {
+        &quot;expected_steps&quot;: 800,
+        &quot;ordinal&quot;: 2,
+        &quot;size&quot;: 256,
+        &quot;trial_id&quot;: &quot;size-256-trial-2&quot;
+      },
+      &quot;status&quot;: &quot;ok&quot;,
+      &quot;reason&quot;: null,
+      &quot;observations&quot;: {
+        &quot;epochs&quot;: [
+          {
+            &quot;epoch&quot;: 0,
+            &quot;seconds&quot;: 0.0120493,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 1,
+            &quot;seconds&quot;: 0.0124541,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 2,
+            &quot;seconds&quot;: 0.0131828,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 3,
+            &quot;seconds&quot;: 0.0135253,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 4,
+            &quot;seconds&quot;: 0.0136859,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 5,
+            &quot;seconds&quot;: 0.0122537,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 6,
+            &quot;seconds&quot;: 0.0117962,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 7,
+            &quot;seconds&quot;: 0.0119337,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 8,
+            &quot;seconds&quot;: 0.0142775,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 9,
+            &quot;seconds&quot;: 0.0116294,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 10,
+            &quot;seconds&quot;: 0.0131719,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 11,
+            &quot;seconds&quot;: 0.0160236,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 12,
+            &quot;seconds&quot;: 0.0124239,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 13,
+            &quot;seconds&quot;: 0.0129605,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 14,
+            &quot;seconds&quot;: 0.01216,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 15,
+            &quot;seconds&quot;: 0.0168465,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 16,
+            &quot;seconds&quot;: 0.0183531,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 17,
+            &quot;seconds&quot;: 0.0151308,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 18,
+            &quot;seconds&quot;: 0.013472,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 19,
+            &quot;seconds&quot;: 0.0148988,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 20,
+            &quot;seconds&quot;: 0.0114385,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 21,
+            &quot;seconds&quot;: 0.0118202,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 22,
+            &quot;seconds&quot;: 0.0106031,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 23,
+            &quot;seconds&quot;: 0.0113319,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 24,
+            &quot;seconds&quot;: 0.0119256,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 25,
+            &quot;seconds&quot;: 0.0109248,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 26,
+            &quot;seconds&quot;: 0.0106489,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 27,
+            &quot;seconds&quot;: 0.0139488,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 28,
+            &quot;seconds&quot;: 0.0102478,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 29,
+            &quot;seconds&quot;: 0.0116684,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 30,
+            &quot;seconds&quot;: 0.0123647,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 31,
+            &quot;seconds&quot;: 0.011405,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 32,
+            &quot;seconds&quot;: 0.0127618,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 33,
+            &quot;seconds&quot;: 0.011937,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 34,
+            &quot;seconds&quot;: 0.0109079,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 35,
+            &quot;seconds&quot;: 0.0115546,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 36,
+            &quot;seconds&quot;: 0.009901,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 37,
+            &quot;seconds&quot;: 0.0109486,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 38,
+            &quot;seconds&quot;: 0.0134003,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 39,
+            &quot;seconds&quot;: 0.0123622,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 40,
+            &quot;seconds&quot;: 0.0091658,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 41,
+            &quot;seconds&quot;: 0.010318,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 42,
+            &quot;seconds&quot;: 0.0108493,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 43,
+            &quot;seconds&quot;: 0.0118368,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 44,
+            &quot;seconds&quot;: 0.0131277,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 45,
+            &quot;seconds&quot;: 0.0112968,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 46,
+            &quot;seconds&quot;: 0.0126023,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 47,
+            &quot;seconds&quot;: 0.0120024,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 48,
+            &quot;seconds&quot;: 0.0103154,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 49,
+            &quot;seconds&quot;: 0.0105844,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 50,
+            &quot;seconds&quot;: 0.01224,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 51,
+            &quot;seconds&quot;: 0.0219184,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 52,
+            &quot;seconds&quot;: 0.0119934,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 53,
+            &quot;seconds&quot;: 0.0127826,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 54,
+            &quot;seconds&quot;: 0.0118787,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 55,
+            &quot;seconds&quot;: 0.0129691,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 56,
+            &quot;seconds&quot;: 0.0123244,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 57,
+            &quot;seconds&quot;: 0.0117339,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 58,
+            &quot;seconds&quot;: 0.0113322,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 59,
+            &quot;seconds&quot;: 0.0108038,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 60,
+            &quot;seconds&quot;: 0.0102992,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 61,
+            &quot;seconds&quot;: 0.0109985,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 62,
+            &quot;seconds&quot;: 0.0128762,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 63,
+            &quot;seconds&quot;: 0.0116322,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 64,
+            &quot;seconds&quot;: 0.0109459,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 65,
+            &quot;seconds&quot;: 0.0140664,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 66,
+            &quot;seconds&quot;: 0.0102086,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 67,
+            &quot;seconds&quot;: 0.0084877,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 68,
+            &quot;seconds&quot;: 0.0122506,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 69,
+            &quot;seconds&quot;: 0.0135736,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 70,
+            &quot;seconds&quot;: 0.0153363,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 71,
+            &quot;seconds&quot;: 0.0089388,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 72,
+            &quot;seconds&quot;: 0.010472,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 73,
+            &quot;seconds&quot;: 0.0091958,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 74,
+            &quot;seconds&quot;: 0.0099841,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 75,
+            &quot;seconds&quot;: 0.0109266,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 76,
+            &quot;seconds&quot;: 0.0122485,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 77,
+            &quot;seconds&quot;: 0.0113482,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 78,
+            &quot;seconds&quot;: 0.0120544,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 79,
+            &quot;seconds&quot;: 0.0106436,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 80,
+            &quot;seconds&quot;: 0.0116087,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 81,
+            &quot;seconds&quot;: 0.0129947,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 82,
+            &quot;seconds&quot;: 0.0146288,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 83,
+            &quot;seconds&quot;: 0.0138917,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 84,
+            &quot;seconds&quot;: 0.01119,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 85,
+            &quot;seconds&quot;: 0.0112589,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 86,
+            &quot;seconds&quot;: 0.0117519,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 87,
+            &quot;seconds&quot;: 0.0112947,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 88,
+            &quot;seconds&quot;: 0.0107238,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 89,
+            &quot;seconds&quot;: 0.0128693,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 90,
+            &quot;seconds&quot;: 0.0212829,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 91,
+            &quot;seconds&quot;: 0.0125948,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 92,
+            &quot;seconds&quot;: 0.0126766,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 93,
+            &quot;seconds&quot;: 0.0124492,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 94,
+            &quot;seconds&quot;: 0.0134215,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 95,
+            &quot;seconds&quot;: 0.0188845,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 96,
+            &quot;seconds&quot;: 0.012156,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 97,
+            &quot;seconds&quot;: 0.0150032,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 98,
+            &quot;seconds&quot;: 0.0186629,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          },
+          {
+            &quot;epoch&quot;: 99,
+            &quot;seconds&quot;: 0.0106341,
+            &quot;steps&quot;: 8,
+            &quot;status&quot;: &quot;ok&quot;
+          }
+        ],
+        &quot;completed_steps&quot;: 800,
+        &quot;initial_parameters&quot;: [
+          &quot;c1f6232c6f7fdf1b3c39128a97b56bcbe1eadd4225e58ad993ae68b795cb8359&quot;,
+          &quot;e286f1cf5870c779cbc68906685a2366863c39c83d1c8902b2d10021a667d443&quot;,
+          &quot;f80b5c024b6bc1140f1621dc0eb5e3d41e8187960c6e83d81bbb6c7ed0b9998a&quot;,
+          &quot;14e2f4526e289c6c0c5985adc6c78e47fe384041445d01f35df62ef96637db8c&quot;
+        ],
+        &quot;initial_training_quality&quot;: {
+          &quot;loss&quot;: 0.7035010457038879,
+          &quot;accuracy&quot;: 0.1328125
+        },
+        &quot;initial_held_out_quality&quot;: {
+          &quot;loss&quot;: 0.7038382887840271,
+          &quot;accuracy&quot;: 0.0546875
+        },
+        &quot;stage_seconds&quot;: {
+          &quot;tensor_copy_seconds&quot;: 9.25e-05,
+          &quot;warmup_seconds&quot;: 0.0027025,
+          &quot;initialization_seconds&quot;: 0.0006723,
+          &quot;initial_quality_seconds&quot;: 0.0022642,
+          &quot;training_wall_seconds&quot;: 1.7629009,
+          &quot;final_quality_seconds&quot;: 0.0027957
+        },
+        &quot;final_training_quality&quot;: {
+          &quot;loss&quot;: 0.2698342204093933,
+          &quot;accuracy&quot;: 1.0
+        },
+        &quot;final_held_out_quality&quot;: {
+          &quot;loss&quot;: 0.26946964859962463,
+          &quot;accuracy&quot;: 1.0
+        },
+        &quot;final_parameters&quot;: [
+          &quot;94367278e770f22a46b612ba114df12efeda63460584122878a4aabaaf98e821&quot;,
+          &quot;6dba0a23da2fdb8949c8fa6ce17779aad54c095b1506ccf4919b5b8fef3f3e75&quot;,
+          &quot;ef5a547e0b6bd3c1cf64e13f260868417c57f1c6cb795377e80468b1066af567&quot;,
+          &quot;2daec8167ece12a9cdc1be6f87eef9bbaf884400c127bf9b30fee90270e4e3c6&quot;
+        ],
+        &quot;prediction_seconds&quot;: [
+          0.0006575,
+          0.0006741,
+          0.0005864,
+          0.0005721,
+          0.000693
+        ],
+        &quot;quality_pass&quot;: true
+      }
+    }
+  ],
+  &quot;groups&quot;: [
+    {
+      &quot;training_size&quot;: 128,
+      &quot;training_seconds&quot;: {
+        &quot;trial_ids&quot;: [
+          &quot;size-128-trial-0&quot;,
+          &quot;size-128-trial-1&quot;,
+          &quot;size-128-trial-2&quot;
+        ],
+        &quot;n&quot;: 3,
+        &quot;mean&quot;: 0.6312346,
+        &quot;median&quot;: 0.6241744,
+        &quot;min&quot;: 0.6147688,
+        &quot;max&quot;: 0.6547606,
+        &quot;sample_sd&quot;: 0.02090982627474462
+      },
+      &quot;prediction_trial_median_seconds&quot;: {
+        &quot;trial_ids&quot;: [
+          &quot;size-128-trial-0&quot;,
+          &quot;size-128-trial-1&quot;,
+          &quot;size-128-trial-2&quot;
+        ],
+        &quot;n&quot;: 3,
+        &quot;mean&quot;: 0.0006741666666666667,
+        &quot;median&quot;: 0.0006373,
+        &quot;min&quot;: 0.0005673,
+        &quot;max&quot;: 0.0008179,
+        &quot;sample_sd&quot;: 0.0001293037251332433
+      },
+      &quot;held_out_accuracy&quot;: {
+        &quot;trial_ids&quot;: [
+          &quot;size-128-trial-0&quot;,
+          &quot;size-128-trial-1&quot;,
+          &quot;size-128-trial-2&quot;
+        ],
+        &quot;n&quot;: 3,
+        &quot;mean&quot;: 0.9947916666666666,
+        &quot;median&quot;: 1.0,
+        &quot;min&quot;: 0.984375,
+        &quot;max&quot;: 1.0,
+        &quot;sample_sd&quot;: 0.009021097956087902
+      },
+      &quot;held_out_loss&quot;: {
+        &quot;trial_ids&quot;: [
+          &quot;size-128-trial-0&quot;,
+          &quot;size-128-trial-1&quot;,
+          &quot;size-128-trial-2&quot;
+        ],
+        &quot;n&quot;: 3,
+        &quot;mean&quot;: 0.5485820472240448,
+        &quot;median&quot;: 0.5189265012741089,
+        &quot;min&quot;: 0.4900100529193878,
+        &quot;max&quot;: 0.6368095874786377,
+        &quot;sample_sd&quot;: 0.07776319432028671
+      }
+    },
+    {
+      &quot;training_size&quot;: 256,
+      &quot;training_seconds&quot;: {
+        &quot;trial_ids&quot;: [
+          &quot;size-256-trial-0&quot;,
+          &quot;size-256-trial-1&quot;,
+          &quot;size-256-trial-2&quot;
+        ],
+        &quot;n&quot;: 3,
+        &quot;mean&quot;: 1.1944749000000001,
+        &quot;median&quot;: 1.1819066,
+        &quot;min&quot;: 1.1586472,
+        &quot;max&quot;: 1.2428709,
+        &quot;sample_sd&quot;: 0.043495741562709286
+      },
+      &quot;prediction_trial_median_seconds&quot;: {
+        &quot;trial_ids&quot;: [
+          &quot;size-256-trial-0&quot;,
+          &quot;size-256-trial-1&quot;,
+          &quot;size-256-trial-2&quot;
+        ],
+        &quot;n&quot;: 3,
+        &quot;mean&quot;: 0.0006899666666666666,
+        &quot;median&quot;: 0.0006575,
+        &quot;min&quot;: 0.0006238,
+        &quot;max&quot;: 0.0007886,
+        &quot;sample_sd&quot;: 8.706505230764714e-05
+      },
+      &quot;held_out_accuracy&quot;: {
+        &quot;trial_ids&quot;: [
+          &quot;size-256-trial-0&quot;,
+          &quot;size-256-trial-1&quot;,
+          &quot;size-256-trial-2&quot;
+        ],
+        &quot;n&quot;: 3,
+        &quot;mean&quot;: 1.0,
+        &quot;median&quot;: 1.0,
+        &quot;min&quot;: 1.0,
+        &quot;max&quot;: 1.0,
+        &quot;sample_sd&quot;: 0.0
+      },
+      &quot;held_out_loss&quot;: {
+        &quot;trial_ids&quot;: [
+          &quot;size-256-trial-0&quot;,
+          &quot;size-256-trial-1&quot;,
+          &quot;size-256-trial-2&quot;
+        ],
+        &quot;n&quot;: 3,
+        &quot;mean&quot;: 0.19725645581881204,
+        &quot;median&quot;: 0.16418324410915375,
+        &quot;min&quot;: 0.15811647474765778,
+        &quot;max&quot;: 0.26946964859962463,
+        &quot;sample_sd&quot;: 0.06261198233022572
+      }
+    }
+  ],
+  &quot;context&quot;: {
+    &quot;provenance&quot;: &quot;native&quot;,
+    &quot;python&quot;: &quot;3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]&quot;,
+    &quot;host_architecture&quot;: &quot;ARM64&quot;,
+    &quot;interpreter&quot;: &quot;MSC v.1944 64 bit (AMD64)&quot;,
+    &quot;os&quot;: &quot;Windows-11-10.0.26200-SP0&quot;,
+    &quot;hardware&quot;: {
+      &quot;schema_version&quot;: &quot;0.1&quot;,
+      &quot;collected_at&quot;: &quot;2026-10-22T09:11:22.009638+00:00&quot;,
+      &quot;system&quot;: {
+        &quot;operating_system&quot;: &quot;Windows&quot;,
+        &quot;os_release&quot;: &quot;11&quot;,
+        &quot;architecture&quot;: &quot;ARM64&quot;,
+        &quot;python_version&quot;: &quot;3.14.7&quot;,
+        &quot;physical_cpu_core_count&quot;: 12,
+        &quot;logical_cpu_count&quot;: 12
+      },
+      &quot;devices&quot;: [
+        {
+          &quot;device_id&quot;: &quot;cpu_0&quot;,
+          &quot;name&quot;: &quot;Snapdragon(R) X 12-core X1E80100 @ 3.40 GHz&quot;,
+          &quot;manufacturer&quot;: &quot;Qualcomm Technologies Inc&quot;,
+          &quot;sources&quot;: [
+            &quot;windows_cim&quot;
+          ],
+          &quot;device_type&quot;: &quot;cpu&quot;,
+          &quot;attributes&quot;: {
+            &quot;scope&quot;: &quot;package&quot;,
+            &quot;physical_core_count&quot;: 12,
+            &quot;logical_processor_count&quot;: 12
+          }
+        },
+        {
+          &quot;device_id&quot;: &quot;gpu_0&quot;,
+          &quot;name&quot;: &quot;Qualcomm(R) Adreno(TM) X1-85 GPU&quot;,
+          &quot;manufacturer&quot;: &quot;Qualcomm Incorporated&quot;,
+          &quot;sources&quot;: [
+            &quot;windows_cim&quot;
+          ],
+          &quot;device_type&quot;: &quot;gpu&quot;,
+          &quot;attributes&quot;: {
+            &quot;integrated&quot;: null,
+            &quot;driver_name&quot;: null,
+            &quot;driver_version&quot;: &quot;31.0.133.1&quot;,
+            &quot;pci_address&quot;: null
+          }
+        },
+        {
+          &quot;device_id&quot;: &quot;memory_0&quot;,
+          &quot;name&quot;: &quot;System memory&quot;,
+          &quot;manufacturer&quot;: null,
+          &quot;sources&quot;: [
+            &quot;psutil.virtual_memory&quot;
+          ],
+          &quot;device_type&quot;: &quot;memory&quot;,
+          &quot;attributes&quot;: {
+            &quot;memory_role&quot;: &quot;system&quot;,
+            &quot;total_bytes&quot;: 16757260288
+          }
+        }
+      ],
+      &quot;collection_results&quot;: {
+        &quot;cpu&quot;: {
+          &quot;status&quot;: &quot;ok&quot;,
+          &quot;message&quot;: null
+        },
+        &quot;gpu&quot;: {
+          &quot;status&quot;: &quot;ok&quot;,
+          &quot;message&quot;: null
+        },
+        &quot;memory&quot;: {
+          &quot;status&quot;: &quot;ok&quot;,
+          &quot;message&quot;: null
+        }
+      }
+    },
+    &quot;source_hashes&quot;: {
+      &quot;hardware_benchmark/__init__.py&quot;: &quot;03f8424a32fd231f867381366ca53bad142fb9f6fbf1c7018b736a001e28d329&quot;,
+      &quot;hardware_benchmark/__main__.py&quot;: &quot;ca82e8c5ab6ba899719864de4bb52b0a9e7320e822327e00a9c8b7d2e63478d7&quot;,
+      &quot;hardware_benchmark/benchmarks/__init__.py&quot;: &quot;4e9d9fc8ab9c8c5f4f487ab06f24399fd73d07951cf155eabcf239c1e9a2baf6&quot;,
+      &quot;hardware_benchmark/benchmarks/cnn.py&quot;: &quot;ab25c4c6c47d01e78ffb9c0e65a876e435cddf76d6ecc955274eeaae68d89b62&quot;,
+      &quot;hardware_benchmark/benchmarks/cnn_config.py&quot;: &quot;0a652cf0ec34cb7eaae45645a801801d7ffb7c9c8f74aeff5e9a0e149b76812b&quot;,
+      &quot;hardware_benchmark/benchmarks/cpu_baseline.py&quot;: &quot;55b21c4ca6a4711a5f413961d5f4057d9abc19c62f7436a7109f145a83831301&quot;,
+      &quot;hardware_benchmark/benchmarks/ml_runtime.py&quot;: &quot;7a286fce873940db7dfc76a31d847f085a00369a64ae07dc5180f2cb828ec845&quot;,
+      &quot;hardware_benchmark/benchmarks/random_forest.py&quot;: &quot;836d59d5e4fc1abde8f34f7c1fe9501e438579e07d0ddc066d0bfeba102dcf2d&quot;,
+      &quot;hardware_benchmark/benchmarks/torch_runtime.py&quot;: &quot;641b05f4517be424fb4423ec3525f82979b8b5b355f56914aad8961fb1b2ffa5&quot;,
+      &quot;hardware_benchmark/benchmarks/torch_training.py&quot;: &quot;44e016459b1511b8fd6200f7d2e78d78e98e372eea1178f5dc7976fa67b907a2&quot;,
+      &quot;hardware_benchmark/cli.py&quot;: &quot;c2218ec5b5e8e216cf3281b47c0b9b1bb960534078f5ca2c5e62493cd2325e0a&quot;,
+      &quot;hardware_benchmark/cnn_cli.py&quot;: &quot;fa31499fa86cb053ebbf99c337330b4a1dccea35be0591bc82e55a0aa508ed4f&quot;,
+      &quot;hardware_benchmark/comparison_cli.py&quot;: &quot;59ab5b10ec0b1f61b458ddbe6f419093fd5e378fcf1fdf0fbdcdb068117f756e&quot;,
+      &quot;hardware_benchmark/datasets/__init__.py&quot;: &quot;5e55fcd49edcc4fc1c378e77cbb0071652b0ad1bd6b11626f2cc6988d7287f91&quot;,
+      &quot;hardware_benchmark/datasets/cnn.py&quot;: &quot;2dd4e9d3d940046f6b8ba8c0cb22e832dda2ce7e944fea5447bdf3a9b8c2fe30&quot;,
+      &quot;hardware_benchmark/datasets/random_forest.py&quot;: &quot;219c42fb5c7e92af6e44eb0eb8ee8e92aee0e837460db382a98011cb05330e37&quot;,
+      &quot;hardware_benchmark/datasets/torch_cnn.py&quot;: &quot;19595db13c08b9f9bca57c839f5f57833909aa6e9e34db287f7c9c89b2ee195f&quot;,
+      &quot;hardware_benchmark/desktop/__init__.py&quot;: &quot;893b31e4cc766731638f6470db276747971ab129fbaab71e3349e38747a70f9f&quot;,
+      &quot;hardware_benchmark/desktop/__main__.py&quot;: &quot;23d239f28461463d29e608537bb3ad507b789b6fa54f79508a795343bb65fb2e&quot;,
+      &quot;hardware_benchmark/desktop/app.py&quot;: &quot;46c2f40bb5e2cf42e2986bdbe8ca87948e0dd7d8c82726559cbec924635b243b&quot;,
+      &quot;hardware_benchmark/desktop/controller.py&quot;: &quot;3d2f85bc962d8aed06768b66d02048430fa2afd8ac5b7ddff29409715e7b2ea5&quot;,
+      &quot;hardware_benchmark/desktop/custom_controller.py&quot;: &quot;818b3d104e97245875c16a74839d68111fbe01b00eea72b77c245529b7a2dd97&quot;,
+      &quot;hardware_benchmark/desktop/custom_window.py&quot;: &quot;d3377b2a9050013a7a8ab5cf196ee642468d406a10326ab624619ae6094f7b14&quot;,
+      &quot;hardware_benchmark/desktop/profiles.py&quot;: &quot;f064d51b4b3ff24ae055f7ce185ef3839acf0fa4279dce9c7540f5eeb7c1877e&quot;,
+      &quot;hardware_benchmark/desktop/session.py&quot;: &quot;9fb7c50e2d72dcc6d351fdb8639293a9379e3e35cecef77086600c0af7e553b3&quot;,
+      &quot;hardware_benchmark/desktop/torch_controller.py&quot;: &quot;ae304c0876b0d2acd434389152d064bae09365160d7ce5d2244635f7a47bd548&quot;,
+      &quot;hardware_benchmark/desktop/worker.py&quot;: &quot;e84815c6e5cde0a6e8860ed86a80846dec4342018239f1be885c88b7e245447c&quot;,
+      &quot;hardware_benchmark/discovery/__init__.py&quot;: &quot;1cd4ed2a3029ded984c3bad9ace3b618ceee89d9bebb79330dc5f85224d9efaf&quot;,
+      &quot;hardware_benchmark/discovery/commands.py&quot;: &quot;e866c55c7b89ef2a169274972fcc30459f7ecf99513183f05dea918410316e38&quot;,
+      &quot;hardware_benchmark/discovery/cpu.py&quot;: &quot;b093917dca2362f990337b51c10b525bb1fdc4e78730e1065825a777c947bf5c&quot;,
+      &quot;hardware_benchmark/discovery/devices.py&quot;: &quot;18f2b8b9a8ed6ed1d9b29b7f29703ba38e978114e6f27d3fe99ebd1646465d86&quot;,
+      &quot;hardware_benchmark/discovery/gpu.py&quot;: &quot;6e33f375b7c187af92ac43da553a6528ed1b2fcac97665e3956cb9a25884150c&quot;,
+      &quot;hardware_benchmark/discovery/memory.py&quot;: &quot;6ce58a1d8c0f9a4d28f045f1fc7cfc593a00f18f97400d5c8ea8695938363af7&quot;,
+      &quot;hardware_benchmark/discovery/models.py&quot;: &quot;ecea83c8689e511e9d9ec7836763fa75550fd2a0fc604353af821a4e691b0b4f&quot;,
+      &quot;hardware_benchmark/discovery/report.py&quot;: &quot;3efa36c805ac8ba0fe836bd57b176a5d06820cf69af95f30ebbee7261bdd1aff&quot;,
+      &quot;hardware_benchmark/discovery/validation.py&quot;: &quot;f37645fc08ee16493a47020514862b0a056083a1039890876025c6882760fd55&quot;,
+      &quot;hardware_benchmark/experiments/__init__.py&quot;: &quot;c36d0cfbc5ec5e8ad2a8cbfbcb5d6bf15e37f7a6abeaedcb5d35110648d67d25&quot;,
+      &quot;hardware_benchmark/experiments/cnn.py&quot;: &quot;89d1573c23a5995ea86fe8dfc9cfd063179babc34caa796cffa8ce64732d8473&quot;,
+      &quot;hardware_benchmark/experiments/cnn_plan.py&quot;: &quot;c2b7d0da042b0ec1878f9add08f60f44ee51d3244c859038feb04b673bf0a730&quot;,
+      &quot;hardware_benchmark/experiments/comparison_cases.py&quot;: &quot;b9be48abc126c8ac4422fcfc97575278dd7d8f68fddf62fd375f8705f7197b24&quot;,
+      &quot;hardware_benchmark/experiments/cpu_comparison.py&quot;: &quot;9db7d4f4377092d95162e0ccfa7ff4a119f5a68f3112bc0f5e1b32022a179dc2&quot;,
+      &quot;hardware_benchmark/experiments/rf_comparison.py&quot;: &quot;e94a67f0fb8dbac045cd2b7a1b40d94a307bcc6e28f0b0f669a5f479cb122035&quot;,
+      &quot;hardware_benchmark/experiments/rf_execution.py&quot;: &quot;86c1559bb5fb25992cf690e47857d27106b4782c4fca9d6c9d4061d684d1e9d4&quot;,
+      &quot;hardware_benchmark/experiments/rf_presets.py&quot;: &quot;59bbb39979af6b2bade497eaa2f40e52e2744a771d64bcb1c5f0792a3ae016aa&quot;,
+      &quot;hardware_benchmark/experiments/rf_profiles.py&quot;: &quot;8c5c6baf2708ff086baad639baf551117e6e39f08db0ad96b9450d4f73268f0a&quot;,
+      &quot;hardware_benchmark/experiments/rf_supervisor.py&quot;: &quot;f6596cf9509f501ba6254b0fd48c65888151105472481094bd7078c00c7931ee&quot;,
+      &quot;hardware_benchmark/experiments/rf_worker.py&quot;: &quot;753a25d348e8d3162fb6b59e4bc7dc21d96692720c23b3622032fdede682b9a6&quot;,
+      &quot;hardware_benchmark/experiments/torch_cnn_profiles.py&quot;: &quot;c7d594a32177e89583eb94ed14807bda4c95ce9f524d6d9bdef84f807ab80cdd&quot;,
+      &quot;hardware_benchmark/experiments/torch_execution.py&quot;: &quot;09e1474ac7888b89867cf4a340e42ff6deac7bf75ac34682e9790e1efb479e47&quot;,
+      &quot;hardware_benchmark/portable.py&quot;: &quot;5a2f3056c11e02b63a2ca78a0e99d6bb20df1a894c402dff75f2a64d999e6e0b&quot;,
+      &quot;hardware_benchmark/presentation/__init__.py&quot;: &quot;bb800724c7504045f10cdc7ee739342bca9c65367bf3f32c9e712f8e09509061&quot;,
+      &quot;hardware_benchmark/presentation/rf_assets.py&quot;: &quot;df835b90d5bcd2f1370ca99004383c323d3c0869b0eac8936cb4f9f8d6d90985&quot;,
+      &quot;hardware_benchmark/presentation/rf_experiment_render.py&quot;: &quot;5b2125b480c9543186a5633132b71b0a470987663b40bb7b999c5a1196366df9&quot;,
+      &quot;hardware_benchmark/presentation/rf_html.py&quot;: &quot;be0ab452eff7174ebba7fb3cecb64b84c739a99d37c5b45a08e6097d0fafe4fb&quot;,
+      &quot;hardware_benchmark/reporting.py&quot;: &quot;dea0f2e7ed245b0e5735f312b4239dfcc7c09b470562cebad9c68a3c70a4e12d&quot;,
+      &quot;hardware_benchmark/reports/__init__.py&quot;: &quot;f800dff65db81442fedf1b1a9ec81dcbe348e5e5f5cf358af9de74c268b7f8d9&quot;,
+      &quot;hardware_benchmark/reports/cnn.py&quot;: &quot;b8496c19afbac4e5624a476fcb32c33a81bf8ae636312168f2084813ca4c19f7&quot;,
+      &quot;hardware_benchmark/reports/comparison.py&quot;: &quot;031c1a133559bc6db9ade600cfbf012df0c75ad33feaab5853f47ed90918005b&quot;,
+      &quot;hardware_benchmark/reports/export.py&quot;: &quot;4e6e6e8df08a60420cb2491ab141c75fae8dc2decd2ac6f9d10743b792cd5278&quot;,
+      &quot;hardware_benchmark/reports/markdown.py&quot;: &quot;7a1fc018ebfb64399d5768109ceb9bc683c8cd0a765d34aa66e89bfbf915930f&quot;,
+      &quot;hardware_benchmark/reports/reader.py&quot;: &quot;69e84f17a051a890aa83ddb72c2a58473a8d9fb0023c6e097b8f9eeb1771b1e5&quot;,
+      &quot;hardware_benchmark/reports/rf_experiment_evidence.py&quot;: &quot;169eb1e07a821043351318c69cf9aa5d1298b7be72a1ed8e3ff45329817d5cee&quot;,
+      &quot;hardware_benchmark/reports/rf_experiment_summary.py&quot;: &quot;7f36e969264ca073371f22c45e1f88b020bffc263a5566af04bc56c176ce83c0&quot;,
+      &quot;hardware_benchmark/reports/rf_summary.py&quot;: &quot;246a29b618b16ca9b8a264f29cc411cfe234560315b970ebb8d4ffe258a3814e&quot;,
+      &quot;hardware_benchmark/reports/rf_validation.py&quot;: &quot;469b057ac29fd438bb957b47b0c1e4766b6fce65e4e5bf780773b32359ebc7bd&quot;,
+      &quot;hardware_benchmark/reports/torch_report.py&quot;: &quot;e33a1a4fdd0049056bacd5aa405e095cffcde2239fc6a2ef475cda5fa39f4db7&quot;,
+      &quot;hardware_benchmark/reports/validation.py&quot;: &quot;cab38cfba181837f37c71f33ab53b79ea31151fe05d933b07305771e80cc1663&quot;,
+      &quot;hardware_benchmark/rf_cli.py&quot;: &quot;098680dca1460f4c63b5d4675d5c7ead07687fb1348f84fcb2fca1c71a3e36d5&quot;,
+      &quot;hardware_benchmark/rf_experiment_cli.py&quot;: &quot;1dc2744d47e8ea2fcbcc62f3549b8c497fb68ee975689eabb33bf8ce00ddd641&quot;,
+      &quot;hardware_benchmark/storage.py&quot;: &quot;e32a44544b28ff604cf622db81faf4829c79dc66a301e3714ada08b4b64d9dbe&quot;,
+      &quot;hardware_benchmark/torch_cli.py&quot;: &quot;8cb23740ce6ee811ed052ed66a861ec5961b87fc54971255bd2efba833994d41&quot;
+    },
+    &quot;numpy&quot;: &quot;2.5.4&quot;,
+    &quot;requested_device&quot;: &quot;cpu&quot;,
+    &quot;effective_device&quot;: &quot;cpu&quot;,
+    &quot;requested_threads&quot;: {
+      &quot;intraop&quot;: 1,
+      &quot;interop&quot;: 1
+    },
+    &quot;effective_threads&quot;: {
+      &quot;intraop&quot;: 1,
+      &quot;interop&quot;: 1
+    },
+    &quot;thread_environment&quot;: {
+      &quot;OMP_NUM_THREADS&quot;: null,
+      &quot;MKL_NUM_THREADS&quot;: null,
+      &quot;OPENBLAS_NUM_THREADS&quot;: null
+    },
+    &quot;torch&quot;: &quot;2.14.1+cpu&quot;,
+    &quot;runtime_build&quot;: &quot;PyTorch built with:\n  - C++ Version: 202002\n  - MSVC 194234444\n  - Intel(R) oneAPI Math Kernel Library Version 2026.1-Product Build 20260612 for Intel(R) 64 architecture applications\n  - Intel(R) MKL-DNN v3.12.0 (Git Hash 80afa71049cd69a3df32adcccb623b12cd7baa22)\n  - OpenMP 2019\n  - LAPACK is enabled (usually provided by MKL)\n  - CPU capability usage: AVX2\n  - Build settings: BLAS_INFO=mkl, BUILD_TYPE=Release, COMMIT_SHA=5c4886908584029761b579af026dcfb627c84070, CUDA_FLAGS= -DLIBCUDACXX_ENABLE_SIMPLIFIED_COMPLEX_OPERATIONS -Xcompiler /Zc:__cplusplus -Xcompiler /Zc:preprocessor -Xcompiler /w -w -Xcompiler /FS -Xfatbin -compress-all  -Xcompiler=/wd4819,/wd4503,/wd4190,/wd4244,/wd4251,/wd4275,/wd4522 -Wno-deprecated-gpu-targets --expt-extended-lambda -DCUB_WRAPPED_NAMESPACE=at_cuda_detail -DDISABLE_CUSPARSE_DEPRECATED -DCUDA_HAS_FP16=1 -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ -D__CUDA_NO_BFLOAT16_CONVERSIONS__, CXX_COMPILER=C:/actions-runner/_work/pytorch/pytorch/.ci/pytorch/windows/tmp_bin/sccache-cl.exe, CXX_FLAGS=/DWIN32 /D_WINDOWS /EHsc /Zc:__cplusplus /bigobj /FS /utf-8 -DUSE_PTHREADPOOL -DNDEBUG -DUSE_KINETO -DSYMBOLICATE_MOBILE_DEBUG_HANDLE /wd4624 /wd4068 /wd4067 /wd4267 /wd4661 /wd4717 /wd4244 /wd4804 /wd4273, LAPACK_INFO=mkl, PERF_WITH_AVX=1, PERF_WITH_AVX2=1, TORCH_VERSION=2.14.1, USE_CUDA=0, USE_CUDNN=OFF, USE_CUSPARSELT=OFF, USE_GFLAGS=OFF, USE_GLOG=OFF, USE_GLOO=ON, USE_HIPSPARSELT=OFF, USE_MKL=ON, USE_MKLDNN=ON, USE_MPI=OFF, USE_NCCL=OFF, USE_NNPACK=OFF, USE_OPENMP=ON, USE_ROCM=OFF, USE_ROCM_KERNEL_ASSERT=OFF, USE_XCCL=OFF, USE_XPU=OFF, \n&quot;,
+    &quot;effective_fp32_precision&quot;: &quot;ieee&quot;,
+    &quot;deterministic_algorithms&quot;: true,
+    &quot;runtime_import_seconds&quot;: 4.6437904
+  },
+  &quot;datasets&quot;: {
+    &quot;hashes&quot;: {
+      &quot;train_images&quot;: &quot;75f4a1b94afb1ba2a6eebcbbb02405f0b89b19eff920df8890db294bf28e9bba&quot;,
+      &quot;train_labels&quot;: &quot;b93e3fe0fed2c0c1ea77a6a28fb2bbe3247454e53e5b319f2b0e6cefc0096679&quot;,
+      &quot;held_images&quot;: &quot;2a5922971551190c6f65fd61ba325567db4b10efac5f7e82ad76a4306bb67f2b&quot;,
+      &quot;held_labels&quot;: &quot;b60cb39ec0697f337c45388eee57b7105f036f45c1771f9cbb7dff0484504032&quot;,
+      &quot;prefix_128_images&quot;: &quot;e5b10cd37a3ea92a8c8ad11066c0a61517086972d941ed7e1303754b5282ca25&quot;,
+      &quot;prefix_128_labels&quot;: &quot;b60cb39ec0697f337c45388eee57b7105f036f45c1771f9cbb7dff0484504032&quot;
+    },
+    &quot;preparation_seconds&quot;: 0.018846
+  }
+}</pre></details></html>

@@ -1,0 +1,20 @@
+{
+  "verification": "native source Tk widgets, withdrawn windows; no visual review",
+  "session": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\diary\\artifacts\\ce-desktop-01\\native\\custom-770710f2147a42899b90237983db5a22",
+  "outcome": {
+    "status": "completed",
+    "message": "6/6 successful trials. Outcomes: ok: 6. Results: C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\diary\\artifacts\\ce-desktop-01\\native\\custom-770710f2147a42899b90237983db5a22"
+  },
+  "event_loop_iterations": 356,
+  "checks": [
+    "default Start enabled",
+    "six-slot preview",
+    "edit invalidates preview",
+    "save/reload profile",
+    "owned child",
+    "responsive event loop",
+    "six completed outcomes",
+    "report button enabled",
+    "return to default"
+  ]
+}

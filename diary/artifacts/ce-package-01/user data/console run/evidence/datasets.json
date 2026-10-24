@@ -1,0 +1,56 @@
+{
+  "generation_seconds": 0.0031964999943738803,
+  "training": {
+    "1024": {
+      "recipe": "rf-linear-labels-v1",
+      "rng": "PCG64",
+      "seed": 42,
+      "numpy": "2.5.4",
+      "rows": 1024,
+      "features": 16,
+      "x_dtype": "<f4",
+      "y_dtype": "|u1",
+      "layout": "C",
+      "x_sha256": "a106de53bc8f4fb45dc3b283453cd0824fd0d25a268ede80f3dd1dfd42053966",
+      "y_sha256": "de521d347597eae388f092f09866efc54c9511a8813fad283981894f38cc60c3",
+      "class_counts": [
+        527,
+        497
+      ]
+    },
+    "4096": {
+      "recipe": "rf-linear-labels-v1",
+      "rng": "PCG64",
+      "seed": 42,
+      "numpy": "2.5.4",
+      "rows": 4096,
+      "features": 16,
+      "x_dtype": "<f4",
+      "y_dtype": "|u1",
+      "layout": "C",
+      "x_sha256": "6b88d9e9e4cb6331a07afdf9505f17e9812e2b5ba136e69ae66fc0febcc6f329",
+      "y_sha256": "9276eed91816052785bd79d12f8871f5ba17d21b10e6d06956ece5e917e44ed6",
+      "class_counts": [
+        2091,
+        2005
+      ]
+    }
+  },
+  "evaluation": {
+    "recipe": "rf-linear-labels-v1",
+    "rng": "PCG64",
+    "seed": 43,
+    "numpy": "2.5.4",
+    "rows": 2048,
+    "features": 16,
+    "x_dtype": "<f4",
+    "y_dtype": "|u1",
+    "layout": "C",
+    "x_sha256": "06e520ae82824ea39f4645c3d74b09e0f2677d5e7a019a18b382fd88fc71e40f",
+    "y_sha256": "80f7bf6b7f1406ae005b55fdf663f6d600aeeb0ec74f6fdf3348e69ad708916f",
+    "class_counts": [
+      1037,
+      1011
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+$ C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\.venv\Scripts\python.exe -m ruff format --check .
+147 files already formatted
+
+exit_code=0

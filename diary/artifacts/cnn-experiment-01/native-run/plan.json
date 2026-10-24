@@ -1,0 +1,216 @@
+{
+  "format": "cnn-session-1",
+  "session_id": "b271bd83-ad92-4d37-9acf-b872f19fe0b6",
+  "created_at": "2026-10-19T22:21:14.309528+00:00",
+  "preview": {
+    "plan": {
+      "format": "cnn-plan-1",
+      "question": "How do image dimensions change fixed-epoch CNN training and held-out quality?",
+      "varied_axes": [
+        "rows",
+        "columns"
+      ],
+      "trials": 2,
+      "cases": [
+        {
+          "name": "images-8",
+          "config": {
+            "rows": 8,
+            "columns": 8,
+            "examples": 64,
+            "evaluation_examples": 64,
+            "seed": 42,
+            "model_seed": 7,
+            "epochs": 20,
+            "batch_size": 16,
+            "learning_rate": 0.5
+          }
+        },
+        {
+          "name": "images-12",
+          "config": {
+            "rows": 12,
+            "columns": 12,
+            "examples": 64,
+            "evaluation_examples": 64,
+            "seed": 42,
+            "model_seed": 7,
+            "epochs": 20,
+            "batch_size": 16,
+            "learning_rate": 0.5
+          }
+        }
+      ]
+    },
+    "plan_sha256": "73fe67340ed7949c2fe377ca14a75c953ca51cb641d2c8100a2c3d74323aeab7",
+    "workload": "numpy-cnn-sgd-1",
+    "dataset_recipe": "lines-1",
+    "target": "cpu",
+    "dtype": "float64",
+    "trial_count": 4,
+    "cases": [
+      {
+        "name": "images-8",
+        "convolution_multiply_adds": 5640192,
+        "managed_bytes_estimate": 565248,
+        "updates_per_trial": 80,
+        "parameter_count": 50
+      },
+      {
+        "name": "images-12",
+        "convolution_multiply_adds": 15667200,
+        "managed_bytes_estimate": 1417216,
+        "updates_per_trial": 80,
+        "parameter_count": 50
+      }
+    ],
+    "hard_timeout_seconds": null,
+    "effective_thread_count": null,
+    "memory_limit_enforced": false
+  },
+  "context": {
+    "host_label": "local-windows-desktop",
+    "source_revision": "private-revision-046+CNN-EXPERIMENT-01-dirty; see source_hashes",
+    "source_hashes": {
+      "__init__.py": "03f8424a32fd231f867381366ca53bad142fb9f6fbf1c7018b736a001e28d329",
+      "__main__.py": "ca82e8c5ab6ba899719864de4bb52b0a9e7320e822327e00a9c8b7d2e63478d7",
+      "benchmarks/__init__.py": "4e9d9fc8ab9c8c5f4f487ab06f24399fd73d07951cf155eabcf239c1e9a2baf6",
+      "benchmarks/cnn.py": "047293ed6459f494e834b3ece8f7b2cad04fbf2a3f55bd7c9c37418544bae8b8",
+      "benchmarks/cnn_config.py": "051165ae852911526b34a2624cb81bb521cc57d70d5e87690cf4eee2c76af4cc",
+      "benchmarks/cpu_baseline.py": "55b21c4ca6a4711a5f413961d5f4057d9abc19c62f7436a7109f145a83831301",
+      "benchmarks/ml_runtime.py": "7a286fce873940db7dfc76a31d847f085a00369a64ae07dc5180f2cb828ec845",
+      "benchmarks/random_forest.py": "67848d5457f933e9277aa89ad72cad39f30769e76c7cbd9aae3c4f0121b34247",
+      "cli.py": "4bbc2175a0529f8907fddd05788199955c9c55335ec869c96dda5d3bfad5b198",
+      "cnn_cli.py": "2d3d70e0e8f335feef86d2f873da55810df47a5adfe59e4d864e2bfbd7758d3c",
+      "comparison_cli.py": "59ab5b10ec0b1f61b458ddbe6f419093fd5e378fcf1fdf0fbdcdb068117f756e",
+      "datasets/__init__.py": "5e55fcd49edcc4fc1c378e77cbb0071652b0ad1bd6b11626f2cc6988d7287f91",
+      "datasets/cnn.py": "0c15719de124dda1207d5f59fa7d44fae379aa67229492087b9241566fc42c9a",
+      "datasets/random_forest.py": "219c42fb5c7e92af6e44eb0eb8ee8e92aee0e837460db382a98011cb05330e37",
+      "desktop/__init__.py": "893b31e4cc766731638f6470db276747971ab129fbaab71e3349e38747a70f9f",
+      "desktop/__main__.py": "9a00bb36f9da183a052384e91b1c13be3e44239ff4657d08b4a6948efea2f18c",
+      "desktop/app.py": "0f8582d765e729a8abad9e2ec5357b97b96f03abd4aaf6d14a12f19a7d821411",
+      "desktop/controller.py": "3d2f85bc962d8aed06768b66d02048430fa2afd8ac5b7ddff29409715e7b2ea5",
+      "desktop/session.py": "9fb7c50e2d72dcc6d351fdb8639293a9379e3e35cecef77086600c0af7e553b3",
+      "desktop/worker.py": "e84815c6e5cde0a6e8860ed86a80846dec4342018239f1be885c88b7e245447c",
+      "discovery/__init__.py": "1cd4ed2a3029ded984c3bad9ace3b618ceee89d9bebb79330dc5f85224d9efaf",
+      "discovery/commands.py": "e866c55c7b89ef2a169274972fcc30459f7ecf99513183f05dea918410316e38",
+      "discovery/cpu.py": "b093917dca2362f990337b51c10b525bb1fdc4e78730e1065825a777c947bf5c",
+      "discovery/devices.py": "18f2b8b9a8ed6ed1d9b29b7f29703ba38e978114e6f27d3fe99ebd1646465d86",
+      "discovery/gpu.py": "6e33f375b7c187af92ac43da553a6528ed1b2fcac97665e3956cb9a25884150c",
+      "discovery/memory.py": "6ce58a1d8c0f9a4d28f045f1fc7cfc593a00f18f97400d5c8ea8695938363af7",
+      "discovery/models.py": "ecea83c8689e511e9d9ec7836763fa75550fd2a0fc604353af821a4e691b0b4f",
+      "discovery/report.py": "3efa36c805ac8ba0fe836bd57b176a5d06820cf69af95f30ebbee7261bdd1aff",
+      "discovery/validation.py": "f37645fc08ee16493a47020514862b0a056083a1039890876025c6882760fd55",
+      "experiments/__init__.py": "c36d0cfbc5ec5e8ad2a8cbfbcb5d6bf15e37f7a6abeaedcb5d35110648d67d25",
+      "experiments/cnn.py": "eb82c28d874efdfde951d6433ab383bd19b4a05adb621ca9474e24b44497f2f5",
+      "experiments/cnn_plan.py": "5a96086a244bb63d39439fb96a2755c968704fbe5079b74047216f06ee478a7d",
+      "experiments/comparison_cases.py": "b9be48abc126c8ac4422fcfc97575278dd7d8f68fddf62fd375f8705f7197b24",
+      "experiments/cpu_comparison.py": "9db7d4f4377092d95162e0ccfa7ff4a119f5a68f3112bc0f5e1b32022a179dc2",
+      "experiments/rf_comparison.py": "e94a67f0fb8dbac045cd2b7a1b40d94a307bcc6e28f0b0f669a5f479cb122035",
+      "presentation/__init__.py": "bb800724c7504045f10cdc7ee739342bca9c65367bf3f32c9e712f8e09509061",
+      "presentation/rf_assets.py": "df835b90d5bcd2f1370ca99004383c323d3c0869b0eac8936cb4f9f8d6d90985",
+      "presentation/rf_html.py": "be0ab452eff7174ebba7fb3cecb64b84c739a99d37c5b45a08e6097d0fafe4fb",
+      "reporting.py": "dea0f2e7ed245b0e5735f312b4239dfcc7c09b470562cebad9c68a3c70a4e12d",
+      "reports/__init__.py": "f800dff65db81442fedf1b1a9ec81dcbe348e5e5f5cf358af9de74c268b7f8d9",
+      "reports/cnn.py": "83a7b4c8f4ed18d5f72ae5357bd33b67c759cc727e2bd3a7bc8c963d755297ed",
+      "reports/comparison.py": "031c1a133559bc6db9ade600cfbf012df0c75ad33feaab5853f47ed90918005b",
+      "reports/export.py": "4e6e6e8df08a60420cb2491ab141c75fae8dc2decd2ac6f9d10743b792cd5278",
+      "reports/markdown.py": "7a1fc018ebfb64399d5768109ceb9bc683c8cd0a765d34aa66e89bfbf915930f",
+      "reports/reader.py": "69e84f17a051a890aa83ddb72c2a58473a8d9fb0023c6e097b8f9eeb1771b1e5",
+      "reports/rf_summary.py": "246a29b618b16ca9b8a264f29cc411cfe234560315b970ebb8d4ffe258a3814e",
+      "reports/rf_validation.py": "469b057ac29fd438bb957b47b0c1e4766b6fce65e4e5bf780773b32359ebc7bd",
+      "reports/validation.py": "cab38cfba181837f37c71f33ab53b79ea31151fe05d933b07305771e80cc1663",
+      "rf_cli.py": "098680dca1460f4c63b5d4675d5c7ead07687fb1348f84fcb2fca1c71a3e36d5",
+      "storage.py": "e32a44544b28ff604cf622db81faf4829c79dc66a301e3714ada08b4b64d9dbe"
+    },
+    "provenance": "native",
+    "hardware": {
+      "schema_version": "0.1",
+      "collected_at": "2026-10-19T22:21:14.318591+00:00",
+      "system": {
+        "operating_system": "Windows",
+        "os_release": "11",
+        "architecture": "ARM64",
+        "python_version": "3.14.7",
+        "physical_cpu_core_count": 12,
+        "logical_cpu_count": 12
+      },
+      "devices": [
+        {
+          "device_id": "cpu_0",
+          "name": "Snapdragon(R) X 12-core X1E80100 @ 3.40 GHz",
+          "manufacturer": "Qualcomm Technologies Inc",
+          "sources": [
+            "windows_cim"
+          ],
+          "device_type": "cpu",
+          "attributes": {
+            "scope": "package",
+            "physical_core_count": 12,
+            "logical_processor_count": 12
+          }
+        },
+        {
+          "device_id": "gpu_0",
+          "name": "Qualcomm(R) Adreno(TM) X1-85 GPU",
+          "manufacturer": "Qualcomm Incorporated",
+          "sources": [
+            "windows_cim"
+          ],
+          "device_type": "gpu",
+          "attributes": {
+            "integrated": null,
+            "driver_name": null,
+            "driver_version": "31.0.133.1",
+            "pci_address": null
+          }
+        },
+        {
+          "device_id": "memory_0",
+          "name": "System memory",
+          "manufacturer": null,
+          "sources": [
+            "psutil.virtual_memory"
+          ],
+          "device_type": "memory",
+          "attributes": {
+            "memory_role": "system",
+            "total_bytes": 16757260288
+          }
+        }
+      ],
+      "collection_results": {
+        "cpu": {
+          "status": "ok",
+          "message": null
+        },
+        "gpu": {
+          "status": "ok",
+          "message": null
+        },
+        "memory": {
+          "status": "ok",
+          "message": null
+        }
+      }
+    },
+    "runtime": {
+      "application": "0.1.0",
+      "python": "3.14.7",
+      "numpy": "2.5.4",
+      "psutil": "7.2.2",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "machine": "ARM64",
+      "thread_environment": {
+        "OMP_NUM_THREADS": null,
+        "OPENBLAS_NUM_THREADS": null,
+        "MKL_NUM_THREADS": null,
+        "NUMEXPR_NUM_THREADS": null
+      },
+      "effective_thread_count": null,
+      "requested_device": "cpu",
+      "placement": "declared_cpu_numpy_backend",
+      "dtype": "float64"
+    }
+  }
+}

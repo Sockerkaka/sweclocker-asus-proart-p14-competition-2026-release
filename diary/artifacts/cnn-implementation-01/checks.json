@@ -1,0 +1,25 @@
+{
+  "date": "2026-10-22",
+  "environment": ".venv (core/RF, torch absent)",
+  "commands": [
+    "python -m pytest -q",
+    "python -m pyright",
+    "python -m ruff check .",
+    "python -m ruff format --check .",
+    "git diff --check"
+  ],
+  "combined_shell_exit": 0,
+  "reported_results": {
+    "pytest": "557 passed",
+    "pyright": "0 errors, 0 warnings, 0 informations",
+    "ruff": "All checks passed",
+    "format": "209 files already formatted"
+  },
+  "captured_final_output": ".............................................. [ 12%]\r\n........................................................................ [ 25%]\r\n........................................................................ [ 38%]\r\n........................................................................ [ 51%]\r\n........................................................................ [ 64%]\r\n........................................................................ [ 77%]\r\n........................................................................ [ 90%]\r\n.....................................................                    [100%]\r\n557 passed in 64.42s (0:01:04)\r\n0 errors, 0 warnings, 0 informations\nAll checks passed!\n209 files already formatted\n",
+  "native_evidence": "native-integration.json",
+  "packaged_evidence": "package-acceptance.json",
+  "visual_acceptance": "Outstanding; no visible GUI/browser claim",
+  "documentation_relative_links_checked": 12,
+  "missing_documentation_targets": [],
+  "final_git_diff_check_exit": 0
+}

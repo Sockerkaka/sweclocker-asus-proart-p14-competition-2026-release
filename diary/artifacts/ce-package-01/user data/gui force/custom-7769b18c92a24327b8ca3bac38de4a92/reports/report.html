@@ -1,0 +1,315 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>RF experiment · Size repeatability</title><style>
+:root{font-family:system-ui,sans-serif;color:#172b3a;background:#eef3f6}
+body{margin:0}main{max-width:1160px;margin:auto;padding:28px}
+h1{font-size:2.1rem;line-height:1.15}h2{margin-top:2rem}
+.card,details,fieldset{background:white;border:1px solid #ccd8df;border-radius:10px;padding:18px;margin:16px 0}
+.muted{color:#455c6b}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:.93rem}
+th,td{text-align:left;border-bottom:1px solid #ccd8df;padding:10px;vertical-align:top}
+th{background:#e8f0f5}caption{text-align:left;font-weight:600;padding:10px 0}
+label{display:inline-block;margin:8px 18px 8px 0}select,button{font:inherit;padding:8px}
+button{cursor:pointer}summary{cursor:pointer;font-weight:600}pre{white-space:pre-wrap;overflow-wrap:anywhere}
+:focus-visible{outline:3px solid #8c3b00;outline-offset:3px}
+.chart svg{min-width:620px;width:100%;height:auto}.chart{overflow:auto}
+.point{fill:#16668b;stroke:white;stroke-width:1.5}.range{stroke:#16668b;stroke-width:2}
+.mean{stroke:#102c3b;stroke-width:4}.baseline{fill:#a84220}
+.sample{fill:none;stroke:#657885}.grid{stroke:#dce4e9}.axis{fill:#344c5b;font-size:12px}
+[hidden]{display:none!important}.badge{font-weight:700}.warning{border-left:4px solid #b15315;padding-left:12px}
+@media(max-width:650px){main{padding:14px}h1{font-size:1.65rem}}
+</style></head><body><main>
+<p class="muted">LOCAL SAVED EVIDENCE · RF EXPERIMENT</p><h1>Size repeatability</h1>
+<p>How do training size and repeated fresh fits affect RF training time, prediction time and held-out quality?</p>
+<div class="card"><strong>0 / 6 successful trials included</strong>
+<p>Selected training rows: 1024, 4096. Requested trials per size: 3. Varied: Training rows (nested prefixes); Independent fresh-fit repetition. Fixed: 16 float32 features; PCG64 seeds 42/43;
+2048 held-out rows; 32 trees, depth ≤ 8, model seed 314159 and n_jobs=1; one untimed prediction warmup and five measured calls per trial.</p>
+<p>Each trial constructs and trains a fresh model. Prediction calls reuse that model.
+The held-out quality score and training-majority baseline are separate from speed.</p></div>
+<details open><summary>Recorded hardware and runtime</summary>
+<p>Session hardware/runtime context is unavailable. See per-trial recorded context.</p></details>
+<details><summary>What do the timings include?</summary><p>Fit measures model.fit, including internal conversions and allocations.
+It excludes data generation, preparation, initialization and external checks. Prediction measures one predict_proba call
+on all 2048 held-out rows, including output allocation. Warmup, validation and checkpoint writes are excluded.
+Shared generation is measured once per session, not once per trial. Quality evaluation uses the final validated probabilities,
+without another hidden prediction.</p></details>
+<h2>Observations and spread</h2>
+<fieldset><legend>Chart selection · tables always show all trials</legend>
+<label>Compatibility group <select id="group"><option value="">No successful group</option></select></label>
+<label><input type="checkbox" data-size-control value="1024" checked>1024 rows</label><label><input type="checkbox" data-size-control value="4096" checked>4096 rows</label>
+<label><input id="samples" type="checkbox">Show within-trial prediction calls</label>
+<button id="reset" type="button">Reset chart selection</button><p id="selection" aria-live="polite"></p></fieldset>
+<p>Blue dots: individual trial observations. Dark tick: mean. Vertical line: observed minimum–maximum,
+not a confidence interval. Orange squares: majority baseline. Hollow dots (optional): calls within
+one model. Time axes are linear, zero-based milliseconds and scale per group/metric; quality is 0–100%.</p>
+<noscript><p>JavaScript is disabled. All charts, tables, raw samples and explanations remain available.</p></noscript>
+<p>No successful compatible observations. No variation or successful measurements can be plotted.</p>
+<h2>Every planned trial</h2><p>Non-success measurements below are completed partial stages only;
+they are excluded from success aggregates. Missing measurements are never zero.</p>
+<div class="scroll"><table id="trials"><caption>One row per independent planned training attempt</caption>
+<thead><tr><th scope="col">Trial</th><th scope="col">Rows</th><th scope="col">Repeat</th><th scope="col">Status</th><th scope="col">Aggregation</th><th scope="col">Fit ms</th><th scope="col">Prediction median ms</th><th scope="col">Calls</th><th scope="col">Accuracy %</th><th scope="col">Baseline %</th><th scope="col">Reason</th></tr></thead>
+<tbody><tr><td>1</td><td>1024</td><td>1</td><td>not_run</td><td>Excluded / incomplete</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Worker ended before this slot</td></tr><tr><td>2</td><td>4096</td><td>1</td><td>not_run</td><td>Excluded / incomplete</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Worker ended before this slot</td></tr><tr><td>3</td><td>1024</td><td>2</td><td>not_run</td><td>Excluded / incomplete</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Worker ended before this slot</td></tr><tr><td>4</td><td>4096</td><td>2</td><td>not_run</td><td>Excluded / incomplete</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Worker ended before this slot</td></tr><tr><td>5</td><td>1024</td><td>3</td><td>not_run</td><td>Excluded / incomplete</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Worker ended before this slot</td></tr><tr><td>6</td><td>4096</td><td>3</td><td>not_run</td><td>Excluded / incomplete</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Worker ended before this slot</td></tr></tbody></table></div>
+<h2>Which observations do the statistics summarize?</h2>
+<p>n/N = successful trials in this compatibility group / all requested trials at this size.
+The listed indices identify every contributing trial. Prediction statistics summarize one median
+per trial, not all prediction calls pooled together. Sample SD uses n−1 and is unavailable for one trial.
+The quality delta is accuracy minus baseline in percentage points.</p>
+<div class="scroll"><table><caption>Successful compatible observations only</caption><thead><tr>
+<th scope="col">Group</th><th scope="col">Rows</th><th scope="col">Trials n/N</th><th scope="col">Trial indices</th><th scope="col">Measure</th><th scope="col">Mean</th><th scope="col">Median</th><th scope="col">Min</th><th scope="col">Max</th><th scope="col">Sample SD</th>
+</tr></thead><tbody></tbody></table></div>
+<h2>Interpretation limits and diagnostics</h2><ul>
+<li>Trials are independent executions with fixed data and model seeds, not independent datasets.</li><li>Prediction calls within one fitted model are timing samples, not independent training trials.</li><li>Only successful compatible trials enter aggregates; partial measurements remain visible separately.</li><li>Sample standard deviation describes observed spread, not a confidence interval; it is unknown for n &lt; 2.</li><li>No overall score, ranking, statistical significance or automatic bottleneck diagnosis is inferred.</li><li>Effective power, thermals, background load and thread counts may be unknown; recorded context is not proof of identical conditions.</li><li>Training sizes use nested prefixes; held-out data is reused, never used for training.</li><li>Serial round-major ordering is not randomized counterbalancing. No hard memory limit or deadline is enforced.</li><li>Session context unavailable/invalid: [Errno 2] No such file or directory: &#x27;C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\diary\\artifacts\\ce-package-01\\user data\\gui force\\custom-7769b18c92a24327b8ca3bac38de4a92\\evidence\\context.json&#x27;</li><li>Dataset preparation evidence unavailable/invalid: [Errno 2] No such file or directory: &#x27;C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\diary\\artifacts\\ce-package-01\\user data\\gui force\\custom-7769b18c92a24327b8ca3bac38de4a92\\evidence\\datasets.json&#x27;</li></ul>
+<h2>Inspect evidence</h2><details><summary>Trial 1 · not_run · raw samples and quality</summary><p>No additional warnings</p><pre>{
+  &quot;index&quot;: 1,
+  &quot;rows&quot;: 1024,
+  &quot;repetition&quot;: 1,
+  &quot;case_key&quot;: &quot;91f6073dca337ed5425ebee790139190af0c0309e3bef4242e67a3fbb4b9d4eb&quot;,
+  &quot;attempt_id&quot;: &quot;f8f4730f-6a92-4882-9927-71b425b536e8&quot;,
+  &quot;status&quot;: &quot;not_run&quot;,
+  &quot;phase&quot;: &quot;pending&quot;,
+  &quot;reason&quot;: &quot;Worker ended before this slot&quot;,
+  &quot;report&quot;: null,
+  &quot;sha256&quot;: null,
+  &quot;group&quot;: null,
+  &quot;included&quot;: false,
+  &quot;warnings&quot;: [],
+  &quot;measurement&quot;: null
+}</pre></details><details><summary>Trial 2 · not_run · raw samples and quality</summary><p>No additional warnings</p><pre>{
+  &quot;index&quot;: 2,
+  &quot;rows&quot;: 4096,
+  &quot;repetition&quot;: 1,
+  &quot;case_key&quot;: &quot;1651b4e1d0343faf726932c20c0b3d9b510da00cc82b0802dd91aecdf846e2f0&quot;,
+  &quot;attempt_id&quot;: &quot;d9a5da0b-8863-4e47-837f-22eb0294dfa8&quot;,
+  &quot;status&quot;: &quot;not_run&quot;,
+  &quot;phase&quot;: &quot;pending&quot;,
+  &quot;reason&quot;: &quot;Worker ended before this slot&quot;,
+  &quot;report&quot;: null,
+  &quot;sha256&quot;: null,
+  &quot;group&quot;: null,
+  &quot;included&quot;: false,
+  &quot;warnings&quot;: [],
+  &quot;measurement&quot;: null
+}</pre></details><details><summary>Trial 3 · not_run · raw samples and quality</summary><p>No additional warnings</p><pre>{
+  &quot;index&quot;: 3,
+  &quot;rows&quot;: 1024,
+  &quot;repetition&quot;: 2,
+  &quot;case_key&quot;: &quot;91f6073dca337ed5425ebee790139190af0c0309e3bef4242e67a3fbb4b9d4eb&quot;,
+  &quot;attempt_id&quot;: &quot;3219782d-d8ef-4886-8598-0d9c8f896be3&quot;,
+  &quot;status&quot;: &quot;not_run&quot;,
+  &quot;phase&quot;: &quot;pending&quot;,
+  &quot;reason&quot;: &quot;Worker ended before this slot&quot;,
+  &quot;report&quot;: null,
+  &quot;sha256&quot;: null,
+  &quot;group&quot;: null,
+  &quot;included&quot;: false,
+  &quot;warnings&quot;: [],
+  &quot;measurement&quot;: null
+}</pre></details><details><summary>Trial 4 · not_run · raw samples and quality</summary><p>No additional warnings</p><pre>{
+  &quot;index&quot;: 4,
+  &quot;rows&quot;: 4096,
+  &quot;repetition&quot;: 2,
+  &quot;case_key&quot;: &quot;1651b4e1d0343faf726932c20c0b3d9b510da00cc82b0802dd91aecdf846e2f0&quot;,
+  &quot;attempt_id&quot;: &quot;bba5b3f3-9ff8-4a1d-b24f-29d032a55d26&quot;,
+  &quot;status&quot;: &quot;not_run&quot;,
+  &quot;phase&quot;: &quot;pending&quot;,
+  &quot;reason&quot;: &quot;Worker ended before this slot&quot;,
+  &quot;report&quot;: null,
+  &quot;sha256&quot;: null,
+  &quot;group&quot;: null,
+  &quot;included&quot;: false,
+  &quot;warnings&quot;: [],
+  &quot;measurement&quot;: null
+}</pre></details><details><summary>Trial 5 · not_run · raw samples and quality</summary><p>No additional warnings</p><pre>{
+  &quot;index&quot;: 5,
+  &quot;rows&quot;: 1024,
+  &quot;repetition&quot;: 3,
+  &quot;case_key&quot;: &quot;91f6073dca337ed5425ebee790139190af0c0309e3bef4242e67a3fbb4b9d4eb&quot;,
+  &quot;attempt_id&quot;: &quot;006cf134-5c24-4aca-9cd3-362585aee9de&quot;,
+  &quot;status&quot;: &quot;not_run&quot;,
+  &quot;phase&quot;: &quot;pending&quot;,
+  &quot;reason&quot;: &quot;Worker ended before this slot&quot;,
+  &quot;report&quot;: null,
+  &quot;sha256&quot;: null,
+  &quot;group&quot;: null,
+  &quot;included&quot;: false,
+  &quot;warnings&quot;: [],
+  &quot;measurement&quot;: null
+}</pre></details><details><summary>Trial 6 · not_run · raw samples and quality</summary><p>No additional warnings</p><pre>{
+  &quot;index&quot;: 6,
+  &quot;rows&quot;: 4096,
+  &quot;repetition&quot;: 3,
+  &quot;case_key&quot;: &quot;1651b4e1d0343faf726932c20c0b3d9b510da00cc82b0802dd91aecdf846e2f0&quot;,
+  &quot;attempt_id&quot;: &quot;a5054484-1e98-445d-8171-0a9de9fcfd76&quot;,
+  &quot;status&quot;: &quot;not_run&quot;,
+  &quot;phase&quot;: &quot;pending&quot;,
+  &quot;reason&quot;: &quot;Worker ended before this slot&quot;,
+  &quot;report&quot;: null,
+  &quot;sha256&quot;: null,
+  &quot;group&quot;: null,
+  &quot;included&quot;: false,
+  &quot;warnings&quot;: [],
+  &quot;measurement&quot;: null
+}</pre></details>
+<details><summary>Hardware, runtime, fixed recipe, dataset identity and comparison groups</summary>
+<p>These are recorded values from the saved experiment. Export does not discover this computer.</p>
+<pre>{
+  &quot;session_id&quot;: &quot;d4791eb8-5ffe-4a10-bb2b-681c11827836&quot;,
+  &quot;plan&quot;: {
+    &quot;format&quot;: &quot;rf_experiment_plan&quot;,
+    &quot;version&quot;: &quot;1.0&quot;,
+    &quot;profile&quot;: {
+      &quot;format&quot;: &quot;rf_experiment_profile&quot;,
+      &quot;version&quot;: &quot;1.0&quot;,
+      &quot;name&quot;: &quot;Size repeatability&quot;,
+      &quot;training_sizes&quot;: [
+        1024,
+        4096
+      ],
+      &quot;trials_per_size&quot;: 3,
+      &quot;fixed_recipe&quot;: {
+        &quot;dtype&quot;: &quot;float32&quot;,
+        &quot;layout&quot;: &quot;C&quot;,
+        &quot;max_slots&quot;: 9,
+        &quot;max_trials_per_size&quot;: 3,
+        &quot;measurement&quot;: {
+          &quot;dataset&quot;: &quot;rf-linear-labels-v1&quot;,
+          &quot;evaluation_rows&quot;: 2048,
+          &quot;evaluation_seed&quot;: 43,
+          &quot;features&quot;: 16,
+          &quot;fits&quot;: 1,
+          &quot;hard_timeout_seconds&quot;: null,
+          &quot;managed_array_budget&quot;: 16777216,
+          &quot;managed_array_estimate&quot;: {
+            &quot;master_and_evaluation&quot;: 1198080,
+            &quot;prepared_training&quot;: 1064960,
+            &quot;validation_hash_sort_and_output_scratch&quot;: 4194304
+          },
+          &quot;parameters&quot;: {
+            &quot;bootstrap&quot;: true,
+            &quot;ccp_alpha&quot;: 0.0,
+            &quot;class_weight&quot;: null,
+            &quot;criterion&quot;: &quot;gini&quot;,
+            &quot;max_depth&quot;: 8,
+            &quot;max_features&quot;: &quot;sqrt&quot;,
+            &quot;max_leaf_nodes&quot;: null,
+            &quot;max_samples&quot;: null,
+            &quot;min_impurity_decrease&quot;: 0.0,
+            &quot;min_samples_leaf&quot;: 1,
+            &quot;min_samples_split&quot;: 2,
+            &quot;min_weight_fraction_leaf&quot;: 0.0,
+            &quot;monotonic_cst&quot;: null,
+            &quot;n_estimators&quot;: 32,
+            &quot;n_jobs&quot;: 1,
+            &quot;oob_score&quot;: false,
+            &quot;random_state&quot;: 314159,
+            &quot;verbose&quot;: 0,
+            &quot;warm_start&quot;: false
+          },
+          &quot;policy&quot;: &quot;rf-training-size-v1&quot;,
+          &quot;prediction_samples&quot;: 5,
+          &quot;prediction_warmups&quot;: 1,
+          &quot;requested_device&quot;: &quot;cpu&quot;,
+          &quot;train_seed&quot;: 42,
+          &quot;training_rows&quot;: [
+            1024,
+            4096,
+            16384
+          ],
+          &quot;workload&quot;: &quot;sklearn_random_forest_classifier:1.0&quot;
+        },
+        &quot;model&quot;: &quot;RandomForestClassifier&quot;,
+        &quot;order&quot;: &quot;serial-round-major&quot;,
+        &quot;policy&quot;: &quot;rf-configurable-size-repeat-v1&quot;,
+        &quot;required_runtime&quot;: {
+          &quot;joblib&quot;: &quot;1.6.0&quot;,
+          &quot;scikit-learn&quot;: &quot;1.9.1&quot;,
+          &quot;scipy&quot;: &quot;1.18.1&quot;,
+          &quot;threadpoolctl&quot;: &quot;3.7.0&quot;
+        }
+      }
+    },
+    &quot;profile_sha256&quot;: &quot;610a456963b6e21b3913c18f10057e386839994432e1c4355ab2f1d1d5a0f69d&quot;,
+    &quot;semantic_sha256&quot;: &quot;f131ea25dd832ee55175dae4f9f1a7006fca6e6d75e9a1056eb39fb7ec6dab30&quot;,
+    &quot;slots&quot;: [
+      {
+        &quot;index&quot;: 1,
+        &quot;rows&quot;: 1024,
+        &quot;repetition&quot;: 1,
+        &quot;case_key&quot;: &quot;91f6073dca337ed5425ebee790139190af0c0309e3bef4242e67a3fbb4b9d4eb&quot;
+      },
+      {
+        &quot;index&quot;: 2,
+        &quot;rows&quot;: 4096,
+        &quot;repetition&quot;: 1,
+        &quot;case_key&quot;: &quot;1651b4e1d0343faf726932c20c0b3d9b510da00cc82b0802dd91aecdf846e2f0&quot;
+      },
+      {
+        &quot;index&quot;: 3,
+        &quot;rows&quot;: 1024,
+        &quot;repetition&quot;: 2,
+        &quot;case_key&quot;: &quot;91f6073dca337ed5425ebee790139190af0c0309e3bef4242e67a3fbb4b9d4eb&quot;
+      },
+      {
+        &quot;index&quot;: 4,
+        &quot;rows&quot;: 4096,
+        &quot;repetition&quot;: 2,
+        &quot;case_key&quot;: &quot;1651b4e1d0343faf726932c20c0b3d9b510da00cc82b0802dd91aecdf846e2f0&quot;
+      },
+      {
+        &quot;index&quot;: 5,
+        &quot;rows&quot;: 1024,
+        &quot;repetition&quot;: 3,
+        &quot;case_key&quot;: &quot;91f6073dca337ed5425ebee790139190af0c0309e3bef4242e67a3fbb4b9d4eb&quot;
+      },
+      {
+        &quot;index&quot;: 6,
+        &quot;rows&quot;: 4096,
+        &quot;repetition&quot;: 3,
+        &quot;case_key&quot;: &quot;1651b4e1d0343faf726932c20c0b3d9b510da00cc82b0802dd91aecdf846e2f0&quot;
+      }
+    ],
+    &quot;capability&quot;: {
+      &quot;requested_target&quot;: &quot;cpu&quot;,
+      &quot;required_runtime&quot;: {
+        &quot;scikit-learn&quot;: &quot;1.9.1&quot;,
+        &quot;scipy&quot;: &quot;1.18.1&quot;,
+        &quot;joblib&quot;: &quot;1.6.0&quot;,
+        &quot;threadpoolctl&quot;: &quot;3.7.0&quot;
+      },
+      &quot;status&quot;: &quot;not_probed&quot;,
+      &quot;reason&quot;: &quot;Runtime rechecked in worker&quot;
+    },
+    &quot;estimates&quot;: {
+      &quot;fits&quot;: 6,
+      &quot;prediction_calls&quot;: 30,
+      &quot;warmup_calls&quot;: 6,
+      &quot;managed_array_bytes&quot;: 6457344,
+      &quot;managed_array_budget&quot;: 16777216,
+      &quot;process_memory_limit&quot;: null,
+      &quot;hard_timeout_seconds&quot;: null
+    }
+  },
+  &quot;context&quot;: null,
+  &quot;datasets&quot;: null,
+  &quot;groups&quot;: []
+}</pre></details>
+</main><script>
+(()=>{'use strict';
+const group=document.querySelector('#group');
+const sizes=[...document.querySelectorAll('input[data-size-control]')];
+const samples=document.querySelector('#samples');
+function update(){
+ document.querySelectorAll('[data-chart-group]').forEach(e=>{e.hidden=e.dataset.chartGroup!==group.value;});
+ document.querySelectorAll('[data-plot-size]').forEach(e=>{
+  const box=sizes.find(b=>b.value===e.dataset.plotSize);
+  e.style.display=box && box.checked?'':'none';
+ });
+ document.querySelectorAll('.sample').forEach(e=>{e.style.display=samples.checked?'':'none';});
+ document.querySelector('#selection').textContent=
+  `Chart selection: ${sizes.filter(b=>b.checked).map(b=>b.value).join(', ') || 'no'} training rows. All trial outcomes remain in the table.`;
+}
+group.addEventListener('change',update);sizes.forEach(e=>e.addEventListener('change',update));
+samples.addEventListener('change',update);
+document.querySelector('#reset').addEventListener('click',()=>{group.selectedIndex=0;sizes.forEach(e=>{e.checked=true;});samples.checked=false;update();});
+update();})();
+</script></body></html>

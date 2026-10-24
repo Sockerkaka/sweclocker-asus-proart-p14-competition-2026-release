@@ -1,0 +1,12 @@
+{
+  "format": "torch-cnn-trial-1",
+  "slot": {
+    "expected_steps": 800,
+    "ordinal": 2,
+    "size": 256,
+    "trial_id": "size-256-trial-2"
+  },
+  "status": "unavailable",
+  "reason": "No package metadata was found for torch",
+  "observations": {}
+}

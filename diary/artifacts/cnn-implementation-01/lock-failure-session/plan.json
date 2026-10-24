@@ -1,0 +1,87 @@
+{
+  "format": "torch-cnn-plan-1",
+  "identity": "34d9da4f04e92fe03a17bfb8466a4e5fd6e4d5c28f11648f566cc53e6345eb73",
+  "profile": {
+    "dataset_seed": 42,
+    "format": "torch-cnn-profile-1",
+    "model_seed": 43,
+    "question": "How does training size affect this synthetic CPU CNN?",
+    "training_sizes": [
+      128,
+      256
+    ],
+    "trials_per_case": 3
+  },
+  "recipe": {
+    "batch_size": 32,
+    "dataset": "synthetic-lines-f32-2",
+    "deterministic_algorithms": true,
+    "device": "cpu",
+    "dtype": "float32",
+    "epochs": 100,
+    "filters": 4,
+    "held_out_size": 128,
+    "held_out_split": 3,
+    "interop_threads": 1,
+    "intraop_threads": 1,
+    "kernel": 3,
+    "learning_rate": 0.1,
+    "momentum": 0,
+    "numpy": "2.5.4",
+    "optimizer": "SGD",
+    "parameters": 50,
+    "prediction_samples": 5,
+    "prediction_warmups": 1,
+    "runtime": "torch==2.14.1+cpu",
+    "shape": [
+      1,
+      16,
+      16
+    ],
+    "timing": "epoch-loop-sum-v1",
+    "training_split": 0,
+    "warmup_steps": 1,
+    "weight_decay": 0,
+    "workload": "torch-tiny-lines-sgd-cpu-2"
+  },
+  "slots": [
+    {
+      "expected_steps": 400,
+      "ordinal": 0,
+      "size": 128,
+      "trial_id": "size-128-trial-0"
+    },
+    {
+      "expected_steps": 800,
+      "ordinal": 0,
+      "size": 256,
+      "trial_id": "size-256-trial-0"
+    },
+    {
+      "expected_steps": 400,
+      "ordinal": 1,
+      "size": 128,
+      "trial_id": "size-128-trial-1"
+    },
+    {
+      "expected_steps": 800,
+      "ordinal": 1,
+      "size": 256,
+      "trial_id": "size-256-trial-1"
+    },
+    {
+      "expected_steps": 400,
+      "ordinal": 2,
+      "size": 128,
+      "trial_id": "size-128-trial-2"
+    },
+    {
+      "expected_steps": 800,
+      "ordinal": 2,
+      "size": 256,
+      "trial_id": "size-256-trial-2"
+    }
+  ],
+  "source_profile": "{\"dataset_seed\":42,\"format\":\"torch-cnn-profile-1\",\"model_seed\":43,\"question\":\"How does training size affect this synthetic CPU CNN?\",\"training_sizes\":[128,256],\"trials_per_case\":3}\r\n",
+  "source_sha256": "ad954e7d112ed2035fd0d1118fa5619788f15f2db0012f29ef4f16ec7b1a13a7"
+}

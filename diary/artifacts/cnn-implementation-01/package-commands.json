@@ -1,0 +1,90 @@
+[
+  {
+    "name": "packaged-list",
+    "arguments": [
+      "cnn-profile",
+      "list"
+    ],
+    "exit": 0,
+    "expected": 0
+  },
+  {
+    "name": "packaged-preview",
+    "arguments": [
+      "cnn-experiment",
+      "preview",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\cnn-implementation-2026-10-22\\profile with spaces.json"
+    ],
+    "exit": 0,
+    "expected": 0
+  },
+  {
+    "name": "packaged-six-trials",
+    "arguments": [
+      "cnn-experiment",
+      "run",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\cnn-implementation-2026-10-22\\profile with spaces.json",
+      "--output",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\cnn-implementation-2026-10-22\\packaged six trials"
+    ],
+    "exit": 0,
+    "expected": 0
+  },
+  {
+    "name": "packaged-reopen",
+    "arguments": [
+      "cnn-experiment",
+      "export",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\cnn-implementation-2026-10-22\\packaged six trials\\evidence",
+      "--output",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\cnn-implementation-2026-10-22\\packaged reopened"
+    ],
+    "exit": 0,
+    "expected": 0
+  },
+  {
+    "name": "packaged-collision",
+    "arguments": [
+      "cnn-experiment",
+      "run",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\cnn-implementation-2026-10-22\\profile with spaces.json",
+      "--output",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\cnn-implementation-2026-10-22\\packaged six trials"
+    ],
+    "exit": 2,
+    "expected": 2
+  },
+  {
+    "name": "packaged-invalid",
+    "arguments": [
+      "cnn-profile",
+      "validate",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\cnn-implementation-2026-10-22\\invalid profile.json"
+    ],
+    "exit": 2,
+    "expected": 2
+  },
+  {
+    "name": "packaged-default-cpu",
+    "arguments": [
+      "--output-dir",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\cnn-implementation-2026-10-22\\packaged default cpu"
+    ],
+    "exit": 0,
+    "expected": 0
+  },
+  {
+    "name": "packaged-default-rf",
+    "arguments": [
+      "compare-rf",
+      "--output-dir",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\cnn-implementation-2026-10-22\\packaged default rf",
+      "--host-label",
+      "development-machine",
+      "--source-revision",
+      "cnn-package-acceptance"
+    ],
+    "exit": 0,
+    "expected": 0
+  }
+]

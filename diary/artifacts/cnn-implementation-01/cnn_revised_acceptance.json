@@ -1,0 +1,74 @@
+{
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "host_architecture": "ARM64",
+  "torch": "2.14.1+cpu",
+  "numpy": "2.5.4",
+  "requested_threads": [
+    1,
+    1
+  ],
+  "effective_threads": [
+    1,
+    1
+  ],
+  "observations": [
+    {
+      "size": 128,
+      "trial": 0,
+      "initial_loss": 0.702807605266571,
+      "final_loss": 0.49516746401786804,
+      "held_out_accuracy": 0.984375,
+      "passes": true
+    },
+    {
+      "size": 128,
+      "trial": 1,
+      "initial_loss": 0.6996142864227295,
+      "final_loss": 0.521146297454834,
+      "held_out_accuracy": 1.0,
+      "passes": true
+    },
+    {
+      "size": 128,
+      "trial": 2,
+      "initial_loss": 0.704017698764801,
+      "final_loss": 0.636814534664154,
+      "held_out_accuracy": 1.0,
+      "passes": true
+    },
+    {
+      "size": 256,
+      "trial": 0,
+      "initial_loss": 0.7019685506820679,
+      "final_loss": 0.17771603167057037,
+      "held_out_accuracy": 1.0,
+      "passes": true
+    },
+    {
+      "size": 256,
+      "trial": 1,
+      "initial_loss": 0.6994184255599976,
+      "final_loss": 0.1611282378435135,
+      "held_out_accuracy": 1.0,
+      "passes": true
+    },
+    {
+      "size": 256,
+      "trial": 2,
+      "initial_loss": 0.7035010457038879,
+      "final_loss": 0.2698342204093933,
+      "held_out_accuracy": 1.0,
+      "passes": true
+    }
+  ],
+  "dataset_checks": {
+    "repeated_training_equal": true,
+    "independent_held_out_bytes": true,
+    "train_images_sha256": "75f4a1b94afb1ba2a6eebcbbb02405f0b89b19eff920df8890db294bf28e9bba",
+    "train_labels_sha256": "b93e3fe0fed2c0c1ea77a6a28fb2bbe3247454e53e5b319f2b0e6cefc0096679",
+    "held_out_images_sha256": "2a5922971551190c6f65fd61ba325567db4b10efac5f7e82ad76a4306bb67f2b",
+    "held_out_labels_sha256": "b60cb39ec0697f337c45388eee57b7105f036f45c1771f9cbb7dff0484504032"
+  },
+  "purpose": "Native recipe qualification only; not application execution or timing evidence"
+}

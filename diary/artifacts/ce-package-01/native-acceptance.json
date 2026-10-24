@@ -1,0 +1,50 @@
+{
+  "archive": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\dist\\ce-package-01-build\\HardwareBenchmark-Windows-x64.zip",
+  "archive_sha256": "d3fd5446989e90fee6ac9ecf277ac76c04a9fe60c174867eeeb20f1878ff1072",
+  "extracted_app": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\dist\\ce-package-01-extracted verification\\first install\\HardwareBenchmark",
+  "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\dist\\ce-package-01-extracted verification\\unrelated working folder",
+  "PATH": "C:\\Windows\\System32;C:\\Windows",
+  "python_on_test_path": null,
+  "native_console_coverage": {
+    "ok": 6
+  },
+  "gui_controller_driver": "source",
+  "gui_numerical_workers": "native extracted windowed executable",
+  "gui_runs": [
+    {
+      "action": "complete",
+      "path": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\diary\\artifacts\\ce-package-01\\user data\\gui complete\\custom-24e1701eea4e433b9f98bae54036915c",
+      "outcome": {
+        "status": "completed",
+        "message": "6/6 successful trials. Outcomes: ok: 6. Results: C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\diary\\artifacts\\ce-package-01\\user data\\gui complete\\custom-24e1701eea4e433b9f98bae54036915c"
+      }
+    },
+    {
+      "action": "cancel",
+      "path": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\diary\\artifacts\\ce-package-01\\user data\\gui cancel\\custom-55249f1f86094aa6864e59663b1c2148",
+      "outcome": {
+        "status": "cancelled",
+        "message": "0/6 successful trials. Outcomes: not_run: 6. Results: C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\diary\\artifacts\\ce-package-01\\user data\\gui cancel\\custom-55249f1f86094aa6864e59663b1c2148"
+      }
+    },
+    {
+      "action": "force",
+      "path": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\diary\\artifacts\\ce-package-01\\user data\\gui force\\custom-7769b18c92a24327b8ca3bac38de4a92",
+      "outcome": {
+        "status": "cancelled",
+        "message": "0/6 successful trials. Outcomes: not_run: 6. Results: C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\diary\\artifacts\\ce-package-01\\user data\\gui force\\custom-7769b18c92a24327b8ca3bac38de4a92"
+      }
+    }
+  ],
+  "equivalent_plans": true,
+  "offline_exports_byte_identical": true,
+  "user_data_survived_replacement": true,
+  "prior_profiles_evidence_unchanged": true,
+  "bundle_unchanged_by_execution": true,
+  "limitations": [
+    "development machine only",
+    "no visible packaged-window review",
+    "no browser reopening verified; offline regeneration verified",
+    "no clean-machine or cross-platform claim"
+  ]
+}

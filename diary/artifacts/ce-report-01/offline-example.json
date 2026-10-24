@@ -1,0 +1,14 @@
+{
+  "source": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\diary\\artifacts\\ce-execution-01\\verified\\native",
+  "source_unchanged": true,
+  "coverage": {
+    "ok": 6
+  },
+  "native_measurements_rerun": false,
+  "artifact_hashes": {
+    "report.html": "158b64a4d73059e3ec09d73b03ce0c81428e38fd1b004ac1b58c6b19506d0633",
+    "report.md": "c8dd8fc7c9ce7a2e7cc47c583cfb106f2bb8235b24cc08050a25d1efbcd47cdb",
+    "summary.json": "0ebbee20df4716e106db7fb85a2b2ca2a8c8793c6a74ababd56e1ff2ae6bd0f7"
+  },
+  "charts_identical_to_inspected_static_renders": true
+}

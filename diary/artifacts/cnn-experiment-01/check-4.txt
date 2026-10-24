@@ -1,0 +1,15 @@
+$ git diff --check
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'agent-design-and-project-goals-documentations/competition_rules_and_goals.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'agent-design-and-project-goals-documentations/task_tree.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'agent-design-and-project-goals-documentations/user-stories/US6_being_able_to_create_custom_benchmarking_profiles.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'command_list.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hardware_benchmark/benchmarks/benchmark_design.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hardware_benchmark/cli.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hardware_benchmark/datasets/datasets_design.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hardware_benchmark/experiments/experiments_design.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hardware_benchmark/experiments/suites_design.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hardware_benchmark/main_design.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/hardware_benchmark/reports/reports_design.md', LF will be replaced by CRLF the next time Git touches it
+
+exit_code=0

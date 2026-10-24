@@ -1,0 +1,522 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>RF experiment · Size repeatability</title><style>
+:root{font-family:system-ui,sans-serif;color:#172b3a;background:#eef3f6}
+body{margin:0}main{max-width:1160px;margin:auto;padding:28px}
+h1{font-size:2.1rem;line-height:1.15}h2{margin-top:2rem}
+.card,details,fieldset{background:white;border:1px solid #ccd8df;border-radius:10px;padding:18px;margin:16px 0}
+.muted{color:#455c6b}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:.93rem}
+th,td{text-align:left;border-bottom:1px solid #ccd8df;padding:10px;vertical-align:top}
+th{background:#e8f0f5}caption{text-align:left;font-weight:600;padding:10px 0}
+label{display:inline-block;margin:8px 18px 8px 0}select,button{font:inherit;padding:8px}
+button{cursor:pointer}summary{cursor:pointer;font-weight:600}pre{white-space:pre-wrap;overflow-wrap:anywhere}
+:focus-visible{outline:3px solid #8c3b00;outline-offset:3px}
+.chart svg{min-width:620px;width:100%;height:auto}.chart{overflow:auto}
+.point{fill:#16668b;stroke:white;stroke-width:1.5}.range{stroke:#16668b;stroke-width:2}
+.mean{stroke:#102c3b;stroke-width:4}.baseline{fill:#a84220}
+.sample{fill:none;stroke:#657885}.grid{stroke:#dce4e9}.axis{fill:#344c5b;font-size:12px}
+[hidden]{display:none!important}.badge{font-weight:700}.warning{border-left:4px solid #b15315;padding-left:12px}
+@media(max-width:650px){main{padding:14px}h1{font-size:1.65rem}}
+</style></head><body><main>
+<p class="muted">LOCAL SAVED EVIDENCE · RF EXPERIMENT</p><h1>Size repeatability</h1>
+<p>How do training size and repeated fresh fits affect RF training time, prediction time and held-out quality?</p>
+<div class="card"><strong>0 / 6 successful trials included</strong>
+<p>Selected training rows: 1024, 4096. Requested trials per size: 3. Varied: Training rows (nested prefixes); Independent fresh-fit repetition. Fixed: 16 float32 features; PCG64 seeds 42/43;
+2048 held-out rows; 32 trees, depth ≤ 8, model seed 314159 and n_jobs=1; one untimed prediction warmup and five measured calls per trial.</p>
+<p>Each trial constructs and trains a fresh model. Prediction calls reuse that model.
+The held-out quality score and training-majority baseline are separate from speed.</p></div>
+<details open><summary>Recorded hardware and runtime</summary>
+<p>Recorded host: development-host; evidence: native; CPU: Unknown.</p><p>Recorded runtime: Python 3.14.7, NumPy 2.5.4, scikit-learn 1.9.1; architecture: ARM64.</p><p>Source revision: source-install-0.1.0; desktop-progress-v1; exact Python source hashes recorded. Full source hashes and runtime thread metadata are in the evidence details.</p><p>n_jobs=1 is the forest setting, not a verified whole-process thread limit. GPU inventory does not indicate GPU execution.</p></details>
+<details><summary>What do the timings include?</summary><p>Fit measures model.fit, including internal conversions and allocations.
+It excludes data generation, preparation, initialization and external checks. Prediction measures one predict_proba call
+on all 2048 held-out rows, including output allocation. Warmup, validation and checkpoint writes are excluded.
+Shared generation is measured once per session, not once per trial. Quality evaluation uses the final validated probabilities,
+without another hidden prediction.</p></details>
+<h2>Observations and spread</h2>
+<fieldset><legend>Chart selection · tables always show all trials</legend>
+<label>Compatibility group <select id="group"><option value="">No successful group</option></select></label>
+<label><input type="checkbox" data-size-control value="1024" checked>1024 rows</label><label><input type="checkbox" data-size-control value="4096" checked>4096 rows</label>
+<label><input id="samples" type="checkbox">Show within-trial prediction calls</label>
+<button id="reset" type="button">Reset chart selection</button><p id="selection" aria-live="polite"></p></fieldset>
+<p>Blue dots: individual trial observations. Dark tick: mean. Vertical line: observed minimum–maximum,
+not a confidence interval. Orange squares: majority baseline. Hollow dots (optional): calls within
+one model. Time axes are linear, zero-based milliseconds and scale per group/metric; quality is 0–100%.</p>
+<noscript><p>JavaScript is disabled. All charts, tables, raw samples and explanations remain available.</p></noscript>
+<p>No successful compatible observations. No variation or successful measurements can be plotted.</p>
+<h2>Every planned trial</h2><p>Non-success measurements below are completed partial stages only;
+they are excluded from success aggregates. Missing measurements are never zero.</p>
+<div class="scroll"><table id="trials"><caption>One row per independent planned training attempt</caption>
+<thead><tr><th scope="col">Trial</th><th scope="col">Rows</th><th scope="col">Repeat</th><th scope="col">Status</th><th scope="col">Aggregation</th><th scope="col">Fit ms</th><th scope="col">Prediction median ms</th><th scope="col">Calls</th><th scope="col">Accuracy %</th><th scope="col">Baseline %</th><th scope="col">Reason</th></tr></thead>
+<tbody><tr><td>1</td><td>1024</td><td>1</td><td>not_run</td><td>Excluded / incomplete</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Run stopped</td></tr><tr><td>2</td><td>4096</td><td>1</td><td>not_run</td><td>Excluded / incomplete</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Run stopped</td></tr><tr><td>3</td><td>1024</td><td>2</td><td>not_run</td><td>Excluded / incomplete</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Run stopped</td></tr><tr><td>4</td><td>4096</td><td>2</td><td>not_run</td><td>Excluded / incomplete</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Run stopped</td></tr><tr><td>5</td><td>1024</td><td>3</td><td>not_run</td><td>Excluded / incomplete</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Run stopped</td></tr><tr><td>6</td><td>4096</td><td>3</td><td>not_run</td><td>Excluded / incomplete</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Not available</td><td>Run stopped</td></tr></tbody></table></div>
+<h2>Which observations do the statistics summarize?</h2>
+<p>n/N = successful trials in this compatibility group / all requested trials at this size.
+The listed indices identify every contributing trial. Prediction statistics summarize one median
+per trial, not all prediction calls pooled together. Sample SD uses n−1 and is unavailable for one trial.
+The quality delta is accuracy minus baseline in percentage points.</p>
+<div class="scroll"><table><caption>Successful compatible observations only</caption><thead><tr>
+<th scope="col">Group</th><th scope="col">Rows</th><th scope="col">Trials n/N</th><th scope="col">Trial indices</th><th scope="col">Measure</th><th scope="col">Mean</th><th scope="col">Median</th><th scope="col">Min</th><th scope="col">Max</th><th scope="col">Sample SD</th>
+</tr></thead><tbody></tbody></table></div>
+<h2>Interpretation limits and diagnostics</h2><ul>
+<li>Trials are independent executions with fixed data and model seeds, not independent datasets.</li><li>Prediction calls within one fitted model are timing samples, not independent training trials.</li><li>Only successful compatible trials enter aggregates; partial measurements remain visible separately.</li><li>Sample standard deviation describes observed spread, not a confidence interval; it is unknown for n &lt; 2.</li><li>No overall score, ranking, statistical significance or automatic bottleneck diagnosis is inferred.</li><li>Effective power, thermals, background load and thread counts may be unknown; recorded context is not proof of identical conditions.</li><li>Training sizes use nested prefixes; held-out data is reused, never used for training.</li><li>Serial round-major ordering is not randomized counterbalancing. No hard memory limit or deadline is enforced.</li><li>Dataset preparation evidence unavailable/invalid: [Errno 2] No such file or directory: &#x27;C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\diary\\artifacts\\ce-package-01\\user data\\gui cancel\\custom-55249f1f86094aa6864e59663b1c2148\\evidence\\datasets.json&#x27;</li></ul>
+<h2>Inspect evidence</h2><details><summary>Trial 1 · not_run · raw samples and quality</summary><p>No additional warnings</p><pre>{
+  &quot;index&quot;: 1,
+  &quot;rows&quot;: 1024,
+  &quot;repetition&quot;: 1,
+  &quot;case_key&quot;: &quot;91f6073dca337ed5425ebee790139190af0c0309e3bef4242e67a3fbb4b9d4eb&quot;,
+  &quot;attempt_id&quot;: &quot;96d4f776-0476-4922-a441-d5f82909578b&quot;,
+  &quot;status&quot;: &quot;not_run&quot;,
+  &quot;phase&quot;: &quot;pending&quot;,
+  &quot;reason&quot;: &quot;Run stopped&quot;,
+  &quot;report&quot;: &quot;trial-1.json&quot;,
+  &quot;sha256&quot;: &quot;4d1b565064507213bb89ab4c0638525b4fa125f250e0b83fc3d9d7ecea99e07f&quot;,
+  &quot;group&quot;: null,
+  &quot;included&quot;: false,
+  &quot;warnings&quot;: [],
+  &quot;measurement&quot;: null
+}</pre></details><details><summary>Trial 2 · not_run · raw samples and quality</summary><p>No additional warnings</p><pre>{
+  &quot;index&quot;: 2,
+  &quot;rows&quot;: 4096,
+  &quot;repetition&quot;: 1,
+  &quot;case_key&quot;: &quot;1651b4e1d0343faf726932c20c0b3d9b510da00cc82b0802dd91aecdf846e2f0&quot;,
+  &quot;attempt_id&quot;: &quot;a5c7c6cf-d518-4b6c-9753-ec614b2b78f9&quot;,
+  &quot;status&quot;: &quot;not_run&quot;,
+  &quot;phase&quot;: &quot;pending&quot;,
+  &quot;reason&quot;: &quot;Run stopped&quot;,
+  &quot;report&quot;: &quot;trial-2.json&quot;,
+  &quot;sha256&quot;: &quot;ca7980951e90d4cdd91d6c9c812dceebb7e708e3298ef97983a06cf9778ebe9c&quot;,
+  &quot;group&quot;: null,
+  &quot;included&quot;: false,
+  &quot;warnings&quot;: [],
+  &quot;measurement&quot;: null
+}</pre></details><details><summary>Trial 3 · not_run · raw samples and quality</summary><p>No additional warnings</p><pre>{
+  &quot;index&quot;: 3,
+  &quot;rows&quot;: 1024,
+  &quot;repetition&quot;: 2,
+  &quot;case_key&quot;: &quot;91f6073dca337ed5425ebee790139190af0c0309e3bef4242e67a3fbb4b9d4eb&quot;,
+  &quot;attempt_id&quot;: &quot;a022d9b0-00a0-4024-b5ba-93b3a699acb3&quot;,
+  &quot;status&quot;: &quot;not_run&quot;,
+  &quot;phase&quot;: &quot;pending&quot;,
+  &quot;reason&quot;: &quot;Run stopped&quot;,
+  &quot;report&quot;: &quot;trial-3.json&quot;,
+  &quot;sha256&quot;: &quot;8408904a429bbe7341007944ee1702942195a2f4d2b534d49dc9bb6f6fd4f53a&quot;,
+  &quot;group&quot;: null,
+  &quot;included&quot;: false,
+  &quot;warnings&quot;: [],
+  &quot;measurement&quot;: null
+}</pre></details><details><summary>Trial 4 · not_run · raw samples and quality</summary><p>No additional warnings</p><pre>{
+  &quot;index&quot;: 4,
+  &quot;rows&quot;: 4096,
+  &quot;repetition&quot;: 2,
+  &quot;case_key&quot;: &quot;1651b4e1d0343faf726932c20c0b3d9b510da00cc82b0802dd91aecdf846e2f0&quot;,
+  &quot;attempt_id&quot;: &quot;4d550bcb-1998-4a79-bf3d-5a37b63f1da1&quot;,
+  &quot;status&quot;: &quot;not_run&quot;,
+  &quot;phase&quot;: &quot;pending&quot;,
+  &quot;reason&quot;: &quot;Run stopped&quot;,
+  &quot;report&quot;: &quot;trial-4.json&quot;,
+  &quot;sha256&quot;: &quot;7602a3a2814747c95d23576877cb672a43b338c188ebe5a44fc05502aeae3b8b&quot;,
+  &quot;group&quot;: null,
+  &quot;included&quot;: false,
+  &quot;warnings&quot;: [],
+  &quot;measurement&quot;: null
+}</pre></details><details><summary>Trial 5 · not_run · raw samples and quality</summary><p>No additional warnings</p><pre>{
+  &quot;index&quot;: 5,
+  &quot;rows&quot;: 1024,
+  &quot;repetition&quot;: 3,
+  &quot;case_key&quot;: &quot;91f6073dca337ed5425ebee790139190af0c0309e3bef4242e67a3fbb4b9d4eb&quot;,
+  &quot;attempt_id&quot;: &quot;5a871077-43cc-4881-8261-bf32788d7286&quot;,
+  &quot;status&quot;: &quot;not_run&quot;,
+  &quot;phase&quot;: &quot;pending&quot;,
+  &quot;reason&quot;: &quot;Run stopped&quot;,
+  &quot;report&quot;: &quot;trial-5.json&quot;,
+  &quot;sha256&quot;: &quot;91ac9852a4d89c26b7c74c47b2c672a63a06a4b10af949d5131bc30694d65fe5&quot;,
+  &quot;group&quot;: null,
+  &quot;included&quot;: false,
+  &quot;warnings&quot;: [],
+  &quot;measurement&quot;: null
+}</pre></details><details><summary>Trial 6 · not_run · raw samples and quality</summary><p>No additional warnings</p><pre>{
+  &quot;index&quot;: 6,
+  &quot;rows&quot;: 4096,
+  &quot;repetition&quot;: 3,
+  &quot;case_key&quot;: &quot;1651b4e1d0343faf726932c20c0b3d9b510da00cc82b0802dd91aecdf846e2f0&quot;,
+  &quot;attempt_id&quot;: &quot;5f86e916-e16d-412f-9f6e-9ca8dee8fec9&quot;,
+  &quot;status&quot;: &quot;not_run&quot;,
+  &quot;phase&quot;: &quot;pending&quot;,
+  &quot;reason&quot;: &quot;Run stopped&quot;,
+  &quot;report&quot;: &quot;trial-6.json&quot;,
+  &quot;sha256&quot;: &quot;02ffeb1c2bf1777d716aa4ccdefb71d4475eb18694a539283efb52a6a6d81aab&quot;,
+  &quot;group&quot;: null,
+  &quot;included&quot;: false,
+  &quot;warnings&quot;: [],
+  &quot;measurement&quot;: null
+}</pre></details>
+<details><summary>Hardware, runtime, fixed recipe, dataset identity and comparison groups</summary>
+<p>These are recorded values from the saved experiment. Export does not discover this computer.</p>
+<pre>{
+  &quot;session_id&quot;: &quot;e559be21-fac1-4591-b3bf-8996d5feec74&quot;,
+  &quot;plan&quot;: {
+    &quot;format&quot;: &quot;rf_experiment_plan&quot;,
+    &quot;version&quot;: &quot;1.0&quot;,
+    &quot;profile&quot;: {
+      &quot;format&quot;: &quot;rf_experiment_profile&quot;,
+      &quot;version&quot;: &quot;1.0&quot;,
+      &quot;name&quot;: &quot;Size repeatability&quot;,
+      &quot;training_sizes&quot;: [
+        1024,
+        4096
+      ],
+      &quot;trials_per_size&quot;: 3,
+      &quot;fixed_recipe&quot;: {
+        &quot;dtype&quot;: &quot;float32&quot;,
+        &quot;layout&quot;: &quot;C&quot;,
+        &quot;max_slots&quot;: 9,
+        &quot;max_trials_per_size&quot;: 3,
+        &quot;measurement&quot;: {
+          &quot;dataset&quot;: &quot;rf-linear-labels-v1&quot;,
+          &quot;evaluation_rows&quot;: 2048,
+          &quot;evaluation_seed&quot;: 43,
+          &quot;features&quot;: 16,
+          &quot;fits&quot;: 1,
+          &quot;hard_timeout_seconds&quot;: null,
+          &quot;managed_array_budget&quot;: 16777216,
+          &quot;managed_array_estimate&quot;: {
+            &quot;master_and_evaluation&quot;: 1198080,
+            &quot;prepared_training&quot;: 1064960,
+            &quot;validation_hash_sort_and_output_scratch&quot;: 4194304
+          },
+          &quot;parameters&quot;: {
+            &quot;bootstrap&quot;: true,
+            &quot;ccp_alpha&quot;: 0.0,
+            &quot;class_weight&quot;: null,
+            &quot;criterion&quot;: &quot;gini&quot;,
+            &quot;max_depth&quot;: 8,
+            &quot;max_features&quot;: &quot;sqrt&quot;,
+            &quot;max_leaf_nodes&quot;: null,
+            &quot;max_samples&quot;: null,
+            &quot;min_impurity_decrease&quot;: 0.0,
+            &quot;min_samples_leaf&quot;: 1,
+            &quot;min_samples_split&quot;: 2,
+            &quot;min_weight_fraction_leaf&quot;: 0.0,
+            &quot;monotonic_cst&quot;: null,
+            &quot;n_estimators&quot;: 32,
+            &quot;n_jobs&quot;: 1,
+            &quot;oob_score&quot;: false,
+            &quot;random_state&quot;: 314159,
+            &quot;verbose&quot;: 0,
+            &quot;warm_start&quot;: false
+          },
+          &quot;policy&quot;: &quot;rf-training-size-v1&quot;,
+          &quot;prediction_samples&quot;: 5,
+          &quot;prediction_warmups&quot;: 1,
+          &quot;requested_device&quot;: &quot;cpu&quot;,
+          &quot;train_seed&quot;: 42,
+          &quot;training_rows&quot;: [
+            1024,
+            4096,
+            16384
+          ],
+          &quot;workload&quot;: &quot;sklearn_random_forest_classifier:1.0&quot;
+        },
+        &quot;model&quot;: &quot;RandomForestClassifier&quot;,
+        &quot;order&quot;: &quot;serial-round-major&quot;,
+        &quot;policy&quot;: &quot;rf-configurable-size-repeat-v1&quot;,
+        &quot;required_runtime&quot;: {
+          &quot;joblib&quot;: &quot;1.6.0&quot;,
+          &quot;scikit-learn&quot;: &quot;1.9.1&quot;,
+          &quot;scipy&quot;: &quot;1.18.1&quot;,
+          &quot;threadpoolctl&quot;: &quot;3.7.0&quot;
+        }
+      }
+    },
+    &quot;profile_sha256&quot;: &quot;610a456963b6e21b3913c18f10057e386839994432e1c4355ab2f1d1d5a0f69d&quot;,
+    &quot;semantic_sha256&quot;: &quot;f131ea25dd832ee55175dae4f9f1a7006fca6e6d75e9a1056eb39fb7ec6dab30&quot;,
+    &quot;slots&quot;: [
+      {
+        &quot;index&quot;: 1,
+        &quot;rows&quot;: 1024,
+        &quot;repetition&quot;: 1,
+        &quot;case_key&quot;: &quot;91f6073dca337ed5425ebee790139190af0c0309e3bef4242e67a3fbb4b9d4eb&quot;
+      },
+      {
+        &quot;index&quot;: 2,
+        &quot;rows&quot;: 4096,
+        &quot;repetition&quot;: 1,
+        &quot;case_key&quot;: &quot;1651b4e1d0343faf726932c20c0b3d9b510da00cc82b0802dd91aecdf846e2f0&quot;
+      },
+      {
+        &quot;index&quot;: 3,
+        &quot;rows&quot;: 1024,
+        &quot;repetition&quot;: 2,
+        &quot;case_key&quot;: &quot;91f6073dca337ed5425ebee790139190af0c0309e3bef4242e67a3fbb4b9d4eb&quot;
+      },
+      {
+        &quot;index&quot;: 4,
+        &quot;rows&quot;: 4096,
+        &quot;repetition&quot;: 2,
+        &quot;case_key&quot;: &quot;1651b4e1d0343faf726932c20c0b3d9b510da00cc82b0802dd91aecdf846e2f0&quot;
+      },
+      {
+        &quot;index&quot;: 5,
+        &quot;rows&quot;: 1024,
+        &quot;repetition&quot;: 3,
+        &quot;case_key&quot;: &quot;91f6073dca337ed5425ebee790139190af0c0309e3bef4242e67a3fbb4b9d4eb&quot;
+      },
+      {
+        &quot;index&quot;: 6,
+        &quot;rows&quot;: 4096,
+        &quot;repetition&quot;: 3,
+        &quot;case_key&quot;: &quot;1651b4e1d0343faf726932c20c0b3d9b510da00cc82b0802dd91aecdf846e2f0&quot;
+      }
+    ],
+    &quot;capability&quot;: {
+      &quot;requested_target&quot;: &quot;cpu&quot;,
+      &quot;required_runtime&quot;: {
+        &quot;scikit-learn&quot;: &quot;1.9.1&quot;,
+        &quot;scipy&quot;: &quot;1.18.1&quot;,
+        &quot;joblib&quot;: &quot;1.6.0&quot;,
+        &quot;threadpoolctl&quot;: &quot;3.7.0&quot;
+      },
+      &quot;status&quot;: &quot;not_probed&quot;,
+      &quot;reason&quot;: &quot;Runtime rechecked in worker&quot;
+    },
+    &quot;estimates&quot;: {
+      &quot;fits&quot;: 6,
+      &quot;prediction_calls&quot;: 30,
+      &quot;warmup_calls&quot;: 6,
+      &quot;managed_array_bytes&quot;: 6457344,
+      &quot;managed_array_budget&quot;: 16777216,
+      &quot;process_memory_limit&quot;: null,
+      &quot;hard_timeout_seconds&quot;: null
+    }
+  },
+  &quot;context&quot;: {
+    &quot;host_label&quot;: &quot;development-host&quot;,
+    &quot;source_revision&quot;: &quot;source-install-0.1.0; desktop-progress-v1; exact Python source hashes recorded&quot;,
+    &quot;source_hashes&quot;: {
+      &quot;hardware_benchmark/__init__.py&quot;: &quot;03f8424a32fd231f867381366ca53bad142fb9f6fbf1c7018b736a001e28d329&quot;,
+      &quot;hardware_benchmark/__main__.py&quot;: &quot;ca82e8c5ab6ba899719864de4bb52b0a9e7320e822327e00a9c8b7d2e63478d7&quot;,
+      &quot;hardware_benchmark/benchmarks/__init__.py&quot;: &quot;4e9d9fc8ab9c8c5f4f487ab06f24399fd73d07951cf155eabcf239c1e9a2baf6&quot;,
+      &quot;hardware_benchmark/benchmarks/cnn.py&quot;: &quot;ab25c4c6c47d01e78ffb9c0e65a876e435cddf76d6ecc955274eeaae68d89b62&quot;,
+      &quot;hardware_benchmark/benchmarks/cnn_config.py&quot;: &quot;0a652cf0ec34cb7eaae45645a801801d7ffb7c9c8f74aeff5e9a0e149b76812b&quot;,
+      &quot;hardware_benchmark/benchmarks/cpu_baseline.py&quot;: &quot;55b21c4ca6a4711a5f413961d5f4057d9abc19c62f7436a7109f145a83831301&quot;,
+      &quot;hardware_benchmark/benchmarks/ml_runtime.py&quot;: &quot;7a286fce873940db7dfc76a31d847f085a00369a64ae07dc5180f2cb828ec845&quot;,
+      &quot;hardware_benchmark/benchmarks/random_forest.py&quot;: &quot;836d59d5e4fc1abde8f34f7c1fe9501e438579e07d0ddc066d0bfeba102dcf2d&quot;,
+      &quot;hardware_benchmark/cli.py&quot;: &quot;be807f33fcc3c7fb2cdc355d3caf1b0cad9302d14be7af39ded85ea0d0568a31&quot;,
+      &quot;hardware_benchmark/cnn_cli.py&quot;: &quot;fa31499fa86cb053ebbf99c337330b4a1dccea35be0591bc82e55a0aa508ed4f&quot;,
+      &quot;hardware_benchmark/comparison_cli.py&quot;: &quot;59ab5b10ec0b1f61b458ddbe6f419093fd5e378fcf1fdf0fbdcdb068117f756e&quot;,
+      &quot;hardware_benchmark/datasets/__init__.py&quot;: &quot;5e55fcd49edcc4fc1c378e77cbb0071652b0ad1bd6b11626f2cc6988d7287f91&quot;,
+      &quot;hardware_benchmark/datasets/cnn.py&quot;: &quot;2dd4e9d3d940046f6b8ba8c0cb22e832dda2ce7e944fea5447bdf3a9b8c2fe30&quot;,
+      &quot;hardware_benchmark/datasets/random_forest.py&quot;: &quot;219c42fb5c7e92af6e44eb0eb8ee8e92aee0e837460db382a98011cb05330e37&quot;,
+      &quot;hardware_benchmark/desktop/__init__.py&quot;: &quot;893b31e4cc766731638f6470db276747971ab129fbaab71e3349e38747a70f9f&quot;,
+      &quot;hardware_benchmark/desktop/__main__.py&quot;: &quot;23d239f28461463d29e608537bb3ad507b789b6fa54f79508a795343bb65fb2e&quot;,
+      &quot;hardware_benchmark/desktop/app.py&quot;: &quot;66d655346ba0738e43ca930d2b3ac54295640ee7851ae5880d7f7a970036a302&quot;,
+      &quot;hardware_benchmark/desktop/controller.py&quot;: &quot;3d2f85bc962d8aed06768b66d02048430fa2afd8ac5b7ddff29409715e7b2ea5&quot;,
+      &quot;hardware_benchmark/desktop/custom_controller.py&quot;: &quot;818b3d104e97245875c16a74839d68111fbe01b00eea72b77c245529b7a2dd97&quot;,
+      &quot;hardware_benchmark/desktop/custom_window.py&quot;: &quot;0d214e0fb1ee05c531c6ad2a06d99ffa5534465dc2446311d3ef6e105b41e060&quot;,
+      &quot;hardware_benchmark/desktop/profiles.py&quot;: &quot;f064d51b4b3ff24ae055f7ce185ef3839acf0fa4279dce9c7540f5eeb7c1877e&quot;,
+      &quot;hardware_benchmark/desktop/session.py&quot;: &quot;9fb7c50e2d72dcc6d351fdb8639293a9379e3e35cecef77086600c0af7e553b3&quot;,
+      &quot;hardware_benchmark/desktop/worker.py&quot;: &quot;e84815c6e5cde0a6e8860ed86a80846dec4342018239f1be885c88b7e245447c&quot;,
+      &quot;hardware_benchmark/discovery/__init__.py&quot;: &quot;1cd4ed2a3029ded984c3bad9ace3b618ceee89d9bebb79330dc5f85224d9efaf&quot;,
+      &quot;hardware_benchmark/discovery/commands.py&quot;: &quot;e866c55c7b89ef2a169274972fcc30459f7ecf99513183f05dea918410316e38&quot;,
+      &quot;hardware_benchmark/discovery/cpu.py&quot;: &quot;b093917dca2362f990337b51c10b525bb1fdc4e78730e1065825a777c947bf5c&quot;,
+      &quot;hardware_benchmark/discovery/devices.py&quot;: &quot;18f2b8b9a8ed6ed1d9b29b7f29703ba38e978114e6f27d3fe99ebd1646465d86&quot;,
+      &quot;hardware_benchmark/discovery/gpu.py&quot;: &quot;6e33f375b7c187af92ac43da553a6528ed1b2fcac97665e3956cb9a25884150c&quot;,
+      &quot;hardware_benchmark/discovery/memory.py&quot;: &quot;6ce58a1d8c0f9a4d28f045f1fc7cfc593a00f18f97400d5c8ea8695938363af7&quot;,
+      &quot;hardware_benchmark/discovery/models.py&quot;: &quot;ecea83c8689e511e9d9ec7836763fa75550fd2a0fc604353af821a4e691b0b4f&quot;,
+      &quot;hardware_benchmark/discovery/report.py&quot;: &quot;3efa36c805ac8ba0fe836bd57b176a5d06820cf69af95f30ebbee7261bdd1aff&quot;,
+      &quot;hardware_benchmark/discovery/validation.py&quot;: &quot;f37645fc08ee16493a47020514862b0a056083a1039890876025c6882760fd55&quot;,
+      &quot;hardware_benchmark/experiments/__init__.py&quot;: &quot;c36d0cfbc5ec5e8ad2a8cbfbcb5d6bf15e37f7a6abeaedcb5d35110648d67d25&quot;,
+      &quot;hardware_benchmark/experiments/cnn.py&quot;: &quot;89d1573c23a5995ea86fe8dfc9cfd063179babc34caa796cffa8ce64732d8473&quot;,
+      &quot;hardware_benchmark/experiments/cnn_plan.py&quot;: &quot;c2b7d0da042b0ec1878f9add08f60f44ee51d3244c859038feb04b673bf0a730&quot;,
+      &quot;hardware_benchmark/experiments/comparison_cases.py&quot;: &quot;b9be48abc126c8ac4422fcfc97575278dd7d8f68fddf62fd375f8705f7197b24&quot;,
+      &quot;hardware_benchmark/experiments/cpu_comparison.py&quot;: &quot;9db7d4f4377092d95162e0ccfa7ff4a119f5a68f3112bc0f5e1b32022a179dc2&quot;,
+      &quot;hardware_benchmark/experiments/rf_comparison.py&quot;: &quot;e94a67f0fb8dbac045cd2b7a1b40d94a307bcc6e28f0b0f669a5f479cb122035&quot;,
+      &quot;hardware_benchmark/experiments/rf_execution.py&quot;: &quot;86c1559bb5fb25992cf690e47857d27106b4782c4fca9d6c9d4061d684d1e9d4&quot;,
+      &quot;hardware_benchmark/experiments/rf_presets.py&quot;: &quot;59bbb39979af6b2bade497eaa2f40e52e2744a771d64bcb1c5f0792a3ae016aa&quot;,
+      &quot;hardware_benchmark/experiments/rf_profiles.py&quot;: &quot;8c5c6baf2708ff086baad639baf551117e6e39f08db0ad96b9450d4f73268f0a&quot;,
+      &quot;hardware_benchmark/experiments/rf_supervisor.py&quot;: &quot;f6596cf9509f501ba6254b0fd48c65888151105472481094bd7078c00c7931ee&quot;,
+      &quot;hardware_benchmark/experiments/rf_worker.py&quot;: &quot;753a25d348e8d3162fb6b59e4bc7dc21d96692720c23b3622032fdede682b9a6&quot;,
+      &quot;hardware_benchmark/portable.py&quot;: &quot;6d1113d0c4293e5fb461346fad3272c8e34f1d94c4d08659261ce70448b3e500&quot;,
+      &quot;hardware_benchmark/presentation/__init__.py&quot;: &quot;bb800724c7504045f10cdc7ee739342bca9c65367bf3f32c9e712f8e09509061&quot;,
+      &quot;hardware_benchmark/presentation/rf_assets.py&quot;: &quot;df835b90d5bcd2f1370ca99004383c323d3c0869b0eac8936cb4f9f8d6d90985&quot;,
+      &quot;hardware_benchmark/presentation/rf_experiment_render.py&quot;: &quot;5b2125b480c9543186a5633132b71b0a470987663b40bb7b999c5a1196366df9&quot;,
+      &quot;hardware_benchmark/presentation/rf_html.py&quot;: &quot;be0ab452eff7174ebba7fb3cecb64b84c739a99d37c5b45a08e6097d0fafe4fb&quot;,
+      &quot;hardware_benchmark/reporting.py&quot;: &quot;dea0f2e7ed245b0e5735f312b4239dfcc7c09b470562cebad9c68a3c70a4e12d&quot;,
+      &quot;hardware_benchmark/reports/__init__.py&quot;: &quot;f800dff65db81442fedf1b1a9ec81dcbe348e5e5f5cf358af9de74c268b7f8d9&quot;,
+      &quot;hardware_benchmark/reports/cnn.py&quot;: &quot;b8496c19afbac4e5624a476fcb32c33a81bf8ae636312168f2084813ca4c19f7&quot;,
+      &quot;hardware_benchmark/reports/comparison.py&quot;: &quot;031c1a133559bc6db9ade600cfbf012df0c75ad33feaab5853f47ed90918005b&quot;,
+      &quot;hardware_benchmark/reports/export.py&quot;: &quot;4e6e6e8df08a60420cb2491ab141c75fae8dc2decd2ac6f9d10743b792cd5278&quot;,
+      &quot;hardware_benchmark/reports/markdown.py&quot;: &quot;7a1fc018ebfb64399d5768109ceb9bc683c8cd0a765d34aa66e89bfbf915930f&quot;,
+      &quot;hardware_benchmark/reports/reader.py&quot;: &quot;69e84f17a051a890aa83ddb72c2a58473a8d9fb0023c6e097b8f9eeb1771b1e5&quot;,
+      &quot;hardware_benchmark/reports/rf_experiment_evidence.py&quot;: &quot;169eb1e07a821043351318c69cf9aa5d1298b7be72a1ed8e3ff45329817d5cee&quot;,
+      &quot;hardware_benchmark/reports/rf_experiment_summary.py&quot;: &quot;7f36e969264ca073371f22c45e1f88b020bffc263a5566af04bc56c176ce83c0&quot;,
+      &quot;hardware_benchmark/reports/rf_summary.py&quot;: &quot;246a29b618b16ca9b8a264f29cc411cfe234560315b970ebb8d4ffe258a3814e&quot;,
+      &quot;hardware_benchmark/reports/rf_validation.py&quot;: &quot;469b057ac29fd438bb957b47b0c1e4766b6fce65e4e5bf780773b32359ebc7bd&quot;,
+      &quot;hardware_benchmark/reports/validation.py&quot;: &quot;cab38cfba181837f37c71f33ab53b79ea31151fe05d933b07305771e80cc1663&quot;,
+      &quot;hardware_benchmark/rf_cli.py&quot;: &quot;098680dca1460f4c63b5d4675d5c7ead07687fb1348f84fcb2fca1c71a3e36d5&quot;,
+      &quot;hardware_benchmark/rf_experiment_cli.py&quot;: &quot;1dc2744d47e8ea2fcbcc62f3549b8c497fb68ee975689eabb33bf8ce00ddd641&quot;,
+      &quot;hardware_benchmark/storage.py&quot;: &quot;e32a44544b28ff604cf622db81faf4829c79dc66a301e3714ada08b4b64d9dbe&quot;
+    },
+    &quot;provenance&quot;: &quot;native&quot;,
+    &quot;hardware&quot;: {
+      &quot;schema_version&quot;: &quot;0.1&quot;,
+      &quot;collected_at&quot;: &quot;2026-10-20T18:48:17.263551+00:00&quot;,
+      &quot;system&quot;: {
+        &quot;operating_system&quot;: &quot;Windows&quot;,
+        &quot;os_release&quot;: &quot;11&quot;,
+        &quot;architecture&quot;: &quot;ARM64&quot;,
+        &quot;python_version&quot;: &quot;3.14.7&quot;,
+        &quot;physical_cpu_core_count&quot;: 12,
+        &quot;logical_cpu_count&quot;: 12
+      },
+      &quot;devices&quot;: [
+        {
+          &quot;device_id&quot;: &quot;memory_0&quot;,
+          &quot;name&quot;: &quot;System memory&quot;,
+          &quot;manufacturer&quot;: null,
+          &quot;sources&quot;: [
+            &quot;psutil.virtual_memory&quot;
+          ],
+          &quot;device_type&quot;: &quot;memory&quot;,
+          &quot;attributes&quot;: {
+            &quot;memory_role&quot;: &quot;system&quot;,
+            &quot;total_bytes&quot;: 16757260288
+          }
+        }
+      ],
+      &quot;collection_results&quot;: {
+        &quot;cpu&quot;: {
+          &quot;status&quot;: &quot;error&quot;,
+          &quot;message&quot;: &quot;[WinError 2] The system cannot find the file specified&quot;
+        },
+        &quot;gpu&quot;: {
+          &quot;status&quot;: &quot;error&quot;,
+          &quot;message&quot;: &quot;[WinError 2] The system cannot find the file specified&quot;
+        },
+        &quot;memory&quot;: {
+          &quot;status&quot;: &quot;ok&quot;,
+          &quot;message&quot;: null
+        }
+      }
+    },
+    &quot;runtime&quot;: {
+      &quot;versions&quot;: {
+        &quot;application&quot;: &quot;0.1.0&quot;,
+        &quot;python&quot;: &quot;3.14.7&quot;,
+        &quot;interpreter&quot;: &quot;MSC v.1944 64 bit (AMD64)&quot;,
+        &quot;architecture&quot;: &quot;ARM64&quot;,
+        &quot;numpy&quot;: &quot;2.5.4&quot;,
+        &quot;scikit-learn&quot;: &quot;1.9.1&quot;,
+        &quot;scipy&quot;: &quot;1.18.1&quot;,
+        &quot;joblib&quot;: &quot;1.6.0&quot;,
+        &quot;threadpoolctl&quot;: &quot;3.7.0&quot;,
+        &quot;narwhals&quot;: &quot;2.27.1&quot;,
+        &quot;cloudpickle&quot;: &quot;3.1.2&quot;
+      },
+      &quot;thread_environment&quot;: {
+        &quot;OMP_NUM_THREADS&quot;: null,
+        &quot;OPENBLAS_NUM_THREADS&quot;: null,
+        &quot;MKL_NUM_THREADS&quot;: null,
+        &quot;NUMEXPR_NUM_THREADS&quot;: null
+      },
+      &quot;threadpools&quot;: [
+        {
+          &quot;user_api&quot;: &quot;blas&quot;,
+          &quot;internal_api&quot;: &quot;openblas&quot;,
+          &quot;num_threads&quot;: 12,
+          &quot;prefix&quot;: &quot;libscipy_openblas&quot;,
+          &quot;filepath&quot;: &quot;C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\dist\\ce-package-01-extracted verification\\first install\\HardwareBenchmark\\_internal\\numpy.libs\\libscipy_openblas64_-ed4f167a5330424524f45258e7ca2c8d.dll&quot;,
+          &quot;version&quot;: &quot;0.3.34.106.0&quot;,
+          &quot;threading_layer&quot;: &quot;pthreads&quot;,
+          &quot;architecture&quot;: &quot;Haswell&quot;
+        },
+        {
+          &quot;user_api&quot;: &quot;openmp&quot;,
+          &quot;internal_api&quot;: &quot;openmp&quot;,
+          &quot;num_threads&quot;: 12,
+          &quot;prefix&quot;: &quot;vcomp&quot;,
+          &quot;filepath&quot;: &quot;C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\dist\\ce-package-01-extracted verification\\first install\\HardwareBenchmark\\_internal\\sklearn\\.libs\\vcomp140.dll&quot;,
+          &quot;version&quot;: null
+        },
+        {
+          &quot;user_api&quot;: &quot;blas&quot;,
+          &quot;internal_api&quot;: &quot;openblas&quot;,
+          &quot;num_threads&quot;: 12,
+          &quot;prefix&quot;: &quot;libscipy_openblas&quot;,
+          &quot;filepath&quot;: &quot;C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\dist\\ce-package-01-extracted verification\\first install\\HardwareBenchmark\\_internal\\scipy.libs\\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll&quot;,
+          &quot;version&quot;: &quot;0.3.31.dev&quot;,
+          &quot;threading_layer&quot;: &quot;pthreads&quot;,
+          &quot;architecture&quot;: &quot;Haswell&quot;
+        }
+      ]
+    },
+    &quot;recipe&quot;: {
+      &quot;policy&quot;: &quot;rf-training-size-v1&quot;,
+      &quot;workload&quot;: &quot;sklearn_random_forest_classifier:1.0&quot;,
+      &quot;dataset&quot;: &quot;rf-linear-labels-v1&quot;,
+      &quot;training_rows&quot;: [
+        1024,
+        4096,
+        16384
+      ],
+      &quot;features&quot;: 16,
+      &quot;evaluation_rows&quot;: 2048,
+      &quot;train_seed&quot;: 42,
+      &quot;evaluation_seed&quot;: 43,
+      &quot;parameters&quot;: {
+        &quot;n_estimators&quot;: 32,
+        &quot;criterion&quot;: &quot;gini&quot;,
+        &quot;max_depth&quot;: 8,
+        &quot;min_samples_split&quot;: 2,
+        &quot;min_samples_leaf&quot;: 1,
+        &quot;min_weight_fraction_leaf&quot;: 0.0,
+        &quot;max_features&quot;: &quot;sqrt&quot;,
+        &quot;max_leaf_nodes&quot;: null,
+        &quot;min_impurity_decrease&quot;: 0.0,
+        &quot;bootstrap&quot;: true,
+        &quot;oob_score&quot;: false,
+        &quot;n_jobs&quot;: 1,
+        &quot;random_state&quot;: 314159,
+        &quot;verbose&quot;: 0,
+        &quot;warm_start&quot;: false,
+        &quot;class_weight&quot;: null,
+        &quot;ccp_alpha&quot;: 0.0,
+        &quot;max_samples&quot;: null,
+        &quot;monotonic_cst&quot;: null
+      },
+      &quot;prediction_warmups&quot;: 1,
+      &quot;prediction_samples&quot;: 5,
+      &quot;fits&quot;: 1,
+      &quot;managed_array_budget&quot;: 16777216,
+      &quot;managed_array_estimate&quot;: {
+        &quot;master_and_evaluation&quot;: 1198080,
+        &quot;prepared_training&quot;: 1064960,
+        &quot;validation_hash_sort_and_output_scratch&quot;: 4194304
+      },
+      &quot;requested_device&quot;: &quot;cpu&quot;,
+      &quot;hard_timeout_seconds&quot;: null
+    }
+  },
+  &quot;datasets&quot;: null,
+  &quot;groups&quot;: []
+}</pre></details>
+</main><script>
+(()=>{'use strict';
+const group=document.querySelector('#group');
+const sizes=[...document.querySelectorAll('input[data-size-control]')];
+const samples=document.querySelector('#samples');
+function update(){
+ document.querySelectorAll('[data-chart-group]').forEach(e=>{e.hidden=e.dataset.chartGroup!==group.value;});
+ document.querySelectorAll('[data-plot-size]').forEach(e=>{
+  const box=sizes.find(b=>b.value===e.dataset.plotSize);
+  e.style.display=box && box.checked?'':'none';
+ });
+ document.querySelectorAll('.sample').forEach(e=>{e.style.display=samples.checked?'':'none';});
+ document.querySelector('#selection').textContent=
+  `Chart selection: ${sizes.filter(b=>b.checked).map(b=>b.value).join(', ') || 'no'} training rows. All trial outcomes remain in the table.`;
+}
+group.addEventListener('change',update);sizes.forEach(e=>e.addEventListener('change',update));
+samples.addEventListener('change',update);
+document.querySelector('#reset').addEventListener('click',()=>{group.selectedIndex=0;sizes.forEach(e=>{e.checked=true;});samples.checked=false;update();});
+update();})();
+</script></body></html>

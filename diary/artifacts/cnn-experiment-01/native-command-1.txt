@@ -1,0 +1,4 @@
+$ C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\.venv\Scripts\python.exe -m hardware_benchmark cnn run C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\docs\examples\cnn-size-plan.json --output-dir C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\diary\artifacts\cnn-experiment-01\native-run --host-label local-windows-desktop --source-revision "private-revision-046+CNN-EXPERIMENT-01-dirty; see source_hashes"
+{"status": "ok", "summary": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\diary\\artifacts\\cnn-experiment-01\\native-run\\summary.json"}
+
+exit_code=0

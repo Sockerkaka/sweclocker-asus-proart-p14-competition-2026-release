@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\src\hardware_benchmark\experiments\torch_execution.py", line 293, in main
+    return execute(folder)
+  File "C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\src\hardware_benchmark\experiments\torch_execution.py", line 211, in execute
+    latest = train_trial(
+        runtime,
+    ...<7 lines>...
+        checkpoint,
+    )
+  File "C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\src\hardware_benchmark\benchmarks\torch_training.py", line 168, in train_trial
+    checkpoint(observations)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\src\hardware_benchmark\experiments\torch_execution.py", line 207, in checkpoint
+    atomic(value, folder / f"checkpoint-{trial_index}.json")
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\src\hardware_benchmark\experiments\torch_execution.py", line 39, in atomic
+    os.replace(temporary, path)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\cnn-implementation-2026-10-22\\native final\\evidence\\checkpoint-0.json.pending' -> 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\cnn-implementation-2026-10-22\\native final\\evidence\\checkpoint-0.json'

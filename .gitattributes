@@ -1,0 +1,10 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Preserve recorded evidence bytes across checkouts.
+diary/artifacts/** text=auto eol=lf
+docs/releases/** text=auto eol=lf
+
+# Preserve recorded evidence bytes across checkouts.
+diary/artifacts/** text=auto eol=lf
+docs/releases/** text=auto eol=lf

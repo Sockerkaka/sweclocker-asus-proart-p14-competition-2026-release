@@ -1,0 +1,4 @@
+$ C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\.venv\Scripts\python.exe -m ruff check .
+All checks passed!
+
+exit_code=0
