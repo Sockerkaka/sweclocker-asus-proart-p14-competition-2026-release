@@ -1,0 +1,94 @@
+[
+  {
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv\\Scripts\\python.exe",
+      "-m",
+      "ruff",
+      "check",
+      "src/hardware_benchmark/desktop",
+      "tests/support/desktop_profile_smoke.py",
+      "--fix"
+    ],
+    "exit_code": 0,
+    "stdout": "Found 1 error (1 fixed, 0 remaining).\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv\\Scripts\\python.exe",
+      "-m",
+      "ruff",
+      "format",
+      "src/hardware_benchmark/desktop",
+      "tests/support/desktop_profile_smoke.py"
+    ],
+    "exit_code": 0,
+    "stdout": "1 file reformatted, 9 files left unchanged\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv\\Scripts\\python.exe",
+      "-m",
+      "pytest",
+      "-q"
+    ],
+    "exit_code": 0,
+    "stdout": "........................................................................ [ 13%]\n........................................................................ [ 27%]\n........................................................................ [ 40%]\n........................................................................ [ 54%]\n........................................................................ [ 67%]\n........................................................................ [ 81%]\n........................................................................ [ 95%]\n..........................                                               [100%]\n530 passed in 80.97s (0:01:20)\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv\\Scripts\\python.exe",
+      "-m",
+      "pyright"
+    ],
+    "exit_code": 0,
+    "stdout": "0 errors, 0 warnings, 0 informations\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv\\Scripts\\python.exe",
+      "-m",
+      "ruff",
+      "check",
+      "."
+    ],
+    "exit_code": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv\\Scripts\\python.exe",
+      "-m",
+      "ruff",
+      "format",
+      "--check",
+      "."
+    ],
+    "exit_code": 0,
+    "stdout": "180 files already formatted\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv\\Scripts\\python.exe",
+      "tests/support/desktop_profile_smoke.py"
+    ],
+    "exit_code": 0,
+    "stdout": "{\n  \"verification\": \"native source Tk widgets, withdrawn windows; no visual review\",\n  \"session\": \"C:\\\\Users\\\\benchmark-user\\\\OneDrive\\\\Documents\\\\GitHub\\\\sweclocker-asus-proart-p14-competition-2026\\\\diary\\\\artifacts\\\\ce-desktop-01\\\\final-ui\\\\native\\\\custom-6827cce721404d72b0bd9c77e49e7d67\",\n  \"outcome\": {\n    \"status\": \"completed\",\n    \"message\": \"6/6 successful trials. Outcomes: ok: 6. Results: C:\\\\Users\\\\benchmark-user\\\\OneDrive\\\\Documents\\\\GitHub\\\\sweclocker-asus-proart-p14-competition-2026\\\\diary\\\\artifacts\\\\ce-desktop-01\\\\final-ui\\\\native\\\\custom-6827cce721404d72b0bd9c77e49e7d67\"\n  },\n  \"event_loop_iterations\": 520,\n  \"checks\": [\n    \"default Start enabled\",\n    \"six-slot preview\",\n    \"edit invalidates preview\",\n    \"save/reload profile\",\n    \"owned child\",\n    \"responsive event loop\",\n    \"six completed outcomes\",\n    \"report button enabled\",\n    \"return to default\"\n  ]\n}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "git",
+      "diff",
+      "--check"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+]

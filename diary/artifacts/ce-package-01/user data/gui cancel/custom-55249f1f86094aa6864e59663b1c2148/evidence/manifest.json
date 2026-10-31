@@ -1,0 +1,68 @@
+{
+  "format": "rf_experiment_manifest",
+  "version": "1.0",
+  "session_id": "e559be21-fac1-4591-b3bf-8996d5feec74",
+  "finished_at": "2026-10-20T18:48:18.849781+00:00",
+  "outcomes": [
+    {
+      "index": 1,
+      "attempt_id": "96d4f776-0476-4922-a441-d5f82909578b",
+      "case_key": "91f6073dca337ed5425ebee790139190af0c0309e3bef4242e67a3fbb4b9d4eb",
+      "status": "not_run",
+      "phase": "pending",
+      "reason": "Run stopped",
+      "report": "trial-1.json",
+      "sha256": "4d1b565064507213bb89ab4c0638525b4fa125f250e0b83fc3d9d7ecea99e07f"
+    },
+    {
+      "index": 2,
+      "attempt_id": "a5c7c6cf-d518-4b6c-9753-ec614b2b78f9",
+      "case_key": "1651b4e1d0343faf726932c20c0b3d9b510da00cc82b0802dd91aecdf846e2f0",
+      "status": "not_run",
+      "phase": "pending",
+      "reason": "Run stopped",
+      "report": "trial-2.json",
+      "sha256": "ca7980951e90d4cdd91d6c9c812dceebb7e708e3298ef97983a06cf9778ebe9c"
+    },
+    {
+      "index": 3,
+      "attempt_id": "a022d9b0-00a0-4024-b5ba-93b3a699acb3",
+      "case_key": "91f6073dca337ed5425ebee790139190af0c0309e3bef4242e67a3fbb4b9d4eb",
+      "status": "not_run",
+      "phase": "pending",
+      "reason": "Run stopped",
+      "report": "trial-3.json",
+      "sha256": "8408904a429bbe7341007944ee1702942195a2f4d2b534d49dc9bb6f6fd4f53a"
+    },
+    {
+      "index": 4,
+      "attempt_id": "4d550bcb-1998-4a79-bf3d-5a37b63f1da1",
+      "case_key": "1651b4e1d0343faf726932c20c0b3d9b510da00cc82b0802dd91aecdf846e2f0",
+      "status": "not_run",
+      "phase": "pending",
+      "reason": "Run stopped",
+      "report": "trial-4.json",
+      "sha256": "7602a3a2814747c95d23576877cb672a43b338c188ebe5a44fc05502aeae3b8b"
+    },
+    {
+      "index": 5,
+      "attempt_id": "5a871077-43cc-4881-8261-bf32788d7286",
+      "case_key": "91f6073dca337ed5425ebee790139190af0c0309e3bef4242e67a3fbb4b9d4eb",
+      "status": "not_run",
+      "phase": "pending",
+      "reason": "Run stopped",
+      "report": "trial-5.json",
+      "sha256": "91ac9852a4d89c26b7c74c47b2c672a63a06a4b10af949d5131bc30694d65fe5"
+    },
+    {
+      "index": 6,
+      "attempt_id": "5f86e916-e16d-412f-9f6e-9ca8dee8fec9",
+      "case_key": "1651b4e1d0343faf726932c20c0b3d9b510da00cc82b0802dd91aecdf846e2f0",
+      "status": "not_run",
+      "phase": "pending",
+      "reason": "Run stopped",
+      "report": "trial-6.json",
+      "sha256": "02ffeb1c2bf1777d716aa4ccdefb71d4475eb18694a539283efb52a6a6d81aab"
+    }
+  ]
+}

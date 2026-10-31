@@ -1,0 +1,5710 @@
+{
+  "method": "Deduplicate exact fragment-free URLs and arXiv abs/html/pdf/version aliases; other aliases unresolved. Counts are URL identity groups, not unique publications.",
+  "source_entries": 232,
+  "exact_distinct_urls": 195,
+  "canonical_url_groups": 190,
+  "references": [
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S01",
+      "reference_key": "benchmark-coverage-2026-10-24:S01",
+      "title": "Fathom",
+      "urls": [
+        "https://arxiv.org/abs/1608.06581"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S01",
+        "title": "Fathom",
+        "url": "https://arxiv.org/abs/1608.06581",
+        "type": "Research paper",
+        "inspection": "Abstract",
+        "scope_and_limit": "Archetypal workload diversity; historical models do not define current completeness",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S02",
+      "reference_key": "benchmark-coverage-2026-10-24:S02",
+      "title": "AIBench Training",
+      "urls": [
+        "https://arxiv.org/html/2004.14690v4"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S02",
+        "title": "AIBench Training",
+        "url": "https://arxiv.org/html/2004.14690v4",
+        "type": "Research paper",
+        "inspection": "Full-text subset-selection and cost sections",
+        "scope_and_limit": "Different ranking/characterization subsets; reported savings apply to its experiment",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S03",
+      "reference_key": "benchmark-coverage-2026-10-24:S03",
+      "title": "FAMBench",
+      "urls": [
+        "https://github.com/facebookresearch/FAMBench"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S03",
+        "title": "FAMBench",
+        "url": "https://github.com/facebookresearch/FAMBench",
+        "type": "Original project",
+        "inspection": "Indexed README",
+        "scope_and_limit": "Model/implementation/mode/configuration structure; no universal smallest suite",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S04",
+      "reference_key": "benchmark-coverage-2026-10-24:S04",
+      "title": "DeepBench",
+      "urls": [
+        "https://github.com/baidu-research/DeepBench"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S04",
+        "title": "DeepBench",
+        "url": "https://github.com/baidu-research/DeepBench",
+        "type": "Original project",
+        "inspection": "README sections",
+        "scope_and_limit": "Operation probes; not complete application or quality evaluation",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S05",
+      "reference_key": "benchmark-coverage-2026-10-24:S05",
+      "title": "MLPerf Inference paper",
+      "urls": [
+        "https://arxiv.org/abs/1911.02549"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S05",
+        "title": "MLPerf Inference paper",
+        "url": "https://arxiv.org/abs/1911.02549",
+        "type": "Research paper",
+        "inspection": "Abstract and indexed paper sections",
+        "scope_and_limit": "Scenario, quality and comparability rationale; historical results not reused as current numbers",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S06",
+      "reference_key": "benchmark-coverage-2026-10-24:S06",
+      "title": "MLPerf Inference v6.1 announcement",
+      "urls": [
+        "https://mlcommons.org/2026/09/mlperf-inference-v6-1-results/"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S06",
+        "title": "MLPerf Inference v6.1 announcement",
+        "url": "https://mlcommons.org/2026/09/mlperf-inference-v6-1-results/",
+        "type": "Benchmark organization",
+        "inspection": "Indexed announcement",
+        "scope_and_limit": "New RAG/agentic scenarios; does not prescribe this core",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S07",
+      "reference_key": "benchmark-coverage-2026-10-24:S07",
+      "title": "MLPerf Inference reference suite",
+      "urls": [
+        "https://github.com/mlcommons/inference"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S07",
+        "title": "MLPerf Inference reference suite",
+        "url": "https://github.com/mlcommons/inference",
+        "type": "Benchmark implementation",
+        "inspection": "Version/model-list sections",
+        "scope_and_limit": "Current workload examples; old explanatory pages can differ",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S08",
+      "reference_key": "benchmark-coverage-2026-10-24:S08",
+      "title": "DAWNBench",
+      "urls": [
+        "https://dawn.cs.stanford.edu/publications/dawnbench/dawnbench-end-end-deep-learning-benchmark-and-competition"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S08",
+        "title": "DAWNBench",
+        "url": "https://dawn.cs.stanford.edu/publications/dawnbench/dawnbench-end-end-deep-learning-benchmark-and-competition",
+        "type": "Author publication page",
+        "inspection": "Abstract",
+        "scope_and_limit": "Time-to-quality motivation; short-step speed is insufficient",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S09",
+      "reference_key": "benchmark-coverage-2026-10-24:S09",
+      "title": "AlgoPerf",
+      "urls": [
+        "https://mlcommons.org/benchmarks/algorithms/"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S09",
+        "title": "AlgoPerf",
+        "url": "https://mlcommons.org/benchmarks/algorithms/",
+        "type": "Benchmark organization",
+        "inspection": "Indexed methodology/results description",
+        "scope_and_limit": "Training-target and tuning distinction; same-system algorithm comparison",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S10",
+      "reference_key": "benchmark-coverage-2026-10-24:S10",
+      "title": "Qwen2.5-0.5B-Instruct",
+      "urls": [
+        "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S10",
+        "title": "Qwen2.5-0.5B-Instruct",
+        "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct",
+        "type": "Model-owner card",
+        "inspection": "Card sections",
+        "scope_and_limit": "Candidate small decoder and supported context; no local qualification",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S11",
+      "reference_key": "benchmark-coverage-2026-10-24:S11",
+      "title": "CIFAR datasets",
+      "urls": [
+        "https://www.cs.toronto.edu/~kriz/cifar.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S11",
+        "title": "CIFAR datasets",
+        "url": "https://www.cs.toronto.edu/~kriz/cifar.html",
+        "type": "Dataset-owner documentation",
+        "inspection": "Indexed dataset description",
+        "scope_and_limit": "Compact natural image anchor; native images are small",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S12",
+      "reference_key": "benchmark-coverage-2026-10-24:S12",
+      "title": "Torchvision ResNet-18",
+      "urls": [
+        "https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resnet18.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S12",
+        "title": "Torchvision ResNet-18",
+        "url": "https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resnet18.html",
+        "type": "Official library documentation",
+        "inspection": "Model page",
+        "scope_and_limit": "Architecture/reference route; proposed CIFAR adaptation is distinct",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S13",
+      "reference_key": "benchmark-coverage-2026-10-24:S13",
+      "title": "DLRM",
+      "urls": [
+        "https://arxiv.org/abs/1906.00091"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S13",
+        "title": "DLRM",
+        "url": "https://arxiv.org/abs/1906.00091",
+        "type": "Research paper",
+        "inspection": "Abstract",
+        "scope_and_limit": "Categorical embeddings and dense interaction motivation; synthetic fixture is our proposal",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S14",
+      "reference_key": "benchmark-coverage-2026-10-24:S14",
+      "title": "Criteo datasets",
+      "urls": [
+        "https://ailab.criteo.com/ressources/"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S14",
+        "title": "Criteo datasets",
+        "url": "https://ailab.criteo.com/ressources/",
+        "type": "Dataset-owner page",
+        "inspection": "Indexed dataset list",
+        "scope_and_limit": "Optional natural recommendation data; terms and preparation require pinning",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S15",
+      "reference_key": "benchmark-coverage-2026-10-24:S15",
+      "title": "GNNMark",
+      "urls": [
+        "https://people.bu.edu/joshi/files/gnnmark-ispass-2021.pdf"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S15",
+        "title": "GNNMark",
+        "url": "https://people.bu.edu/joshi/files/gnnmark-ispass-2021.pdf",
+        "type": "Author-hosted research paper",
+        "inspection": "Abstract and indexed introductory sections",
+        "scope_and_limit": "Graph diversity and execution characterization; not all graphs represented by core",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S16",
+      "reference_key": "benchmark-coverage-2026-10-24:S16",
+      "title": "Open Graph Benchmark node tasks",
+      "urls": [
+        "https://ogb.stanford.edu/docs/nodeprop/"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S16",
+        "title": "Open Graph Benchmark node tasks",
+        "url": "https://ogb.stanford.edu/docs/nodeprop/",
+        "type": "Dataset/benchmark documentation",
+        "inspection": "Dataset and split sections",
+        "scope_and_limit": "Natural graph anchor and semantics; synthetic rewiring is a different task",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S17",
+      "reference_key": "benchmark-coverage-2026-10-24:S17",
+      "title": "XGBoost GPU support",
+      "urls": [
+        "https://xgboost.readthedocs.io/en/stable/gpu/index.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S17",
+        "title": "XGBoost GPU support",
+        "url": "https://xgboost.readthedocs.io/en/stable/gpu/index.html",
+        "type": "Official documentation",
+        "inspection": "Memory and execution sections",
+        "scope_and_limit": "Histogram and storage mechanisms; support is version-specific",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S18",
+      "reference_key": "benchmark-coverage-2026-10-24:S18",
+      "title": "UCI Adult",
+      "urls": [
+        "https://archive.ics.uci.edu/dataset/2/adult"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S18",
+        "title": "UCI Adult",
+        "url": "https://archive.ics.uci.edu/dataset/2/adult",
+        "type": "Dataset-owner documentation",
+        "inspection": "Dataset page",
+        "scope_and_limit": "Small mixed-type task anchor; not a memory-scale stress dataset",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S19",
+      "reference_key": "benchmark-coverage-2026-10-24:S19",
+      "title": "Latent diffusion models",
+      "urls": [
+        "https://arxiv.org/abs/2112.10752"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S19",
+        "title": "Latent diffusion models",
+        "url": "https://arxiv.org/abs/2112.10752",
+        "type": "Research paper",
+        "inspection": "Abstract",
+        "scope_and_limit": "Iterative denoising and latent pipeline motivation; no universal performance extrapolation",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S20",
+      "reference_key": "benchmark-coverage-2026-10-24:S20",
+      "title": "MegaBlocks",
+      "urls": [
+        "https://arxiv.org/abs/2211.15841"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S20",
+        "title": "MegaBlocks",
+        "url": "https://arxiv.org/abs/2211.15841",
+        "type": "Research paper",
+        "inspection": "Abstract",
+        "scope_and_limit": "Routing/padding/token-dropping distinction; no speedup imported into proposed suite",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S21",
+      "reference_key": "benchmark-coverage-2026-10-24:S21",
+      "title": "NCCL Tests",
+      "urls": [
+        "https://github.com/NVIDIA/nccl-tests"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S21",
+        "title": "NCCL Tests",
+        "url": "https://github.com/NVIDIA/nccl-tests",
+        "type": "Original project",
+        "inspection": "Indexed usage and measurement sections",
+        "scope_and_limit": "Collective-probe route; application scaling requires separate tests",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S22",
+      "reference_key": "benchmark-coverage-2026-10-24:S22",
+      "title": "DLIO",
+      "urls": [
+        "https://github.com/argonne-lcf/dlio_benchmark"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S22",
+        "title": "DLIO",
+        "url": "https://github.com/argonne-lcf/dlio_benchmark",
+        "type": "Original project",
+        "inspection": "Indexed README and current documentation description",
+        "scope_and_limit": "Configurable I/O emulation; inspect release-specific capabilities",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S23",
+      "reference_key": "benchmark-coverage-2026-10-24:S23",
+      "title": "MLPerf Storage",
+      "urls": [
+        "https://github.com/mlcommons/storage"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S23",
+        "title": "MLPerf Storage",
+        "url": "https://github.com/mlcommons/storage",
+        "type": "Benchmark implementation",
+        "inspection": "Repository overview",
+        "scope_and_limit": "Dedicated storage scope; not an application-quality benchmark",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S24",
+      "reference_key": "benchmark-coverage-2026-10-24:S24",
+      "title": "ANN-Benchmarks",
+      "urls": [
+        "https://github.com/erikbern/ann-benchmarks"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S24",
+        "title": "ANN-Benchmarks",
+        "url": "https://github.com/erikbern/ann-benchmarks",
+        "type": "Original project",
+        "inspection": "Repository and indexed result dimensions",
+        "scope_and_limit": "Recall/performance and index costs; RAG quality requires further evaluation",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S25",
+      "reference_key": "benchmark-coverage-2026-10-24:S25",
+      "title": "WikiText",
+      "urls": [
+        "https://huggingface.co/datasets/Salesforce/wikitext"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S25",
+        "title": "WikiText",
+        "url": "https://huggingface.co/datasets/Salesforce/wikitext",
+        "type": "Dataset-owner card",
+        "inspection": "Dataset card",
+        "scope_and_limit": "Text split and preprocessing choices; language-modeling quality is not general assistant quality",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S26",
+      "reference_key": "benchmark-coverage-2026-10-24:S26",
+      "title": "Mamba",
+      "urls": [
+        "https://arxiv.org/abs/2312.00752"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S26",
+        "title": "Mamba",
+        "url": "https://arxiv.org/abs/2312.00752",
+        "type": "Research paper",
+        "inspection": "Abstract",
+        "scope_and_limit": "Alternative state-space execution; does not substantiate diffusion-text claims",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S27",
+      "reference_key": "benchmark-coverage-2026-10-24:S27",
+      "title": "PyTorch distributed communication",
+      "urls": [
+        "https://docs.pytorch.org/docs/2.14/distributed.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S27",
+        "title": "PyTorch distributed communication",
+        "url": "https://docs.pytorch.org/docs/2.14/distributed.html",
+        "type": "Official documentation",
+        "inspection": "API overview",
+        "scope_and_limit": "Candidate communication route; exact backend/topology support must be checked",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S28",
+      "reference_key": "benchmark-coverage-2026-10-24:S28",
+      "title": "Speculative decoding",
+      "urls": [
+        "https://arxiv.org/abs/2211.17192"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S28",
+        "title": "Speculative decoding",
+        "url": "https://arxiv.org/abs/2211.17192",
+        "type": "Research paper",
+        "inspection": "Abstract",
+        "scope_and_limit": "Draft/verification and distribution-preserving algorithm; implementation conditions matter",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S29",
+      "reference_key": "benchmark-coverage-2026-10-24:S29",
+      "title": "GPyTorch inference",
+      "urls": [
+        "https://arxiv.org/abs/1809.11165"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S29",
+        "title": "GPyTorch inference",
+        "url": "https://arxiv.org/abs/1809.11165",
+        "type": "Research paper",
+        "inspection": "Abstract",
+        "scope_and_limit": "Iterative matrix-based GP route; solver convergence remains part of experiment",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S30",
+      "reference_key": "benchmark-coverage-2026-10-24:S30",
+      "title": "Whisper",
+      "urls": [
+        "https://github.com/openai/whisper"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S30",
+        "title": "Whisper",
+        "url": "https://github.com/openai/whisper",
+        "type": "Original model project",
+        "inspection": "Repository overview",
+        "scope_and_limit": "Candidate speech pipeline; streaming/deployment behavior needs separate qualification",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "original_id": "S31",
+      "reference_key": "benchmark-coverage-2026-10-24:S31",
+      "title": "Gymnasium basic usage",
+      "urls": [
+        "https://gymnasium.farama.org/introduction/basic_usage/"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S31",
+        "title": "Gymnasium basic usage",
+        "url": "https://gymnasium.farama.org/introduction/basic_usage/",
+        "type": "Official project documentation",
+        "inspection": "Environment API sections",
+        "scope_and_limit": "Environment-step and episode semantics; no claim about RL algorithm efficiency",
+        "research_window": [
+          "2026-10-24",
+          "2026-10-25"
+        ]
+      }
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S01",
+      "reference_key": "bottleneck-transitions-2026-10-23:S01",
+      "title": "Roofline",
+      "urls": [
+        "https://escholarship.org/uc/item/5tz795vq"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S02",
+      "reference_key": "bottleneck-transitions-2026-10-23:S02",
+      "title": "NVIDIA matrix multiplication performance guide",
+      "urls": [
+        "https://docs.nvidia.com/deeplearning/performance/dl-performance-matrix-multiplication/index.html"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S03",
+      "reference_key": "bottleneck-transitions-2026-10-23:S03",
+      "title": "Nsight Compute profiling guide",
+      "urls": [
+        "https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S04",
+      "reference_key": "bottleneck-transitions-2026-10-23:S04",
+      "title": "NVIDIA convolution performance guide",
+      "urls": [
+        "https://docs.nvidia.com/deeplearning/performance/dl-performance-convolutional/index.html"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S05",
+      "reference_key": "bottleneck-transitions-2026-10-23:S05",
+      "title": "Mind the Memory Gap",
+      "urls": [
+        "https://arxiv.org/html/2503.08311v1"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S06",
+      "reference_key": "bottleneck-transitions-2026-10-23:S06",
+      "title": "LLM inference unveiled",
+      "urls": [
+        "https://arxiv.org/html/2402.16363v4"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S07",
+      "reference_key": "bottleneck-transitions-2026-10-23:S07",
+      "title": "FlashAttention",
+      "urls": [
+        "https://arxiv.org/abs/2205.14135"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S08",
+      "reference_key": "bottleneck-transitions-2026-10-23:S08",
+      "title": "FlashAttention-2",
+      "urls": [
+        "https://arxiv.org/abs/2307.08691"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S09",
+      "reference_key": "bottleneck-transitions-2026-10-23:S09",
+      "title": "Speculative decoding",
+      "urls": [
+        "https://arxiv.org/abs/2211.17192"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S10",
+      "reference_key": "bottleneck-transitions-2026-10-23:S10",
+      "title": "Mamba",
+      "urls": [
+        "https://arxiv.org/abs/2312.00752"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S11",
+      "reference_key": "bottleneck-transitions-2026-10-23:S11",
+      "title": "Latent attention and MoE inference bottlenecks",
+      "urls": [
+        "https://arxiv.org/abs/2507.15465"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S12",
+      "reference_key": "bottleneck-transitions-2026-10-23:S12",
+      "title": "DiffusionGemma",
+      "urls": [
+        "https://arxiv.org/html/2608.00146v1"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S13",
+      "reference_key": "bottleneck-transitions-2026-10-23:S13",
+      "title": "JANUS",
+      "urls": [
+        "https://arxiv.org/html/2512.13525v4"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S14",
+      "reference_key": "bottleneck-transitions-2026-10-23:S14",
+      "title": "MoE-CAP",
+      "urls": [
+        "https://arxiv.org/abs/2412.07067",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/74bd547997917a20331d6df5e6049d6a-Paper-Datasets_and_Benchmarks_Track.pdf"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S15",
+      "reference_key": "bottleneck-transitions-2026-10-23:S15",
+      "title": "KTransformers",
+      "urls": [
+        "https://madsys.cs.tsinghua.edu.cn/publication/ktransformers-unleashing-the-full-potential-of-cpu/gpu-hybrid-inference-for-moe-models/SOSP25-chen.pdf"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S16",
+      "reference_key": "bottleneck-transitions-2026-10-23:S16",
+      "title": "FlexGen",
+      "urls": [
+        "https://proceedings.mlr.press/v202/sheng23a/sheng23a.pdf"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S17",
+      "reference_key": "bottleneck-transitions-2026-10-23:S17",
+      "title": "ZeRO-Infinity",
+      "urls": [
+        "https://arxiv.org/abs/2104.07857"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S18",
+      "reference_key": "bottleneck-transitions-2026-10-23:S18",
+      "title": "Megatron-LM parallelism at scale",
+      "urls": [
+        "https://arxiv.org/abs/2104.04473"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S19",
+      "reference_key": "bottleneck-transitions-2026-10-23:S19",
+      "title": "GPipe",
+      "urls": [
+        "https://arxiv.org/abs/1811.06965"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S20",
+      "reference_key": "bottleneck-transitions-2026-10-23:S20",
+      "title": "Critical batch size and data scale",
+      "urls": [
+        "https://arxiv.org/abs/2410.21676"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S21",
+      "reference_key": "bottleneck-transitions-2026-10-23:S21",
+      "title": "Best optimizer depends on batch size",
+      "urls": [
+        "https://arxiv.org/abs/2610.08975"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S22",
+      "reference_key": "bottleneck-transitions-2026-10-23:S22",
+      "title": "Data stalls in DNN training",
+      "urls": [
+        "https://www.vldb.org/pvldb/vol14/p771-mohan.pdf",
+        "https://arxiv.org/abs/2007.06775"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S23",
+      "reference_key": "bottleneck-transitions-2026-10-23:S23",
+      "title": "DistServe",
+      "urls": [
+        "https://arxiv.org/abs/2401.09670"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S24",
+      "reference_key": "bottleneck-transitions-2026-10-23:S24",
+      "title": "Sarathi-Serve",
+      "urls": [
+        "https://arxiv.org/abs/2403.02310"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S25",
+      "reference_key": "bottleneck-transitions-2026-10-23:S25",
+      "title": "Queueing model of LLM serving",
+      "urls": [
+        "https://arxiv.org/abs/2609.20957"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S26",
+      "reference_key": "bottleneck-transitions-2026-10-23:S26",
+      "title": "Client-side LLM benchmark bias",
+      "urls": [
+        "https://arxiv.org/abs/2605.24217"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S27",
+      "reference_key": "bottleneck-transitions-2026-10-23:S27",
+      "title": "ETCInfer",
+      "urls": [
+        "https://arxiv.org/html/2609.15230v1"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S28",
+      "reference_key": "bottleneck-transitions-2026-10-23:S28",
+      "title": "SALIENT",
+      "urls": [
+        "https://arxiv.org/abs/2110.08450"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S29",
+      "reference_key": "bottleneck-transitions-2026-10-23:S29",
+      "title": "GNN bottleneck characterization",
+      "urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0925231221003659"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S30",
+      "reference_key": "bottleneck-transitions-2026-10-23:S30",
+      "title": "DLRM",
+      "urls": [
+        "https://arxiv.org/abs/1906.00091"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S31",
+      "reference_key": "bottleneck-transitions-2026-10-23:S31",
+      "title": "HSTU characterization",
+      "urls": [
+        "https://ieeexplore.ieee.org/abstract/document/10908052/"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S32",
+      "reference_key": "bottleneck-transitions-2026-10-23:S32",
+      "title": "Beyond the memory wall in GPU data processing",
+      "urls": [
+        "https://arxiv.org/abs/2608.13696"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S33",
+      "reference_key": "bottleneck-transitions-2026-10-23:S33",
+      "title": "XGBoost",
+      "urls": [
+        "https://arxiv.org/abs/1603.02754"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S34",
+      "reference_key": "bottleneck-transitions-2026-10-23:S34",
+      "title": "XGBoost GPU and external memory",
+      "urls": [
+        "https://xgboost.readthedocs.io/en/stable/gpu/",
+        "https://xgboost.readthedocs.io/en/stable/tutorials/external_memory.html"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S35",
+      "reference_key": "bottleneck-transitions-2026-10-23:S35",
+      "title": "GPyTorch / BBMM",
+      "urls": [
+        "https://arxiv.org/abs/1809.11165"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S36",
+      "reference_key": "bottleneck-transitions-2026-10-23:S36",
+      "title": "LightGP",
+      "urls": [
+        "https://arxiv.org/abs/2605.17898"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S37",
+      "reference_key": "bottleneck-transitions-2026-10-23:S37",
+      "title": "DGX Spark specifications",
+      "urls": [
+        "https://www.nvidia.com/en-us/products/workstations/dgx-spark/"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S38",
+      "reference_key": "bottleneck-transitions-2026-10-23:S38",
+      "title": "RTX Spark specifications",
+      "urls": [
+        "https://www.nvidia.com/en-gb/products/rtx-spark/specifications/"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S39",
+      "reference_key": "bottleneck-transitions-2026-10-23:S39",
+      "title": "Mobile NPU/CPU phase comparison",
+      "urls": [
+        "https://arxiv.org/html/2607.05475v2"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "original_id": "S40",
+      "reference_key": "bottleneck-transitions-2026-10-23:S40",
+      "title": "PyTorch tuning guide",
+      "urls": [
+        "https://docs.pytorch.org/tutorials/recipes/recipes/tuning_guide"
+      ],
+      "origin": "evidence-ledger.md"
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S01",
+      "reference_key": "cross-platform-execution-2026-10-24:S01",
+      "title": "Benanza",
+      "urls": [
+        "https://arxiv.org/html/1911.06922v3"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S01",
+        "title": "Benanza",
+        "url": "https://arxiv.org/html/1911.06922v3",
+        "kind": "Research paper",
+        "inspection": "Relevant full-text methods and results",
+        "scope_and_limit": "Historical controlled software intervention; versions and model-specific effects matter",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S02",
+      "reference_key": "cross-platform-execution-2026-10-24:S02",
+      "title": "Apple WWDC 2024 deployment session",
+      "urls": [
+        "https://developer.apple.com/videos/play/wwdc2024/10161/"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S02",
+        "title": "Apple WWDC 2024 deployment session",
+        "url": "https://developer.apple.com/videos/play/wwdc2024/10161/",
+        "kind": "Vendor demonstration",
+        "inspection": "Transcript",
+        "scope_and_limit": "State-management example; not a general cross-platform comparison",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S03",
+      "reference_key": "cross-platform-execution-2026-10-24:S03",
+      "title": "Edge inference study",
+      "urls": [
+        "https://arxiv.org/html/2603.23640v2"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S03",
+        "title": "Edge inference study",
+        "url": "https://arxiv.org/html/2603.23640v2",
+        "kind": "Research preprint",
+        "inspection": "Relevant full-text methods and results",
+        "scope_and_limit": "Heterogeneous runtimes and measurement boundaries; do not derive a hardware-only ranking",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S04",
+      "reference_key": "cross-platform-execution-2026-10-24:S04",
+      "title": "MultiKernelBench",
+      "urls": [
+        "https://arxiv.org/abs/2507.17773"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S04",
+        "title": "MultiKernelBench",
+        "url": "https://arxiv.org/abs/2507.17773",
+        "kind": "Research preprint",
+        "inspection": "Abstract",
+        "scope_and_limit": "Kernel coverage motivation; no detailed result claims drawn from abstract",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S05",
+      "reference_key": "cross-platform-execution-2026-10-24:S05",
+      "title": "ORT execution providers",
+      "urls": [
+        "https://onnxruntime.ai/docs/execution-providers/"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S05",
+        "title": "ORT execution providers",
+        "url": "https://onnxruntime.ai/docs/execution-providers/",
+        "kind": "Official documentation",
+        "inspection": "Page",
+        "scope_and_limit": "Partitioning and provider selection; availability does not prove placement",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S06",
+      "reference_key": "cross-platform-execution-2026-10-24:S06",
+      "title": "OpenVINO supported devices",
+      "urls": [
+        "https://docs.openvino.ai/2026/documentation/compatibility-and-support/supported-devices.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S06",
+        "title": "OpenVINO supported devices",
+        "url": "https://docs.openvino.ai/2026/documentation/compatibility-and-support/supported-devices.html",
+        "kind": "Official documentation",
+        "inspection": "Indexed table",
+        "scope_and_limit": "Broad support summary; conflict with more specific preview documentation retained",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S07",
+      "reference_key": "cross-platform-execution-2026-10-24:S07",
+      "title": "OpenVINO NPU device",
+      "urls": [
+        "https://docs.openvino.ai/2026/openvino-workflow/running-inference/inference-devices-and-modes/npu-device.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S07",
+        "title": "OpenVINO NPU device",
+        "url": "https://docs.openvino.ai/2026/openvino-workflow/running-inference/inference-devices-and-modes/npu-device.html",
+        "kind": "Official documentation",
+        "inspection": "Detailed indexed sections",
+        "scope_and_limit": "Conditional compiler, shape and lifecycle support; preview scope matters",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S08",
+      "reference_key": "cross-platform-execution-2026-10-24:S08",
+      "title": "Ryzen AI model execution",
+      "urls": [
+        "https://github.com/amd/ryzen-ai-documentation/blob/main/docs/modelrun.rst"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S08",
+        "title": "Ryzen AI model execution",
+        "url": "https://github.com/amd/ryzen-ai-documentation/blob/main/docs/modelrun.rst",
+        "kind": "Official project documentation",
+        "inspection": "Page",
+        "scope_and_limit": "Internal partition-report mechanism; main branch is mutable",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S09",
+      "reference_key": "cross-platform-execution-2026-10-24:S09",
+      "title": "Ryzen AI installation example",
+      "urls": [
+        "https://github.com/amd/ryzen-ai-documentation/blob/main/docs/inst.rst"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S09",
+        "title": "Ryzen AI installation example",
+        "url": "https://github.com/amd/ryzen-ai-documentation/blob/main/docs/inst.rst",
+        "kind": "Official project documentation",
+        "inspection": "Indexed example logs",
+        "scope_and_limit": "Demonstrates nested placement reporting; example counts are not universal",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S10",
+      "reference_key": "cross-platform-execution-2026-10-24:S10",
+      "title": "OpenVINO AUTO",
+      "urls": [
+        "https://docs.openvino.ai/2026/openvino-workflow/running-inference/inference-devices-and-modes/auto-device-selection.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S10",
+        "title": "OpenVINO AUTO",
+        "url": "https://docs.openvino.ai/2026/openvino-workflow/running-inference/inference-devices-and-modes/auto-device-selection.html",
+        "kind": "Official documentation",
+        "inspection": "Relevant page sections",
+        "scope_and_limit": "Startup, target identity and retry policy; explicit configuration required",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S11",
+      "reference_key": "cross-platform-execution-2026-10-24:S11",
+      "title": "PyTorch MPS environment variables",
+      "urls": [
+        "https://docs.pytorch.org/docs/2.14/mps_environment_variables.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S11",
+        "title": "PyTorch MPS environment variables",
+        "url": "https://docs.pytorch.org/docs/2.14/mps_environment_variables.html",
+        "kind": "Official documentation",
+        "inspection": "Indexed content and page",
+        "scope_and_limit": "Numerical/fallback flags; version-specific interface",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S12",
+      "reference_key": "cross-platform-execution-2026-10-24:S12",
+      "title": "ORT QNN provider",
+      "urls": [
+        "https://onnxruntime.ai/docs/execution-providers/QNN-ExecutionProvider.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S12",
+        "title": "ORT QNN provider",
+        "url": "https://onnxruntime.ai/docs/execution-providers/QNN-ExecutionProvider.html",
+        "kind": "Official documentation",
+        "inspection": "Relevant page sections",
+        "scope_and_limit": "HTP route and strict fallback controls; not all QNN capabilities in every integration",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S13",
+      "reference_key": "cross-platform-execution-2026-10-24:S13",
+      "title": "ORT graph optimizations",
+      "urls": [
+        "https://onnxruntime.ai/docs/performance/model-optimizations/graph-optimizations.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S13",
+        "title": "ORT graph optimizations",
+        "url": "https://onnxruntime.ai/docs/performance/model-optimizations/graph-optimizations.html",
+        "kind": "Official documentation",
+        "inspection": "Detailed indexed sections",
+        "scope_and_limit": "Transformation stages and artifact assumptions; inspect effective configuration",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S14",
+      "reference_key": "cross-platform-execution-2026-10-24:S14",
+      "title": "oneDNN verbose diagnostics",
+      "urls": [
+        "https://uxlfoundation.github.io/oneDNN/dev_guide_verbose.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S14",
+        "title": "oneDNN verbose diagnostics",
+        "url": "https://uxlfoundation.github.io/oneDNN/dev_guide_verbose.html",
+        "kind": "Official project documentation",
+        "inspection": "Detailed indexed sections",
+        "scope_and_limit": "Implementation and reorder visibility; diagnostics are not clean timing",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S15",
+      "reference_key": "cross-platform-execution-2026-10-24:S15",
+      "title": "JAX benchmarking",
+      "urls": [
+        "https://docs.jax.dev/en/latest/benchmarking.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S15",
+        "title": "JAX benchmarking",
+        "url": "https://docs.jax.dev/en/latest/benchmarking.html",
+        "kind": "Official documentation",
+        "inspection": "Page",
+        "scope_and_limit": "Timing methodology; tutorial numbers are not used as current hardware results",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S16",
+      "reference_key": "cross-platform-execution-2026-10-24:S16",
+      "title": "MLX lazy evaluation",
+      "urls": [
+        "https://ml-explore.github.io/mlx/build/html/usage/lazy_evaluation.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S16",
+        "title": "MLX lazy evaluation",
+        "url": "https://ml-explore.github.io/mlx/build/html/usage/lazy_evaluation.html",
+        "kind": "Official project documentation",
+        "inspection": "Indexed page",
+        "scope_and_limit": "Materialization semantics only; no inference about absence of compilation",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S17",
+      "reference_key": "cross-platform-execution-2026-10-24:S17",
+      "title": "TensorRT support matrix",
+      "urls": [
+        "https://docs.nvidia.com/deeplearning/tensorrt/latest/getting-started/support-matrix.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S17",
+        "title": "TensorRT support matrix",
+        "url": "https://docs.nvidia.com/deeplearning/tensorrt/latest/getting-started/support-matrix.html",
+        "kind": "Official documentation",
+        "inspection": "Relevant page sections",
+        "scope_and_limit": "Engine portability and support tuple; mutable latest version",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S18",
+      "reference_key": "cross-platform-execution-2026-10-24:S18",
+      "title": "ORT I/O binding",
+      "urls": [
+        "https://onnxruntime.ai/docs/performance/tune-performance/iobinding.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S18",
+        "title": "ORT I/O binding",
+        "url": "https://onnxruntime.ai/docs/performance/tune-performance/iobinding.html",
+        "kind": "Official documentation",
+        "inspection": "Page",
+        "scope_and_limit": "Residency and transfer boundary; not proof of zero transfer everywhere",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S19",
+      "reference_key": "cross-platform-execution-2026-10-24:S19",
+      "title": "MLX unified memory",
+      "urls": [
+        "https://ml-explore.github.io/mlx/build/html/usage/unified_memory.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S19",
+        "title": "MLX unified memory",
+        "url": "https://ml-explore.github.io/mlx/build/html/usage/unified_memory.html",
+        "kind": "Official project documentation",
+        "inspection": "Page and source text",
+        "scope_and_limit": "Shared-array memory model; no claim that physical traffic vanishes",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S20",
+      "reference_key": "cross-platform-execution-2026-10-24:S20",
+      "title": "ORT threading",
+      "urls": [
+        "https://onnxruntime.ai/docs/performance/tune-performance/threading.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S20",
+        "title": "ORT threading",
+        "url": "https://onnxruntime.ai/docs/performance/tune-performance/threading.html",
+        "kind": "Official documentation",
+        "inspection": "Detailed indexed sections",
+        "scope_and_limit": "Threading, spinning and affinity controls; defaults may change",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S21",
+      "reference_key": "cross-platform-execution-2026-10-24:S21",
+      "title": "Core ML compute-plan device usage",
+      "urls": [
+        "https://developer.apple.com/documentation/coreml/mlcomputeplandeviceusage"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S21",
+        "title": "Core ML compute-plan device usage",
+        "url": "https://developer.apple.com/documentation/coreml/mlcomputeplandeviceusage",
+        "kind": "Official API documentation",
+        "inspection": "Indexed API description",
+        "scope_and_limit": "Planned device use; corroborate actual execution separately",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S22",
+      "reference_key": "cross-platform-execution-2026-10-24:S22",
+      "title": "PyTorch Intel GPU guide",
+      "urls": [
+        "https://docs.pytorch.org/docs/stable/notes/get_start_xpu.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S22",
+        "title": "PyTorch Intel GPU guide",
+        "url": "https://docs.pytorch.org/docs/stable/notes/get_start_xpu.html",
+        "kind": "Official documentation",
+        "inspection": "Detailed indexed guide",
+        "scope_and_limit": "GPU route and validation list; not an Intel NPU claim",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S23",
+      "reference_key": "cross-platform-execution-2026-10-24:S23",
+      "title": "ROCm compatibility matrix",
+      "urls": [
+        "https://rocm.docs.amd.com/en/latest/compatibility/compatibility-matrix.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S23",
+        "title": "ROCm compatibility matrix",
+        "url": "https://rocm.docs.amd.com/en/latest/compatibility/compatibility-matrix.html",
+        "kind": "Official documentation",
+        "inspection": "Relevant page sections",
+        "scope_and_limit": "Exact support tuple; latest is mutable and not all AMD products qualify",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S24",
+      "reference_key": "cross-platform-execution-2026-10-24:S24",
+      "title": "Windows ML on AMD NPU",
+      "urls": [
+        "https://www.amd.com/en/developer/resources/technical-articles/2026/ai-model-deployment-using-windows-ml-on-amd-npu.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S24",
+        "title": "Windows ML on AMD NPU",
+        "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/ai-model-deployment-using-windows-ml-on-amd-npu.html",
+        "kind": "Vendor technical article",
+        "inspection": "Detailed indexed article",
+        "scope_and_limit": "Integration and transformation behavior; model-specific applicability",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S25",
+      "reference_key": "cross-platform-execution-2026-10-24:S25",
+      "title": "DGX Spark hardware",
+      "urls": [
+        "https://docs.nvidia.com/dgx/dgx-spark/hardware.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S25",
+        "title": "DGX Spark hardware",
+        "url": "https://docs.nvidia.com/dgx/dgx-spark/hardware.html",
+        "kind": "Official specification",
+        "inspection": "Page",
+        "scope_and_limit": "Named configuration and metric conditions; no measured benchmark claim",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S26",
+      "reference_key": "cross-platform-execution-2026-10-24:S26",
+      "title": "RTX Spark porting overview",
+      "urls": [
+        "https://docs.nvidia.com/rtx-spark/rtx-spark-porting-guide/latest/overview.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S26",
+        "title": "RTX Spark porting overview",
+        "url": "https://docs.nvidia.com/rtx-spark/rtx-spark-porting-guide/latest/overview.html",
+        "kind": "Official documentation",
+        "inspection": "Page",
+        "scope_and_limit": "Windows Arm route; distinct from DGX Spark",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S27",
+      "reference_key": "cross-platform-execution-2026-10-24:S27",
+      "title": "NVIDIA local AI porting",
+      "urls": [
+        "https://developer.nvidia.com/topics/ai/local-ai/port-apps"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S27",
+        "title": "NVIDIA local AI porting",
+        "url": "https://developer.nvidia.com/topics/ai/local-ai/port-apps",
+        "kind": "Vendor developer guidance",
+        "inspection": "Indexed page",
+        "scope_and_limit": "Native and compatibility deployment paths; dependency probes still required",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S28",
+      "reference_key": "cross-platform-execution-2026-10-24:S28",
+      "title": "TPU performance guide",
+      "urls": [
+        "https://docs.cloud.google.com/tpu/docs/performance-guide"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S28",
+        "title": "TPU performance guide",
+        "url": "https://docs.cloud.google.com/tpu/docs/performance-guide",
+        "kind": "Official documentation",
+        "inspection": "Detailed indexed sections",
+        "scope_and_limit": "Padding and compiler mechanisms; generation-specific tuning rules",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S29",
+      "reference_key": "cross-platform-execution-2026-10-24:S29",
+      "title": "llama-bench",
+      "urls": [
+        "https://github.com/ggml-org/llama.cpp/tree/master/tools/llama-bench"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S29",
+        "title": "llama-bench",
+        "url": "https://github.com/ggml-org/llama.cpp/tree/master/tools/llama-bench",
+        "kind": "Official project documentation",
+        "inspection": "Page",
+        "scope_and_limit": "Benchmark boundary and controls; mutable tool defaults",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S30",
+      "reference_key": "cross-platform-execution-2026-10-24:S30",
+      "title": "llama.cpp",
+      "urls": [
+        "https://github.com/ggml-org/llama.cpp"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S30",
+        "title": "llama.cpp",
+        "url": "https://github.com/ggml-org/llama.cpp",
+        "kind": "Official project repository",
+        "inspection": "Indexed README",
+        "scope_and_limit": "Candidate backends and hybrid routes; not complete operator parity",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S31",
+      "reference_key": "cross-platform-execution-2026-10-24:S31",
+      "title": "MLPerf Client",
+      "urls": [
+        "https://mlcommons.org/benchmarks/client/"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S31",
+        "title": "MLPerf Client",
+        "url": "https://mlcommons.org/benchmarks/client/",
+        "kind": "Benchmark organization",
+        "inspection": "Indexed current page",
+        "scope_and_limit": "Practical benchmark structure; not a hardware-only methodology",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S32",
+      "reference_key": "cross-platform-execution-2026-10-24:S32",
+      "title": "MLPerf Client repository",
+      "urls": [
+        "https://github.com/mlcommons/mlperf_client"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S32",
+        "title": "MLPerf Client repository",
+        "url": "https://github.com/mlcommons/mlperf_client",
+        "kind": "Benchmark implementation",
+        "inspection": "Indexed documentation/configuration description",
+        "scope_and_limit": "Harness integration and overrides; integration absence does not prove hardware absence",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S33",
+      "reference_key": "cross-platform-execution-2026-10-24:S33",
+      "title": "ORT DirectML provider",
+      "urls": [
+        "https://onnxruntime.ai/docs/execution-providers/DirectML-ExecutionProvider.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S33",
+        "title": "ORT DirectML provider",
+        "url": "https://onnxruntime.ai/docs/execution-providers/DirectML-ExecutionProvider.html",
+        "kind": "Official documentation",
+        "inspection": "Detailed indexed page",
+        "scope_and_limit": "Provider-specific execution constraints; not device-wide limitations",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "original_id": "S34",
+      "reference_key": "cross-platform-execution-2026-10-24:S34",
+      "title": "ORT profiling",
+      "urls": [
+        "https://onnxruntime.ai/docs/performance/tune-performance/profiling-tools.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S34",
+        "title": "ORT profiling",
+        "url": "https://onnxruntime.ai/docs/performance/tune-performance/profiling-tools.html",
+        "kind": "Official documentation",
+        "inspection": "Page",
+        "scope_and_limit": "Trace collection route; instrumentation can alter timings",
+        "accessed": "2026-10-24"
+      }
+    },
+    {
+      "package": "dataset-properties-2026-10-24",
+      "original_id": "S01",
+      "reference_key": "dataset-properties-2026-10-24:S01",
+      "title": "Efficient Sequence Packing without Cross-contamination",
+      "urls": [
+        "https://arxiv.org/html/2107.02027v2"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S01",
+        "title": "Efficient Sequence Packing without Cross-contamination",
+        "urls": [
+          "https://arxiv.org/html/2107.02027v2"
+        ]
+      }
+    },
+    {
+      "package": "dataset-properties-2026-10-24",
+      "original_id": "S02",
+      "reference_key": "dataset-properties-2026-10-24:S02",
+      "title": "Enhancing Training Efficiency Using Packing with Flash Attention",
+      "urls": [
+        "https://arxiv.org/html/2407.09105v2"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S02",
+        "title": "Enhancing Training Efficiency Using Packing with Flash Attention",
+        "urls": [
+          "https://arxiv.org/html/2407.09105v2"
+        ]
+      }
+    },
+    {
+      "package": "dataset-properties-2026-10-24",
+      "original_id": "S03",
+      "reference_key": "dataset-properties-2026-10-24:S03",
+      "title": "Prepacking",
+      "urls": [
+        "https://arxiv.org/abs/2404.09529"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S03",
+        "title": "Prepacking",
+        "urls": [
+          "https://arxiv.org/abs/2404.09529"
+        ]
+      }
+    },
+    {
+      "package": "dataset-properties-2026-10-24",
+      "original_id": "S04",
+      "reference_key": "dataset-properties-2026-10-24:S04",
+      "title": "Transformers padding-free training",
+      "urls": [
+        "https://huggingface.co/docs/transformers/main/padding_free"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S04",
+        "title": "Transformers padding-free training",
+        "urls": [
+          "https://huggingface.co/docs/transformers/main/padding_free"
+        ]
+      }
+    },
+    {
+      "package": "dataset-properties-2026-10-24",
+      "original_id": "S05",
+      "reference_key": "dataset-properties-2026-10-24:S05",
+      "title": "Learning Sparse Matrix Row Permutations for Efficient SpMM",
+      "urls": [
+        "https://d1qx31qr3h6wln.cloudfront.net/publications/ISPASS_2021_Sparse_Row_Permutations.pdf"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S05",
+        "title": "Learning Sparse Matrix Row Permutations for Efficient SpMM",
+        "urls": [
+          "https://d1qx31qr3h6wln.cloudfront.net/publications/ISPASS_2021_Sparse_Row_Permutations.pdf"
+        ]
+      }
+    },
+    {
+      "package": "dataset-properties-2026-10-24",
+      "original_id": "S06",
+      "reference_key": "dataset-properties-2026-10-24:S06",
+      "title": "XGBoost GPU memory documentation",
+      "urls": [
+        "https://xgboost.readthedocs.io/en/stable/gpu/"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S06",
+        "title": "XGBoost GPU memory documentation",
+        "urls": [
+          "https://xgboost.readthedocs.io/en/stable/gpu/"
+        ]
+      }
+    },
+    {
+      "package": "dataset-properties-2026-10-24",
+      "original_id": "S07",
+      "reference_key": "dataset-properties-2026-10-24:S07",
+      "title": "RSH-SpMM",
+      "urls": [
+        "https://arxiv.org/abs/2603.08734"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S07",
+        "title": "RSH-SpMM",
+        "urls": [
+          "https://arxiv.org/abs/2603.08734"
+        ]
+      }
+    },
+    {
+      "package": "dataset-properties-2026-10-24",
+      "original_id": "S08",
+      "reference_key": "dataset-properties-2026-10-24:S08",
+      "title": "RecShard",
+      "urls": [
+        "https://cs.stanford.edu/people/trippel/pubs/RecShard-Sethi-ASPLOS-22.pdf"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S08",
+        "title": "RecShard",
+        "urls": [
+          "https://cs.stanford.edu/people/trippel/pubs/RecShard-Sethi-ASPLOS-22.pdf"
+        ]
+      }
+    },
+    {
+      "package": "dataset-properties-2026-10-24",
+      "original_id": "S09",
+      "reference_key": "dataset-properties-2026-10-24:S09",
+      "title": "Herald",
+      "urls": [
+        "https://www.usenix.org/conference/nsdi24/presentation/zeng"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S09",
+        "title": "Herald",
+        "urls": [
+          "https://www.usenix.org/conference/nsdi24/presentation/zeng"
+        ]
+      }
+    },
+    {
+      "package": "dataset-properties-2026-10-24",
+      "original_id": "S10",
+      "reference_key": "dataset-properties-2026-10-24:S10",
+      "title": "Parquet encoding specification",
+      "urls": [
+        "https://parquet.apache.org/docs/file-format/data-pages/encodings/"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S10",
+        "title": "Parquet encoding specification",
+        "urls": [
+          "https://parquet.apache.org/docs/file-format/data-pages/encodings/"
+        ]
+      }
+    },
+    {
+      "package": "dataset-properties-2026-10-24",
+      "original_id": "S11",
+      "reference_key": "dataset-properties-2026-10-24:S11",
+      "title": "GNNAdvisor",
+      "urls": [
+        "https://arxiv.org/html/2006.06608v3"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S11",
+        "title": "GNNAdvisor",
+        "urls": [
+          "https://arxiv.org/html/2006.06608v3"
+        ]
+      }
+    },
+    {
+      "package": "dataset-properties-2026-10-24",
+      "original_id": "S12",
+      "reference_key": "dataset-properties-2026-10-24:S12",
+      "title": "NetworkX double-edge swap",
+      "urls": [
+        "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.swap.double_edge_swap.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S12",
+        "title": "NetworkX double-edge swap",
+        "urls": [
+          "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.swap.double_edge_swap.html"
+        ]
+      }
+    },
+    {
+      "package": "dataset-properties-2026-10-24",
+      "original_id": "S13",
+      "reference_key": "dataset-properties-2026-10-24:S13",
+      "title": "NaViT",
+      "urls": [
+        "https://arxiv.org/html/2307.06304v1"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S13",
+        "title": "NaViT",
+        "urls": [
+          "https://arxiv.org/html/2307.06304v1"
+        ]
+      }
+    },
+    {
+      "package": "dataset-properties-2026-10-24",
+      "original_id": "S14",
+      "reference_key": "dataset-properties-2026-10-24:S14",
+      "title": "FFCV",
+      "urls": [
+        "https://arxiv.org/html/2306.12517v1"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S14",
+        "title": "FFCV",
+        "urls": [
+          "https://arxiv.org/html/2306.12517v1"
+        ]
+      }
+    },
+    {
+      "package": "dataset-properties-2026-10-24",
+      "original_id": "S15",
+      "reference_key": "dataset-properties-2026-10-24:S15",
+      "title": "Seneca",
+      "urls": [
+        "https://www.usenix.org/system/files/fast26-desai.pdf"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S15",
+        "title": "Seneca",
+        "urls": [
+          "https://www.usenix.org/system/files/fast26-desai.pdf"
+        ]
+      }
+    },
+    {
+      "package": "dataset-properties-2026-10-24",
+      "original_id": "S16",
+      "reference_key": "dataset-properties-2026-10-24:S16",
+      "title": "nvCOMP",
+      "urls": [
+        "https://docs.nvidia.com/cuda/nvcomp/"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S16",
+        "title": "nvCOMP",
+        "urls": [
+          "https://docs.nvidia.com/cuda/nvcomp/"
+        ]
+      }
+    },
+    {
+      "package": "dataset-properties-2026-10-24",
+      "original_id": "S17",
+      "reference_key": "dataset-properties-2026-10-24:S17",
+      "title": "Scaling Multi-Node MoE Inference Using Expert Activation Patterns",
+      "urls": [
+        "https://arxiv.org/abs/2604.23150"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S17",
+        "title": "Scaling Multi-Node MoE Inference Using Expert Activation Patterns",
+        "urls": [
+          "https://arxiv.org/abs/2604.23150"
+        ]
+      }
+    },
+    {
+      "package": "dataset-properties-2026-10-24",
+      "original_id": "S18",
+      "reference_key": "dataset-properties-2026-10-24:S18",
+      "title": "Local routing consistency of MoE models",
+      "urls": [
+        "https://arxiv.org/abs/2505.16056"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S18",
+        "title": "Local routing consistency of MoE models",
+        "urls": [
+          "https://arxiv.org/abs/2505.16056"
+        ]
+      }
+    },
+    {
+      "package": "dataset-properties-2026-10-24",
+      "original_id": "S19",
+      "reference_key": "dataset-properties-2026-10-24:S19",
+      "title": "GPyTorch and BBMM",
+      "urls": [
+        "https://arxiv.org/abs/1809.11165"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S19",
+        "title": "GPyTorch and BBMM",
+        "urls": [
+          "https://arxiv.org/abs/1809.11165"
+        ]
+      }
+    },
+    {
+      "package": "dataset-properties-2026-10-24",
+      "original_id": "S20",
+      "reference_key": "dataset-properties-2026-10-24:S20",
+      "title": "SuiteSparse Matrix Collection",
+      "urls": [
+        "https://sparse.tamu.edu/"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S20",
+        "title": "SuiteSparse Matrix Collection",
+        "urls": [
+          "https://sparse.tamu.edu/"
+        ]
+      }
+    },
+    {
+      "package": "dataset-properties-2026-10-24",
+      "original_id": "S21",
+      "reference_key": "dataset-properties-2026-10-24:S21",
+      "title": "Open Graph Benchmark node datasets",
+      "urls": [
+        "https://ogb.stanford.edu/docs/nodeprop/"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S21",
+        "title": "Open Graph Benchmark node datasets",
+        "urls": [
+          "https://ogb.stanford.edu/docs/nodeprop/"
+        ]
+      }
+    },
+    {
+      "package": "dataset-properties-2026-10-24",
+      "original_id": "S22",
+      "reference_key": "dataset-properties-2026-10-24:S22",
+      "title": "Criteo click logs",
+      "urls": [
+        "https://ailab.criteo.com/download-criteo-1tb-click-logs-dataset/"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S22",
+        "title": "Criteo click logs",
+        "urls": [
+          "https://ailab.criteo.com/download-criteo-1tb-click-logs-dataset/"
+        ]
+      }
+    },
+    {
+      "package": "dataset-properties-2026-10-24",
+      "original_id": "S23",
+      "reference_key": "dataset-properties-2026-10-24:S23",
+      "title": "Open Images",
+      "urls": [
+        "https://storage.googleapis.com/openimages/web/index.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S23",
+        "title": "Open Images",
+        "urls": [
+          "https://storage.googleapis.com/openimages/web/index.html"
+        ]
+      }
+    },
+    {
+      "package": "dataset-properties-2026-10-24",
+      "original_id": "S24",
+      "reference_key": "dataset-properties-2026-10-24:S24",
+      "title": "OrcaMath dataset",
+      "urls": [
+        "https://huggingface.co/datasets/microsoft/orca-math-word-problems-200k"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S24",
+        "title": "OrcaMath dataset",
+        "urls": [
+          "https://huggingface.co/datasets/microsoft/orca-math-word-problems-200k"
+        ]
+      }
+    },
+    {
+      "package": "dataset-properties-2026-10-24",
+      "original_id": "S25",
+      "reference_key": "dataset-properties-2026-10-24:S25",
+      "title": "FLAN",
+      "urls": [
+        "https://github.com/google-research/FLAN"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S25",
+        "title": "FLAN",
+        "urls": [
+          "https://github.com/google-research/FLAN"
+        ]
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-001",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/1603.02754"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/1603.02754",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-002",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/1702.08734"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/1702.08734",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-003",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/1906.00091"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/1906.00091",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-004",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/1910.02054"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/1910.02054",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-005",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/2001.08361"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/2001.08361",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-006",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/2007.06700"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/2007.06700",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-007",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/2104.08663"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/2104.08663",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-008",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/2203.15556"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/2203.15556",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-009",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/2205.14135"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/2205.14135",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-010",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/2206.00927"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/2206.00927",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-011",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/2210.17323"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/2210.17323",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-012",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/2211.17192"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/2211.17192",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-013",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/2305.14314"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/2305.14314",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-014",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/2306.00978"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/2306.00978",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-015",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/2308.14508"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/2308.14508",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-016",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/2309.06180"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/2309.06180",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-017",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/2312.00752"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/2312.00752",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-018",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/2401.09670"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/2401.09670",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-019",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/2403.02310"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/2403.02310",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-020",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/2412.15204"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/2412.15204",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-021",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/2412.19437"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/2412.19437",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-022",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/2601.02872"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/2601.02872",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-023",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/2605.13247"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/2605.13247",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-024",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/2607.05116"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/2607.05116",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-025",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/2607.05475"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/2607.05475",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-026",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/2608.00146"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/2608.00146",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-027",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/2609.23055"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/2609.23055",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-028",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/2609.33947"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/2609.33947",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-029",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/2610.13036"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/2610.13036",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-030",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/abs/2610.14389"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/abs/2610.14389",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-031",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/html/2607.05475v2"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/html/2607.05475v2",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-032",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/html/2608.00146v1"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/html/2608.00146v1",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-033",
+      "title": null,
+      "urls": [
+        "https://arxiv.org/html/2610.14389v1"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://arxiv.org/html/2610.14389v1",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-034",
+      "title": null,
+      "urls": [
+        "https://developer.nvidia.com/blog/nvidia-hopper-architecture-in-depth/"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://developer.nvidia.com/blog/nvidia-hopper-architecture-in-depth/",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-035",
+      "title": null,
+      "urls": [
+        "https://docs.cloud.google.com/tpu/docs/performance-guide?hl=en"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://docs.cloud.google.com/tpu/docs/performance-guide?hl=en",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-036",
+      "title": null,
+      "urls": [
+        "https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-037",
+      "title": null,
+      "urls": [
+        "https://docs.nvidia.com/nsight-compute/NsightCompute/index.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://docs.nvidia.com/nsight-compute/NsightCompute/index.html",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-038",
+      "title": null,
+      "urls": [
+        "https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-039",
+      "title": null,
+      "urls": [
+        "https://docs.pytorch.org/tutorials/recipes/recipes/tuning_guide"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://docs.pytorch.org/tutorials/recipes/recipes/tuning_guide",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-040",
+      "title": null,
+      "urls": [
+        "https://docs.vllm.ai/en/latest/cli/bench/serve/"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://docs.vllm.ai/en/latest/cli/bench/serve/",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-041",
+      "title": null,
+      "urls": [
+        "https://escholarship.org/uc/item/5tz795vq"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://escholarship.org/uc/item/5tz795vq",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-042",
+      "title": null,
+      "urls": [
+        "https://github.com/dmlc/xgboost/blob/master/doc/tutorials/external_memory.rst"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://github.com/dmlc/xgboost/blob/master/doc/tutorials/external_memory.rst",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-043",
+      "title": null,
+      "urls": [
+        "https://github.com/ggml-org/llama.cpp/tree/master/tools/llama-bench"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://github.com/ggml-org/llama.cpp/tree/master/tools/llama-bench",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-044",
+      "title": null,
+      "urls": [
+        "https://github.com/pdebench/PDEBench"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://github.com/pdebench/PDEBench",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-045",
+      "title": null,
+      "urls": [
+        "https://huggingface.co/datasets/BeIR/beir/blob/main/README.md"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://huggingface.co/datasets/BeIR/beir/blob/main/README.md",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-046",
+      "title": null,
+      "urls": [
+        "https://ml-explore.github.io/mlx/build/html/index.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://ml-explore.github.io/mlx/build/html/index.html",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-047",
+      "title": null,
+      "urls": [
+        "https://mlcommons.org/2024/08/mlc-algoperf-benchmark-competition/"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://mlcommons.org/2024/08/mlc-algoperf-benchmark-competition/",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-048",
+      "title": null,
+      "urls": [
+        "https://mlcommons.org/2026/09/mlperf-inference-v6-1-results/"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://mlcommons.org/2026/09/mlperf-inference-v6-1-results/",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-049",
+      "title": null,
+      "urls": [
+        "https://mlcommons.org/benchmarks/algorithms/"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://mlcommons.org/benchmarks/algorithms/",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-050",
+      "title": null,
+      "urls": [
+        "https://mlcommons.org/benchmarks/inference-datacenter/"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://mlcommons.org/benchmarks/inference-datacenter/",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-051",
+      "title": null,
+      "urls": [
+        "https://mlcommons.org/benchmarks/training/"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://mlcommons.org/benchmarks/training/",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-052",
+      "title": null,
+      "urls": [
+        "https://ogb.stanford.edu/docs/leader_overview/"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://ogb.stanford.edu/docs/leader_overview/",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-053",
+      "title": null,
+      "urls": [
+        "https://ogb.stanford.edu/docs/nodeprop/"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://ogb.stanford.edu/docs/nodeprop/",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-054",
+      "title": null,
+      "urls": [
+        "https://onnxruntime.ai/docs/execution-providers/"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://onnxruntime.ai/docs/execution-providers/",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-055",
+      "title": null,
+      "urls": [
+        "https://openreview.net/attachment?id=VqkAKQibpq&name=pdf"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://openreview.net/attachment?id=VqkAKQibpq&name=pdf",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-056",
+      "title": null,
+      "urls": [
+        "https://papers.neurips.cc/paper_files/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://papers.neurips.cc/paper_files/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-057",
+      "title": null,
+      "urls": [
+        "https://papers.neurips.cc/paper_files/paper/2024/file/7ede97c3e082c6df10a8d6103a2eebd2-Paper-Conference.pdf"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://papers.neurips.cc/paper_files/paper/2024/file/7ede97c3e082c6df10a8d6103a2eebd2-Paper-Conference.pdf",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-058",
+      "title": null,
+      "urls": [
+        "https://scikit-learn.org/stable/computing/parallelism.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://scikit-learn.org/stable/computing/parallelism.html",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-059",
+      "title": null,
+      "urls": [
+        "https://scikit-learn.org/stable/modules/gaussian_process.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://scikit-learn.org/stable/modules/gaussian_process.html",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-060",
+      "title": null,
+      "urls": [
+        "https://scikit-learn.org/stable/modules/generated/sklearn.svm.SVC.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://scikit-learn.org/stable/modules/generated/sklearn.svm.SVC.html",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-061",
+      "title": null,
+      "urls": [
+        "https://www.amd.com/en/products/software/rocm.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://www.amd.com/en/products/software/rocm.html",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-062",
+      "title": null,
+      "urls": [
+        "https://www.nvidia.com/en-gb/products/rtx-spark/specifications/"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://www.nvidia.com/en-gb/products/rtx-spark/specifications/",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-063",
+      "title": null,
+      "urls": [
+        "https://www.nvidia.com/en-us/products/workstations/dgx-spark/"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://www.nvidia.com/en-us/products/workstations/dgx-spark/",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "ml-resource-compendium-2026-10-23",
+      "original_id": null,
+      "reference_key": "ml-resource-compendium-2026-10-23:url-064",
+      "title": null,
+      "urls": [
+        "https://xgboost.readthedocs.io/en/stable/gpu/"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "url": "https://xgboost.readthedocs.io/en/stable/gpu/",
+        "accessed_date": "2026-10-23",
+        "evidence_location": "compendium.md",
+        "note": "See linked discussion for claim scope; not an independent replication."
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S01",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S01",
+      "title": "FlashAttention",
+      "urls": [
+        "https://arxiv.org/abs/2205.14135"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S01",
+        "title": "FlashAttention",
+        "url": "https://arxiv.org/abs/2205.14135",
+        "accessed": "2026-10-24",
+        "inspection": "Abstract; mechanism also covered in prior study",
+        "supports": "IO-aware exact dense attention versus separate sparse extension",
+        "applicability_limit": "Original baseline and hardware generations; not a modern universal speedup",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S02",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S02",
+      "title": "PyTorch numerical accuracy, 2.14",
+      "urls": [
+        "https://docs.pytorch.org/docs/2.14/notes/numerical_accuracy.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S02",
+        "title": "PyTorch numerical accuracy, 2.14",
+        "url": "https://docs.pytorch.org/docs/2.14/notes/numerical_accuracy.html",
+        "accessed": "2026-10-24",
+        "inspection": "Documentation sections",
+        "supports": "Floating-point nonidentity and conditioning risks",
+        "applicability_limit": "Versioned implementation guidance; no application-specific tolerance",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S03",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S03",
+      "title": "torch.compile API",
+      "urls": [
+        "https://docs.pytorch.org/docs/stable/generated/torch.compile"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S03",
+        "title": "torch.compile API",
+        "url": "https://docs.pytorch.org/docs/stable/generated/torch.compile",
+        "accessed": "2026-10-24",
+        "inspection": "Documentation",
+        "supports": "Guards, compilation cache and fallback behavior",
+        "applicability_limit": "Stable URL may change; runtime revision must be pinned",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S04",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S04",
+      "title": "Reducing compile time",
+      "urls": [
+        "https://docs.pytorch.org/docs/main/user_guide/torch_compiler/compile/programming_model.reducing_compile_time.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S04",
+        "title": "Reducing compile time",
+        "url": "https://docs.pytorch.org/docs/main/user_guide/torch_compiler/compile/programming_model.reducing_compile_time.html",
+        "accessed": "2026-10-24",
+        "inspection": "Documentation",
+        "supports": "Cold-start and shape-driven preparation costs",
+        "applicability_limit": "Main-branch guidance; no measured break-even for this project",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S05",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S05",
+      "title": "Enhancing Training Efficiency Using Packing with Flash Attention",
+      "urls": [
+        "https://arxiv.org/abs/2407.09105"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S05",
+        "title": "Enhancing Training Efficiency Using Packing with Flash Attention",
+        "url": "https://arxiv.org/abs/2407.09105",
+        "accessed": "2026-10-24",
+        "inspection": "Abstract; relevant v2 sections in previous study",
+        "supports": "Packing implementation and training-control issues",
+        "applicability_limit": "Versions differ; no numerical result transferred here",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S06",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S06",
+      "title": "PagedAttention",
+      "urls": [
+        "https://arxiv.org/abs/2309.06180"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S06",
+        "title": "PagedAttention",
+        "url": "https://arxiv.org/abs/2309.06180",
+        "accessed": "2026-10-24",
+        "inspection": "Abstract",
+        "supports": "Allocation and KV-sharing mechanism",
+        "applicability_limit": "Original serving-system comparison includes system-level changes",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S07",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S07",
+      "title": "vLLM automatic prefix caching",
+      "urls": [
+        "https://docs.vllm.ai/en/latest/features/automatic_prefix_caching.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S07",
+        "title": "vLLM automatic prefix caching",
+        "url": "https://docs.vllm.ai/en/latest/features/automatic_prefix_caching.html",
+        "accessed": "2026-10-24",
+        "inspection": "Documentation",
+        "supports": "Prefix reuse and prefill-specific savings",
+        "applicability_limit": "Latest documentation is mutable; no all-workload guarantee",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S08",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S08",
+      "title": "Sarathi-Serve",
+      "urls": [
+        "https://arxiv.org/abs/2403.02310"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S08",
+        "title": "Sarathi-Serve",
+        "url": "https://arxiv.org/abs/2403.02310",
+        "accessed": "2026-10-24",
+        "inspection": "Abstract",
+        "supports": "Chunked prefill and latency-constrained capacity",
+        "applicability_limit": "Particular model/hardware/SLO combinations",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S09",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S09",
+      "title": "DistServe",
+      "urls": [
+        "https://arxiv.org/abs/2401.09670"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S09",
+        "title": "DistServe",
+        "url": "https://arxiv.org/abs/2401.09670",
+        "accessed": "2026-10-24",
+        "inspection": "Abstract",
+        "supports": "Phase separation and bandwidth-aware placement",
+        "applicability_limit": "Not evidence that disaggregation helps low load",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S10",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S10",
+      "title": "PyTorch checkpointing, 2.14",
+      "urls": [
+        "https://docs.pytorch.org/docs/2.14/checkpoint.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S10",
+        "title": "PyTorch checkpointing, 2.14",
+        "url": "https://docs.pytorch.org/docs/2.14/checkpoint.html",
+        "accessed": "2026-10-24",
+        "inspection": "Documentation, warnings and parameters",
+        "supports": "Recomputation, RNG and state limitations",
+        "applicability_limit": "Correct usage still needs application-level gradient checks",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S11",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S11",
+      "title": "ZeRO-Infinity",
+      "urls": [
+        "https://arxiv.org/abs/2104.07857"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S11",
+        "title": "ZeRO-Infinity",
+        "url": "https://arxiv.org/abs/2104.07857",
+        "accessed": "2026-10-24",
+        "inspection": "Abstract; prior compendium context",
+        "supports": "GPU/CPU/NVMe state management",
+        "applicability_limit": "Cluster demonstration does not establish laptop throughput",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S12",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S12",
+      "title": "FFCV",
+      "urls": [
+        "https://arxiv.org/abs/2306.12517"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S12",
+        "title": "FFCV",
+        "url": "https://arxiv.org/abs/2306.12517",
+        "accessed": "2026-10-24",
+        "inspection": "Abstract; prior study full-text context",
+        "supports": "Combined input-pipeline optimization",
+        "applicability_limit": "Full-recipe benefit cannot be assigned to one component",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S13",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S13",
+      "title": "Mixed Precision Training",
+      "urls": [
+        "https://arxiv.org/abs/1710.03740"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S13",
+        "title": "Mixed Precision Training",
+        "url": "https://arxiv.org/abs/1710.03740",
+        "accessed": "2026-10-24",
+        "inspection": "Abstract",
+        "supports": "Master weights and loss-scaling recipe",
+        "applicability_limit": "Not a blanket guarantee for all reduced-precision operations",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S14",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S14",
+      "title": "Scaling FP8 training to trillion-token LLMs",
+      "urls": [
+        "https://arxiv.org/abs/2409.12517"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S14",
+        "title": "Scaling FP8 training to trillion-token LLMs",
+        "url": "https://arxiv.org/abs/2409.12517",
+        "accessed": "2026-10-24",
+        "inspection": "Abstract, v2",
+        "supports": "Long-horizon stabilization and reported Gaudi2 result",
+        "applicability_limit": "Experimental tables not audited; recipe-specific claim",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S15",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S15",
+      "title": "Apertus v1 technical report",
+      "urls": [
+        "https://arxiv.org/html/2509.14233v2"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S15",
+        "title": "Apertus v1 technical report",
+        "url": "https://arxiv.org/html/2509.14233v2",
+        "accessed": "2026-10-24",
+        "inspection": "Sections on FP8 and appendix D",
+        "supports": "Delayed numerical regression and rollback",
+        "applicability_limit": "One late-training recipe; not a verdict on FP8 generally",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S16",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S16",
+      "title": "GPTQ",
+      "urls": [
+        "https://arxiv.org/abs/2210.17323"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S16",
+        "title": "GPTQ",
+        "url": "https://arxiv.org/abs/2210.17323",
+        "accessed": "2026-10-24",
+        "inspection": "Abstract",
+        "supports": "Post-training weight quantization and implementation results",
+        "applicability_limit": "Original model/task scope; no guarantee for current workloads",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S17",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S17",
+      "title": "AWQ",
+      "urls": [
+        "https://arxiv.org/abs/2306.00978"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S17",
+        "title": "AWQ",
+        "url": "https://arxiv.org/abs/2306.00978",
+        "accessed": "2026-10-24",
+        "inspection": "Abstract, v6",
+        "supports": "Activation-informed scaling and packed implementation",
+        "applicability_limit": "Framework gains combine quantization and implementation changes",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S18",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S18",
+      "title": "SmoothQuant",
+      "urls": [
+        "https://arxiv.org/html/2211.10438v7"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S18",
+        "title": "SmoothQuant",
+        "url": "https://arxiv.org/html/2211.10438v7",
+        "accessed": "2026-10-24",
+        "inspection": "Efficiency sections",
+        "supports": "Context/decode distinction and quantization overhead contrast",
+        "applicability_limit": "OPT/A100 measurements; cannot transfer their ratios directly",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S19",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S19",
+      "title": "Exploring the Trade-Offs: Quantization Methods, Task Difficulty, and Model Size",
+      "urls": [
+        "https://arxiv.org/abs/2409.11055"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S19",
+        "title": "Exploring the Trade-Offs: Quantization Methods, Task Difficulty, and Model Size",
+        "url": "https://arxiv.org/abs/2409.11055",
+        "accessed": "2026-10-24",
+        "inspection": "Abstract, v6; IJCAI 2025",
+        "supports": "Wider task-dependent evaluation",
+        "applicability_limit": "Earlier versions have different titles/scope; no universal method ranking",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S20",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S20",
+      "title": "Does quantization affect models' performance on long-context tasks?",
+      "urls": [
+        "https://arxiv.org/html/2505.20276v3"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S20",
+        "title": "Does quantization affect models' performance on long-context tasks?",
+        "url": "https://arxiv.org/html/2505.20276v3",
+        "accessed": "2026-10-24",
+        "inspection": "Results sections and task breakdowns",
+        "supports": "Context, language and task sensitivity",
+        "applicability_limit": "Quality study; not a throughput ranking or noninferiority certification",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S21",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S21",
+      "title": "KIVI",
+      "urls": [
+        "https://arxiv.org/html/2402.02750v2"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S21",
+        "title": "KIVI",
+        "url": "https://arxiv.org/html/2402.02750v2",
+        "accessed": "2026-10-24",
+        "inspection": "Mechanism and efficiency section 4.2.4",
+        "supports": "Asymmetric cache quantization and capacity-enabled batching",
+        "applicability_limit": "Throughput experiment changes batch; short average prompt lengths",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S22",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S22",
+      "title": "The Pitfalls of KV Cache Compression",
+      "urls": [
+        "https://arxiv.org/abs/2510.00231"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S22",
+        "title": "The Pitfalls of KV Cache Compression",
+        "url": "https://arxiv.org/abs/2510.00231",
+        "accessed": "2026-10-24",
+        "inspection": "Abstract; primary author PDF excerpt; v2 ACL 2026",
+        "supports": "Multi-instruction degradation under eviction",
+        "applicability_limit": "Two tested backbones; does not establish every eviction policy fails",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S23",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S23",
+      "title": "Hold Onto That Thought",
+      "urls": [
+        "https://arxiv.org/abs/2512.12008"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S23",
+        "title": "Hold Onto That Thought",
+        "url": "https://arxiv.org/abs/2512.12008",
+        "accessed": "2026-10-24",
+        "inspection": "Abstract",
+        "supports": "Reasoning workload dependence and trace-length effects",
+        "applicability_limit": "Preprint; detailed runtime attribution not audited",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S24",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S24",
+      "title": "Fast Inference from Transformers via Speculative Decoding",
+      "urls": [
+        "https://arxiv.org/abs/2211.17192"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S24",
+        "title": "Fast Inference from Transformers via Speculative Decoding",
+        "url": "https://arxiv.org/abs/2211.17192",
+        "accessed": "2026-10-24",
+        "inspection": "Abstract and stated guarantee",
+        "supports": "Exact target-distribution preservation under the algorithm",
+        "applicability_limit": "Implementation compliance must be checked separately",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S25",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S25",
+      "title": "SPEED-Bench",
+      "urls": [
+        "https://arxiv.org/html/2604.09557v2"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S25",
+        "title": "SPEED-Bench",
+        "url": "https://arxiv.org/html/2604.09557v2",
+        "accessed": "2026-10-24",
+        "inspection": "Overview and experimental section 8",
+        "supports": "Real-workload, draft-cost and concurrency effects",
+        "applicability_limit": "B200 configurations and selected engines; no universal acceptance threshold",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S26",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S26",
+      "title": "SparseGPT",
+      "urls": [
+        "https://arxiv.org/abs/2301.00774"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S26",
+        "title": "SparseGPT",
+        "url": "https://arxiv.org/abs/2301.00774",
+        "accessed": "2026-10-24",
+        "inspection": "Abstract",
+        "supports": "Pruning feasibility in evaluated large models",
+        "applicability_limit": "Perplexity and sparsity do not establish end-to-end task equivalence",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S27",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S27",
+      "title": "PyTorch semi-structured sparse BERT tutorial",
+      "urls": [
+        "https://docs.pytorch.org/tutorials/advanced/semi_structured_sparse.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S27",
+        "title": "PyTorch semi-structured sparse BERT tutorial",
+        "url": "https://docs.pytorch.org/tutorials/advanced/semi_structured_sparse.html",
+        "accessed": "2026-10-24",
+        "inspection": "Documentation, setup and result table",
+        "supports": "Shape-dependent runtime and residual F1 difference",
+        "applicability_limit": "A100-tested tutorial; prose/table rounding differs; no uncertainty estimate",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S28",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S28",
+      "title": "QLoRA",
+      "urls": [
+        "https://arxiv.org/abs/2305.14314"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S28",
+        "title": "QLoRA",
+        "url": "https://arxiv.org/abs/2305.14314",
+        "accessed": "2026-10-24",
+        "inspection": "Abstract",
+        "supports": "Memory-efficient quantized-base adaptation",
+        "applicability_limit": "Selected task quality is not full-finetuning equivalence everywhere",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S29",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S29",
+      "title": "LoRA Learns Less and Forgets Less",
+      "urls": [
+        "https://arxiv.org/abs/2405.09673"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S29",
+        "title": "LoRA Learns Less and Forgets Less",
+        "url": "https://arxiv.org/abs/2405.09673",
+        "accessed": "2026-10-24",
+        "inspection": "Abstract, v2; TMLR 2024",
+        "supports": "Learning/retention tradeoffs",
+        "applicability_limit": "Tested adaptation domains and ranks; not all adapters",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S30",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S30",
+      "title": "Latent Consistency Models",
+      "urls": [
+        "https://arxiv.org/abs/2310.04378"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S30",
+        "title": "Latent Consistency Models",
+        "url": "https://arxiv.org/abs/2310.04378",
+        "accessed": "2026-10-24",
+        "inspection": "Abstract",
+        "supports": "Few-step distilled image generation and preparation cost",
+        "applicability_limit": "Not distributional equivalence to the teacher",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S31",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S31",
+      "title": "Faiss index documentation",
+      "urls": [
+        "https://github.com/facebookresearch/faiss/wiki/Faiss-indexes"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S31",
+        "title": "Faiss index documentation",
+        "url": "https://github.com/facebookresearch/faiss/wiki/Faiss-indexes",
+        "accessed": "2026-10-24",
+        "inspection": "Documentation overview",
+        "supports": "Exhaustive versus approximate/compressed index choices",
+        "applicability_limit": "Index quality does not determine downstream answer quality alone",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S32",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S32",
+      "title": "Billion-scale similarity search with GPUs",
+      "urls": [
+        "https://arxiv.org/abs/1702.08734"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S32",
+        "title": "Billion-scale similarity search with GPUs",
+        "url": "https://arxiv.org/abs/1702.08734",
+        "accessed": "2026-10-24",
+        "inspection": "Abstract",
+        "supports": "Exact and approximate GPU search implementation",
+        "applicability_limit": "Historical hardware/baseline; no modern hardware speed ranking here",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S33",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S33",
+      "title": "Cluster-GCN",
+      "urls": [
+        "https://arxiv.org/abs/1905.07953"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S33",
+        "title": "Cluster-GCN",
+        "url": "https://arxiv.org/abs/1905.07953",
+        "accessed": "2026-10-24",
+        "inspection": "Abstract",
+        "supports": "Graph-cluster training mechanism",
+        "applicability_limit": "Sampling changes training; full-graph equivalence not established",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S34",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S34",
+      "title": "GPyTorch BBMM",
+      "urls": [
+        "https://arxiv.org/abs/1809.11165"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S34",
+        "title": "GPyTorch BBMM",
+        "url": "https://arxiv.org/abs/1809.11165",
+        "accessed": "2026-10-24",
+        "inspection": "Abstract; prior-study context",
+        "supports": "Iterative matrix operations and preconditioning",
+        "applicability_limit": "Model exactness differs from finite numerical accuracy",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S35",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S35",
+      "title": "XGBoost tree methods",
+      "urls": [
+        "https://xgboost.readthedocs.io/en/stable/treemethod.html"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S35",
+        "title": "XGBoost tree methods",
+        "url": "https://xgboost.readthedocs.io/en/stable/treemethod.html",
+        "accessed": "2026-10-24",
+        "inspection": "Documentation, 3.4.2",
+        "supports": "Exact, approximate and histogram split methods",
+        "applicability_limit": "Split-search accuracy is not held-out generalization",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S36",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S36",
+      "title": "MLPerf inference submission guidelines",
+      "urls": [
+        "https://github.com/mlcommons/inference/blob/master/Submission_Guidelines.md"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S36",
+        "title": "MLPerf inference submission guidelines",
+        "url": "https://github.com/mlcommons/inference/blob/master/Submission_Guidelines.md",
+        "accessed": "2026-10-24",
+        "inspection": "Official guidelines",
+        "supports": "Separate quality/performance qualification",
+        "applicability_limit": "Mutable rules; benchmark-specific relative targets",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S37",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S37",
+      "title": "MLCommons AlgoPerf",
+      "urls": [
+        "https://mlcommons.org/benchmarks/algorithms/"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S37",
+        "title": "MLCommons AlgoPerf",
+        "url": "https://mlcommons.org/benchmarks/algorithms/",
+        "accessed": "2026-10-24",
+        "inspection": "Official benchmark description",
+        "supports": "Time-to-target and nonattainment accounting",
+        "applicability_limit": "Ruleset-specific comparison; not a universal optimizer ranking",
+        "independently_replicated": false
+      }
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "original_id": "S38",
+      "reference_key": "quality-preserving-optimizations-2026-10-24:S38",
+      "title": "Towards Easier-to-Tune Training Algorithms",
+      "urls": [
+        "https://arxiv.org/abs/2610.13036"
+      ],
+      "origin": "source-index.json",
+      "original_record": {
+        "id": "S38",
+        "title": "Towards Easier-to-Tune Training Algorithms",
+        "url": "https://arxiv.org/abs/2610.13036",
+        "accessed": "2026-10-24",
+        "inspection": "Abstract, 9 October 2026 preprint",
+        "supports": "Steps versus wall time under fixed-system benchmark",
+        "applicability_limit": "Recent self-tuning results; full experiment audit remains outstanding",
+        "independently_replicated": false
+      }
+    }
+  ],
+  "groups": [
+    {
+      "canonical_url": "https://ailab.criteo.com/download-criteo-1tb-click-logs-dataset/",
+      "urls": [
+        "https://ailab.criteo.com/download-criteo-1tb-click-logs-dataset/"
+      ],
+      "references": [
+        "dataset-properties-2026-10-24:S22"
+      ]
+    },
+    {
+      "canonical_url": "https://ailab.criteo.com/ressources/",
+      "urls": [
+        "https://ailab.criteo.com/ressources/"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S14"
+      ]
+    },
+    {
+      "canonical_url": "https://archive.ics.uci.edu/dataset/2/adult",
+      "urls": [
+        "https://archive.ics.uci.edu/dataset/2/adult"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S18"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/1603.02754",
+      "urls": [
+        "https://arxiv.org/abs/1603.02754"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S33",
+        "ml-resource-compendium-2026-10-23:url-001"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/1608.06581",
+      "urls": [
+        "https://arxiv.org/abs/1608.06581"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S01"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/1702.08734",
+      "urls": [
+        "https://arxiv.org/abs/1702.08734"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-002",
+        "quality-preserving-optimizations-2026-10-24:S32"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/1710.03740",
+      "urls": [
+        "https://arxiv.org/abs/1710.03740"
+      ],
+      "references": [
+        "quality-preserving-optimizations-2026-10-24:S13"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/1809.11165",
+      "urls": [
+        "https://arxiv.org/abs/1809.11165"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S29",
+        "bottleneck-transitions-2026-10-23:S35",
+        "dataset-properties-2026-10-24:S19",
+        "quality-preserving-optimizations-2026-10-24:S34"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/1811.06965",
+      "urls": [
+        "https://arxiv.org/abs/1811.06965"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S19"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/1905.07953",
+      "urls": [
+        "https://arxiv.org/abs/1905.07953"
+      ],
+      "references": [
+        "quality-preserving-optimizations-2026-10-24:S33"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/1906.00091",
+      "urls": [
+        "https://arxiv.org/abs/1906.00091"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S13",
+        "bottleneck-transitions-2026-10-23:S30",
+        "ml-resource-compendium-2026-10-23:url-003"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/1910.02054",
+      "urls": [
+        "https://arxiv.org/abs/1910.02054"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-004"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/1911.02549",
+      "urls": [
+        "https://arxiv.org/abs/1911.02549"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S05"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/1911.06922",
+      "urls": [
+        "https://arxiv.org/html/1911.06922v3"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S01"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2001.08361",
+      "urls": [
+        "https://arxiv.org/abs/2001.08361"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-005"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2004.14690",
+      "urls": [
+        "https://arxiv.org/html/2004.14690v4"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S02"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2006.06608",
+      "urls": [
+        "https://arxiv.org/html/2006.06608v3"
+      ],
+      "references": [
+        "dataset-properties-2026-10-24:S11"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2007.06700",
+      "urls": [
+        "https://arxiv.org/abs/2007.06700"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-006"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2007.06775",
+      "urls": [
+        "https://arxiv.org/abs/2007.06775"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S22"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2104.04473",
+      "urls": [
+        "https://arxiv.org/abs/2104.04473"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S18"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2104.07857",
+      "urls": [
+        "https://arxiv.org/abs/2104.07857"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S17",
+        "quality-preserving-optimizations-2026-10-24:S11"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2104.08663",
+      "urls": [
+        "https://arxiv.org/abs/2104.08663"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-007"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2107.02027",
+      "urls": [
+        "https://arxiv.org/html/2107.02027v2"
+      ],
+      "references": [
+        "dataset-properties-2026-10-24:S01"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2110.08450",
+      "urls": [
+        "https://arxiv.org/abs/2110.08450"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S28"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2112.10752",
+      "urls": [
+        "https://arxiv.org/abs/2112.10752"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S19"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2203.15556",
+      "urls": [
+        "https://arxiv.org/abs/2203.15556"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-008"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2205.14135",
+      "urls": [
+        "https://arxiv.org/abs/2205.14135"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S07",
+        "ml-resource-compendium-2026-10-23:url-009",
+        "quality-preserving-optimizations-2026-10-24:S01"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2206.00927",
+      "urls": [
+        "https://arxiv.org/abs/2206.00927"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-010"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2210.17323",
+      "urls": [
+        "https://arxiv.org/abs/2210.17323"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-011",
+        "quality-preserving-optimizations-2026-10-24:S16"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2211.10438",
+      "urls": [
+        "https://arxiv.org/html/2211.10438v7"
+      ],
+      "references": [
+        "quality-preserving-optimizations-2026-10-24:S18"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2211.15841",
+      "urls": [
+        "https://arxiv.org/abs/2211.15841"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S20"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2211.17192",
+      "urls": [
+        "https://arxiv.org/abs/2211.17192"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S28",
+        "bottleneck-transitions-2026-10-23:S09",
+        "ml-resource-compendium-2026-10-23:url-012",
+        "quality-preserving-optimizations-2026-10-24:S24"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2301.00774",
+      "urls": [
+        "https://arxiv.org/abs/2301.00774"
+      ],
+      "references": [
+        "quality-preserving-optimizations-2026-10-24:S26"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2305.14314",
+      "urls": [
+        "https://arxiv.org/abs/2305.14314"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-013",
+        "quality-preserving-optimizations-2026-10-24:S28"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2306.00978",
+      "urls": [
+        "https://arxiv.org/abs/2306.00978"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-014",
+        "quality-preserving-optimizations-2026-10-24:S17"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2306.12517",
+      "urls": [
+        "https://arxiv.org/abs/2306.12517",
+        "https://arxiv.org/html/2306.12517v1"
+      ],
+      "references": [
+        "dataset-properties-2026-10-24:S14",
+        "quality-preserving-optimizations-2026-10-24:S12"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2307.06304",
+      "urls": [
+        "https://arxiv.org/html/2307.06304v1"
+      ],
+      "references": [
+        "dataset-properties-2026-10-24:S13"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2307.08691",
+      "urls": [
+        "https://arxiv.org/abs/2307.08691"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S08"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2308.14508",
+      "urls": [
+        "https://arxiv.org/abs/2308.14508"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-015"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2309.06180",
+      "urls": [
+        "https://arxiv.org/abs/2309.06180"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-016",
+        "quality-preserving-optimizations-2026-10-24:S06"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2310.04378",
+      "urls": [
+        "https://arxiv.org/abs/2310.04378"
+      ],
+      "references": [
+        "quality-preserving-optimizations-2026-10-24:S30"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2312.00752",
+      "urls": [
+        "https://arxiv.org/abs/2312.00752"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S26",
+        "bottleneck-transitions-2026-10-23:S10",
+        "ml-resource-compendium-2026-10-23:url-017"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2401.09670",
+      "urls": [
+        "https://arxiv.org/abs/2401.09670"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S23",
+        "ml-resource-compendium-2026-10-23:url-018",
+        "quality-preserving-optimizations-2026-10-24:S09"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2402.02750",
+      "urls": [
+        "https://arxiv.org/html/2402.02750v2"
+      ],
+      "references": [
+        "quality-preserving-optimizations-2026-10-24:S21"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2402.16363",
+      "urls": [
+        "https://arxiv.org/html/2402.16363v4"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S06"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2403.02310",
+      "urls": [
+        "https://arxiv.org/abs/2403.02310"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S24",
+        "ml-resource-compendium-2026-10-23:url-019",
+        "quality-preserving-optimizations-2026-10-24:S08"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2404.09529",
+      "urls": [
+        "https://arxiv.org/abs/2404.09529"
+      ],
+      "references": [
+        "dataset-properties-2026-10-24:S03"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2405.09673",
+      "urls": [
+        "https://arxiv.org/abs/2405.09673"
+      ],
+      "references": [
+        "quality-preserving-optimizations-2026-10-24:S29"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2407.09105",
+      "urls": [
+        "https://arxiv.org/abs/2407.09105",
+        "https://arxiv.org/html/2407.09105v2"
+      ],
+      "references": [
+        "dataset-properties-2026-10-24:S02",
+        "quality-preserving-optimizations-2026-10-24:S05"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2409.11055",
+      "urls": [
+        "https://arxiv.org/abs/2409.11055"
+      ],
+      "references": [
+        "quality-preserving-optimizations-2026-10-24:S19"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2409.12517",
+      "urls": [
+        "https://arxiv.org/abs/2409.12517"
+      ],
+      "references": [
+        "quality-preserving-optimizations-2026-10-24:S14"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2410.21676",
+      "urls": [
+        "https://arxiv.org/abs/2410.21676"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S20"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2412.07067",
+      "urls": [
+        "https://arxiv.org/abs/2412.07067"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S14"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2412.15204",
+      "urls": [
+        "https://arxiv.org/abs/2412.15204"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-020"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2412.19437",
+      "urls": [
+        "https://arxiv.org/abs/2412.19437"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-021"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2503.08311",
+      "urls": [
+        "https://arxiv.org/html/2503.08311v1"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S05"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2505.16056",
+      "urls": [
+        "https://arxiv.org/abs/2505.16056"
+      ],
+      "references": [
+        "dataset-properties-2026-10-24:S18"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2505.20276",
+      "urls": [
+        "https://arxiv.org/html/2505.20276v3"
+      ],
+      "references": [
+        "quality-preserving-optimizations-2026-10-24:S20"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2507.15465",
+      "urls": [
+        "https://arxiv.org/abs/2507.15465"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S11"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2507.17773",
+      "urls": [
+        "https://arxiv.org/abs/2507.17773"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S04"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2509.14233",
+      "urls": [
+        "https://arxiv.org/html/2509.14233v2"
+      ],
+      "references": [
+        "quality-preserving-optimizations-2026-10-24:S15"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2510.00231",
+      "urls": [
+        "https://arxiv.org/abs/2510.00231"
+      ],
+      "references": [
+        "quality-preserving-optimizations-2026-10-24:S22"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2512.12008",
+      "urls": [
+        "https://arxiv.org/abs/2512.12008"
+      ],
+      "references": [
+        "quality-preserving-optimizations-2026-10-24:S23"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2512.13525",
+      "urls": [
+        "https://arxiv.org/html/2512.13525v4"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S13"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2601.02872",
+      "urls": [
+        "https://arxiv.org/abs/2601.02872"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-022"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2603.08734",
+      "urls": [
+        "https://arxiv.org/abs/2603.08734"
+      ],
+      "references": [
+        "dataset-properties-2026-10-24:S07"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2603.23640",
+      "urls": [
+        "https://arxiv.org/html/2603.23640v2"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S03"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2604.09557",
+      "urls": [
+        "https://arxiv.org/html/2604.09557v2"
+      ],
+      "references": [
+        "quality-preserving-optimizations-2026-10-24:S25"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2604.23150",
+      "urls": [
+        "https://arxiv.org/abs/2604.23150"
+      ],
+      "references": [
+        "dataset-properties-2026-10-24:S17"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2605.13247",
+      "urls": [
+        "https://arxiv.org/abs/2605.13247"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-023"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2605.17898",
+      "urls": [
+        "https://arxiv.org/abs/2605.17898"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S36"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2605.24217",
+      "urls": [
+        "https://arxiv.org/abs/2605.24217"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S26"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2607.05116",
+      "urls": [
+        "https://arxiv.org/abs/2607.05116"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-024"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2607.05475",
+      "urls": [
+        "https://arxiv.org/abs/2607.05475",
+        "https://arxiv.org/html/2607.05475v2"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S39",
+        "ml-resource-compendium-2026-10-23:url-025",
+        "ml-resource-compendium-2026-10-23:url-031"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2608.00146",
+      "urls": [
+        "https://arxiv.org/abs/2608.00146",
+        "https://arxiv.org/html/2608.00146v1"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S12",
+        "ml-resource-compendium-2026-10-23:url-026",
+        "ml-resource-compendium-2026-10-23:url-032"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2608.13696",
+      "urls": [
+        "https://arxiv.org/abs/2608.13696"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S32"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2609.15230",
+      "urls": [
+        "https://arxiv.org/html/2609.15230v1"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S27"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2609.20957",
+      "urls": [
+        "https://arxiv.org/abs/2609.20957"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S25"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2609.23055",
+      "urls": [
+        "https://arxiv.org/abs/2609.23055"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-027"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2609.33947",
+      "urls": [
+        "https://arxiv.org/abs/2609.33947"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-028"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2610.08975",
+      "urls": [
+        "https://arxiv.org/abs/2610.08975"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S21"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2610.13036",
+      "urls": [
+        "https://arxiv.org/abs/2610.13036"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-029",
+        "quality-preserving-optimizations-2026-10-24:S38"
+      ]
+    },
+    {
+      "canonical_url": "https://arxiv.org/abs/2610.14389",
+      "urls": [
+        "https://arxiv.org/abs/2610.14389",
+        "https://arxiv.org/html/2610.14389v1"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-030",
+        "ml-resource-compendium-2026-10-23:url-033"
+      ]
+    },
+    {
+      "canonical_url": "https://cs.stanford.edu/people/trippel/pubs/RecShard-Sethi-ASPLOS-22.pdf",
+      "urls": [
+        "https://cs.stanford.edu/people/trippel/pubs/RecShard-Sethi-ASPLOS-22.pdf"
+      ],
+      "references": [
+        "dataset-properties-2026-10-24:S08"
+      ]
+    },
+    {
+      "canonical_url": "https://d1qx31qr3h6wln.cloudfront.net/publications/ISPASS_2021_Sparse_Row_Permutations.pdf",
+      "urls": [
+        "https://d1qx31qr3h6wln.cloudfront.net/publications/ISPASS_2021_Sparse_Row_Permutations.pdf"
+      ],
+      "references": [
+        "dataset-properties-2026-10-24:S05"
+      ]
+    },
+    {
+      "canonical_url": "https://dawn.cs.stanford.edu/publications/dawnbench/dawnbench-end-end-deep-learning-benchmark-and-competition",
+      "urls": [
+        "https://dawn.cs.stanford.edu/publications/dawnbench/dawnbench-end-end-deep-learning-benchmark-and-competition"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S08"
+      ]
+    },
+    {
+      "canonical_url": "https://developer.apple.com/documentation/coreml/mlcomputeplandeviceusage",
+      "urls": [
+        "https://developer.apple.com/documentation/coreml/mlcomputeplandeviceusage"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S21"
+      ]
+    },
+    {
+      "canonical_url": "https://developer.apple.com/videos/play/wwdc2024/10161/",
+      "urls": [
+        "https://developer.apple.com/videos/play/wwdc2024/10161/"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S02"
+      ]
+    },
+    {
+      "canonical_url": "https://developer.nvidia.com/blog/nvidia-hopper-architecture-in-depth/",
+      "urls": [
+        "https://developer.nvidia.com/blog/nvidia-hopper-architecture-in-depth/"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-034"
+      ]
+    },
+    {
+      "canonical_url": "https://developer.nvidia.com/topics/ai/local-ai/port-apps",
+      "urls": [
+        "https://developer.nvidia.com/topics/ai/local-ai/port-apps"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S27"
+      ]
+    },
+    {
+      "canonical_url": "https://docs.cloud.google.com/tpu/docs/performance-guide",
+      "urls": [
+        "https://docs.cloud.google.com/tpu/docs/performance-guide"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S28"
+      ]
+    },
+    {
+      "canonical_url": "https://docs.cloud.google.com/tpu/docs/performance-guide?hl=en",
+      "urls": [
+        "https://docs.cloud.google.com/tpu/docs/performance-guide?hl=en"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-035"
+      ]
+    },
+    {
+      "canonical_url": "https://docs.jax.dev/en/latest/benchmarking.html",
+      "urls": [
+        "https://docs.jax.dev/en/latest/benchmarking.html"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S15"
+      ]
+    },
+    {
+      "canonical_url": "https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/",
+      "urls": [
+        "https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-036"
+      ]
+    },
+    {
+      "canonical_url": "https://docs.nvidia.com/cuda/nvcomp/",
+      "urls": [
+        "https://docs.nvidia.com/cuda/nvcomp/"
+      ],
+      "references": [
+        "dataset-properties-2026-10-24:S16"
+      ]
+    },
+    {
+      "canonical_url": "https://docs.nvidia.com/deeplearning/performance/dl-performance-convolutional/index.html",
+      "urls": [
+        "https://docs.nvidia.com/deeplearning/performance/dl-performance-convolutional/index.html"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S04"
+      ]
+    },
+    {
+      "canonical_url": "https://docs.nvidia.com/deeplearning/performance/dl-performance-matrix-multiplication/index.html",
+      "urls": [
+        "https://docs.nvidia.com/deeplearning/performance/dl-performance-matrix-multiplication/index.html"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S02"
+      ]
+    },
+    {
+      "canonical_url": "https://docs.nvidia.com/deeplearning/tensorrt/latest/getting-started/support-matrix.html",
+      "urls": [
+        "https://docs.nvidia.com/deeplearning/tensorrt/latest/getting-started/support-matrix.html"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S17"
+      ]
+    },
+    {
+      "canonical_url": "https://docs.nvidia.com/dgx/dgx-spark/hardware.html",
+      "urls": [
+        "https://docs.nvidia.com/dgx/dgx-spark/hardware.html"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S25"
+      ]
+    },
+    {
+      "canonical_url": "https://docs.nvidia.com/nsight-compute/NsightCompute/index.html",
+      "urls": [
+        "https://docs.nvidia.com/nsight-compute/NsightCompute/index.html"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-037"
+      ]
+    },
+    {
+      "canonical_url": "https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html",
+      "urls": [
+        "https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S03",
+        "ml-resource-compendium-2026-10-23:url-038"
+      ]
+    },
+    {
+      "canonical_url": "https://docs.nvidia.com/rtx-spark/rtx-spark-porting-guide/latest/overview.html",
+      "urls": [
+        "https://docs.nvidia.com/rtx-spark/rtx-spark-porting-guide/latest/overview.html"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S26"
+      ]
+    },
+    {
+      "canonical_url": "https://docs.openvino.ai/2026/documentation/compatibility-and-support/supported-devices.html",
+      "urls": [
+        "https://docs.openvino.ai/2026/documentation/compatibility-and-support/supported-devices.html"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S06"
+      ]
+    },
+    {
+      "canonical_url": "https://docs.openvino.ai/2026/openvino-workflow/running-inference/inference-devices-and-modes/auto-device-selection.html",
+      "urls": [
+        "https://docs.openvino.ai/2026/openvino-workflow/running-inference/inference-devices-and-modes/auto-device-selection.html"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S10"
+      ]
+    },
+    {
+      "canonical_url": "https://docs.openvino.ai/2026/openvino-workflow/running-inference/inference-devices-and-modes/npu-device.html",
+      "urls": [
+        "https://docs.openvino.ai/2026/openvino-workflow/running-inference/inference-devices-and-modes/npu-device.html"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S07"
+      ]
+    },
+    {
+      "canonical_url": "https://docs.pytorch.org/docs/2.14/checkpoint.html",
+      "urls": [
+        "https://docs.pytorch.org/docs/2.14/checkpoint.html"
+      ],
+      "references": [
+        "quality-preserving-optimizations-2026-10-24:S10"
+      ]
+    },
+    {
+      "canonical_url": "https://docs.pytorch.org/docs/2.14/distributed.html",
+      "urls": [
+        "https://docs.pytorch.org/docs/2.14/distributed.html"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S27"
+      ]
+    },
+    {
+      "canonical_url": "https://docs.pytorch.org/docs/2.14/mps_environment_variables.html",
+      "urls": [
+        "https://docs.pytorch.org/docs/2.14/mps_environment_variables.html"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S11"
+      ]
+    },
+    {
+      "canonical_url": "https://docs.pytorch.org/docs/2.14/notes/numerical_accuracy.html",
+      "urls": [
+        "https://docs.pytorch.org/docs/2.14/notes/numerical_accuracy.html"
+      ],
+      "references": [
+        "quality-preserving-optimizations-2026-10-24:S02"
+      ]
+    },
+    {
+      "canonical_url": "https://docs.pytorch.org/docs/main/user_guide/torch_compiler/compile/programming_model.reducing_compile_time.html",
+      "urls": [
+        "https://docs.pytorch.org/docs/main/user_guide/torch_compiler/compile/programming_model.reducing_compile_time.html"
+      ],
+      "references": [
+        "quality-preserving-optimizations-2026-10-24:S04"
+      ]
+    },
+    {
+      "canonical_url": "https://docs.pytorch.org/docs/stable/generated/torch.compile",
+      "urls": [
+        "https://docs.pytorch.org/docs/stable/generated/torch.compile"
+      ],
+      "references": [
+        "quality-preserving-optimizations-2026-10-24:S03"
+      ]
+    },
+    {
+      "canonical_url": "https://docs.pytorch.org/docs/stable/notes/get_start_xpu.html",
+      "urls": [
+        "https://docs.pytorch.org/docs/stable/notes/get_start_xpu.html"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S22"
+      ]
+    },
+    {
+      "canonical_url": "https://docs.pytorch.org/tutorials/advanced/semi_structured_sparse.html",
+      "urls": [
+        "https://docs.pytorch.org/tutorials/advanced/semi_structured_sparse.html"
+      ],
+      "references": [
+        "quality-preserving-optimizations-2026-10-24:S27"
+      ]
+    },
+    {
+      "canonical_url": "https://docs.pytorch.org/tutorials/recipes/recipes/tuning_guide",
+      "urls": [
+        "https://docs.pytorch.org/tutorials/recipes/recipes/tuning_guide"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S40",
+        "ml-resource-compendium-2026-10-23:url-039"
+      ]
+    },
+    {
+      "canonical_url": "https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resnet18.html",
+      "urls": [
+        "https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resnet18.html"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S12"
+      ]
+    },
+    {
+      "canonical_url": "https://docs.vllm.ai/en/latest/cli/bench/serve/",
+      "urls": [
+        "https://docs.vllm.ai/en/latest/cli/bench/serve/"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-040"
+      ]
+    },
+    {
+      "canonical_url": "https://docs.vllm.ai/en/latest/features/automatic_prefix_caching.html",
+      "urls": [
+        "https://docs.vllm.ai/en/latest/features/automatic_prefix_caching.html"
+      ],
+      "references": [
+        "quality-preserving-optimizations-2026-10-24:S07"
+      ]
+    },
+    {
+      "canonical_url": "https://escholarship.org/uc/item/5tz795vq",
+      "urls": [
+        "https://escholarship.org/uc/item/5tz795vq"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S01",
+        "ml-resource-compendium-2026-10-23:url-041"
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/NVIDIA/nccl-tests",
+      "urls": [
+        "https://github.com/NVIDIA/nccl-tests"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S21"
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/amd/ryzen-ai-documentation/blob/main/docs/inst.rst",
+      "urls": [
+        "https://github.com/amd/ryzen-ai-documentation/blob/main/docs/inst.rst"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S09"
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/amd/ryzen-ai-documentation/blob/main/docs/modelrun.rst",
+      "urls": [
+        "https://github.com/amd/ryzen-ai-documentation/blob/main/docs/modelrun.rst"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S08"
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/argonne-lcf/dlio_benchmark",
+      "urls": [
+        "https://github.com/argonne-lcf/dlio_benchmark"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S22"
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/baidu-research/DeepBench",
+      "urls": [
+        "https://github.com/baidu-research/DeepBench"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S04"
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/dmlc/xgboost/blob/master/doc/tutorials/external_memory.rst",
+      "urls": [
+        "https://github.com/dmlc/xgboost/blob/master/doc/tutorials/external_memory.rst"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-042"
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/erikbern/ann-benchmarks",
+      "urls": [
+        "https://github.com/erikbern/ann-benchmarks"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S24"
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/facebookresearch/FAMBench",
+      "urls": [
+        "https://github.com/facebookresearch/FAMBench"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S03"
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/facebookresearch/faiss/wiki/Faiss-indexes",
+      "urls": [
+        "https://github.com/facebookresearch/faiss/wiki/Faiss-indexes"
+      ],
+      "references": [
+        "quality-preserving-optimizations-2026-10-24:S31"
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/ggml-org/llama.cpp",
+      "urls": [
+        "https://github.com/ggml-org/llama.cpp"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S30"
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/ggml-org/llama.cpp/tree/master/tools/llama-bench",
+      "urls": [
+        "https://github.com/ggml-org/llama.cpp/tree/master/tools/llama-bench"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S29",
+        "ml-resource-compendium-2026-10-23:url-043"
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/google-research/FLAN",
+      "urls": [
+        "https://github.com/google-research/FLAN"
+      ],
+      "references": [
+        "dataset-properties-2026-10-24:S25"
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/mlcommons/inference",
+      "urls": [
+        "https://github.com/mlcommons/inference"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S07"
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/mlcommons/inference/blob/master/Submission_Guidelines.md",
+      "urls": [
+        "https://github.com/mlcommons/inference/blob/master/Submission_Guidelines.md"
+      ],
+      "references": [
+        "quality-preserving-optimizations-2026-10-24:S36"
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/mlcommons/mlperf_client",
+      "urls": [
+        "https://github.com/mlcommons/mlperf_client"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S32"
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/mlcommons/storage",
+      "urls": [
+        "https://github.com/mlcommons/storage"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S23"
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/openai/whisper",
+      "urls": [
+        "https://github.com/openai/whisper"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S30"
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/pdebench/PDEBench",
+      "urls": [
+        "https://github.com/pdebench/PDEBench"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-044"
+      ]
+    },
+    {
+      "canonical_url": "https://gymnasium.farama.org/introduction/basic_usage/",
+      "urls": [
+        "https://gymnasium.farama.org/introduction/basic_usage/"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S31"
+      ]
+    },
+    {
+      "canonical_url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct",
+      "urls": [
+        "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S10"
+      ]
+    },
+    {
+      "canonical_url": "https://huggingface.co/datasets/BeIR/beir/blob/main/README.md",
+      "urls": [
+        "https://huggingface.co/datasets/BeIR/beir/blob/main/README.md"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-045"
+      ]
+    },
+    {
+      "canonical_url": "https://huggingface.co/datasets/Salesforce/wikitext",
+      "urls": [
+        "https://huggingface.co/datasets/Salesforce/wikitext"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S25"
+      ]
+    },
+    {
+      "canonical_url": "https://huggingface.co/datasets/microsoft/orca-math-word-problems-200k",
+      "urls": [
+        "https://huggingface.co/datasets/microsoft/orca-math-word-problems-200k"
+      ],
+      "references": [
+        "dataset-properties-2026-10-24:S24"
+      ]
+    },
+    {
+      "canonical_url": "https://huggingface.co/docs/transformers/main/padding_free",
+      "urls": [
+        "https://huggingface.co/docs/transformers/main/padding_free"
+      ],
+      "references": [
+        "dataset-properties-2026-10-24:S04"
+      ]
+    },
+    {
+      "canonical_url": "https://ieeexplore.ieee.org/abstract/document/10908052/",
+      "urls": [
+        "https://ieeexplore.ieee.org/abstract/document/10908052/"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S31"
+      ]
+    },
+    {
+      "canonical_url": "https://madsys.cs.tsinghua.edu.cn/publication/ktransformers-unleashing-the-full-potential-of-cpu/gpu-hybrid-inference-for-moe-models/SOSP25-chen.pdf",
+      "urls": [
+        "https://madsys.cs.tsinghua.edu.cn/publication/ktransformers-unleashing-the-full-potential-of-cpu/gpu-hybrid-inference-for-moe-models/SOSP25-chen.pdf"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S15"
+      ]
+    },
+    {
+      "canonical_url": "https://ml-explore.github.io/mlx/build/html/index.html",
+      "urls": [
+        "https://ml-explore.github.io/mlx/build/html/index.html"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-046"
+      ]
+    },
+    {
+      "canonical_url": "https://ml-explore.github.io/mlx/build/html/usage/lazy_evaluation.html",
+      "urls": [
+        "https://ml-explore.github.io/mlx/build/html/usage/lazy_evaluation.html"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S16"
+      ]
+    },
+    {
+      "canonical_url": "https://ml-explore.github.io/mlx/build/html/usage/unified_memory.html",
+      "urls": [
+        "https://ml-explore.github.io/mlx/build/html/usage/unified_memory.html"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S19"
+      ]
+    },
+    {
+      "canonical_url": "https://mlcommons.org/2024/08/mlc-algoperf-benchmark-competition/",
+      "urls": [
+        "https://mlcommons.org/2024/08/mlc-algoperf-benchmark-competition/"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-047"
+      ]
+    },
+    {
+      "canonical_url": "https://mlcommons.org/2026/09/mlperf-inference-v6-1-results/",
+      "urls": [
+        "https://mlcommons.org/2026/09/mlperf-inference-v6-1-results/"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S06",
+        "ml-resource-compendium-2026-10-23:url-048"
+      ]
+    },
+    {
+      "canonical_url": "https://mlcommons.org/benchmarks/algorithms/",
+      "urls": [
+        "https://mlcommons.org/benchmarks/algorithms/"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S09",
+        "ml-resource-compendium-2026-10-23:url-049",
+        "quality-preserving-optimizations-2026-10-24:S37"
+      ]
+    },
+    {
+      "canonical_url": "https://mlcommons.org/benchmarks/client/",
+      "urls": [
+        "https://mlcommons.org/benchmarks/client/"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S31"
+      ]
+    },
+    {
+      "canonical_url": "https://mlcommons.org/benchmarks/inference-datacenter/",
+      "urls": [
+        "https://mlcommons.org/benchmarks/inference-datacenter/"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-050"
+      ]
+    },
+    {
+      "canonical_url": "https://mlcommons.org/benchmarks/training/",
+      "urls": [
+        "https://mlcommons.org/benchmarks/training/"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-051"
+      ]
+    },
+    {
+      "canonical_url": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.swap.double_edge_swap.html",
+      "urls": [
+        "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.swap.double_edge_swap.html"
+      ],
+      "references": [
+        "dataset-properties-2026-10-24:S12"
+      ]
+    },
+    {
+      "canonical_url": "https://ogb.stanford.edu/docs/leader_overview/",
+      "urls": [
+        "https://ogb.stanford.edu/docs/leader_overview/"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-052"
+      ]
+    },
+    {
+      "canonical_url": "https://ogb.stanford.edu/docs/nodeprop/",
+      "urls": [
+        "https://ogb.stanford.edu/docs/nodeprop/"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S16",
+        "dataset-properties-2026-10-24:S21",
+        "ml-resource-compendium-2026-10-23:url-053"
+      ]
+    },
+    {
+      "canonical_url": "https://onnxruntime.ai/docs/execution-providers/",
+      "urls": [
+        "https://onnxruntime.ai/docs/execution-providers/"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S05",
+        "ml-resource-compendium-2026-10-23:url-054"
+      ]
+    },
+    {
+      "canonical_url": "https://onnxruntime.ai/docs/execution-providers/DirectML-ExecutionProvider.html",
+      "urls": [
+        "https://onnxruntime.ai/docs/execution-providers/DirectML-ExecutionProvider.html"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S33"
+      ]
+    },
+    {
+      "canonical_url": "https://onnxruntime.ai/docs/execution-providers/QNN-ExecutionProvider.html",
+      "urls": [
+        "https://onnxruntime.ai/docs/execution-providers/QNN-ExecutionProvider.html"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S12"
+      ]
+    },
+    {
+      "canonical_url": "https://onnxruntime.ai/docs/performance/model-optimizations/graph-optimizations.html",
+      "urls": [
+        "https://onnxruntime.ai/docs/performance/model-optimizations/graph-optimizations.html"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S13"
+      ]
+    },
+    {
+      "canonical_url": "https://onnxruntime.ai/docs/performance/tune-performance/iobinding.html",
+      "urls": [
+        "https://onnxruntime.ai/docs/performance/tune-performance/iobinding.html"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S18"
+      ]
+    },
+    {
+      "canonical_url": "https://onnxruntime.ai/docs/performance/tune-performance/profiling-tools.html",
+      "urls": [
+        "https://onnxruntime.ai/docs/performance/tune-performance/profiling-tools.html"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S34"
+      ]
+    },
+    {
+      "canonical_url": "https://onnxruntime.ai/docs/performance/tune-performance/threading.html",
+      "urls": [
+        "https://onnxruntime.ai/docs/performance/tune-performance/threading.html"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S20"
+      ]
+    },
+    {
+      "canonical_url": "https://openreview.net/attachment?id=VqkAKQibpq&name=pdf",
+      "urls": [
+        "https://openreview.net/attachment?id=VqkAKQibpq&name=pdf"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-055"
+      ]
+    },
+    {
+      "canonical_url": "https://papers.neurips.cc/paper_files/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html",
+      "urls": [
+        "https://papers.neurips.cc/paper_files/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-056"
+      ]
+    },
+    {
+      "canonical_url": "https://papers.neurips.cc/paper_files/paper/2024/file/7ede97c3e082c6df10a8d6103a2eebd2-Paper-Conference.pdf",
+      "urls": [
+        "https://papers.neurips.cc/paper_files/paper/2024/file/7ede97c3e082c6df10a8d6103a2eebd2-Paper-Conference.pdf"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-057"
+      ]
+    },
+    {
+      "canonical_url": "https://parquet.apache.org/docs/file-format/data-pages/encodings/",
+      "urls": [
+        "https://parquet.apache.org/docs/file-format/data-pages/encodings/"
+      ],
+      "references": [
+        "dataset-properties-2026-10-24:S10"
+      ]
+    },
+    {
+      "canonical_url": "https://people.bu.edu/joshi/files/gnnmark-ispass-2021.pdf",
+      "urls": [
+        "https://people.bu.edu/joshi/files/gnnmark-ispass-2021.pdf"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S15"
+      ]
+    },
+    {
+      "canonical_url": "https://proceedings.mlr.press/v202/sheng23a/sheng23a.pdf",
+      "urls": [
+        "https://proceedings.mlr.press/v202/sheng23a/sheng23a.pdf"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S16"
+      ]
+    },
+    {
+      "canonical_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/74bd547997917a20331d6df5e6049d6a-Paper-Datasets_and_Benchmarks_Track.pdf",
+      "urls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/file/74bd547997917a20331d6df5e6049d6a-Paper-Datasets_and_Benchmarks_Track.pdf"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S14"
+      ]
+    },
+    {
+      "canonical_url": "https://rocm.docs.amd.com/en/latest/compatibility/compatibility-matrix.html",
+      "urls": [
+        "https://rocm.docs.amd.com/en/latest/compatibility/compatibility-matrix.html"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S23"
+      ]
+    },
+    {
+      "canonical_url": "https://scikit-learn.org/stable/computing/parallelism.html",
+      "urls": [
+        "https://scikit-learn.org/stable/computing/parallelism.html"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-058"
+      ]
+    },
+    {
+      "canonical_url": "https://scikit-learn.org/stable/modules/gaussian_process.html",
+      "urls": [
+        "https://scikit-learn.org/stable/modules/gaussian_process.html"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-059"
+      ]
+    },
+    {
+      "canonical_url": "https://scikit-learn.org/stable/modules/generated/sklearn.svm.SVC.html",
+      "urls": [
+        "https://scikit-learn.org/stable/modules/generated/sklearn.svm.SVC.html"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-060"
+      ]
+    },
+    {
+      "canonical_url": "https://sparse.tamu.edu/",
+      "urls": [
+        "https://sparse.tamu.edu/"
+      ],
+      "references": [
+        "dataset-properties-2026-10-24:S20"
+      ]
+    },
+    {
+      "canonical_url": "https://storage.googleapis.com/openimages/web/index.html",
+      "urls": [
+        "https://storage.googleapis.com/openimages/web/index.html"
+      ],
+      "references": [
+        "dataset-properties-2026-10-24:S23"
+      ]
+    },
+    {
+      "canonical_url": "https://uxlfoundation.github.io/oneDNN/dev_guide_verbose.html",
+      "urls": [
+        "https://uxlfoundation.github.io/oneDNN/dev_guide_verbose.html"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S14"
+      ]
+    },
+    {
+      "canonical_url": "https://www.amd.com/en/developer/resources/technical-articles/2026/ai-model-deployment-using-windows-ml-on-amd-npu.html",
+      "urls": [
+        "https://www.amd.com/en/developer/resources/technical-articles/2026/ai-model-deployment-using-windows-ml-on-amd-npu.html"
+      ],
+      "references": [
+        "cross-platform-execution-2026-10-24:S24"
+      ]
+    },
+    {
+      "canonical_url": "https://www.amd.com/en/products/software/rocm.html",
+      "urls": [
+        "https://www.amd.com/en/products/software/rocm.html"
+      ],
+      "references": [
+        "ml-resource-compendium-2026-10-23:url-061"
+      ]
+    },
+    {
+      "canonical_url": "https://www.cs.toronto.edu/~kriz/cifar.html",
+      "urls": [
+        "https://www.cs.toronto.edu/~kriz/cifar.html"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S11"
+      ]
+    },
+    {
+      "canonical_url": "https://www.nvidia.com/en-gb/products/rtx-spark/specifications/",
+      "urls": [
+        "https://www.nvidia.com/en-gb/products/rtx-spark/specifications/"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S38",
+        "ml-resource-compendium-2026-10-23:url-062"
+      ]
+    },
+    {
+      "canonical_url": "https://www.nvidia.com/en-us/products/workstations/dgx-spark/",
+      "urls": [
+        "https://www.nvidia.com/en-us/products/workstations/dgx-spark/"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S37",
+        "ml-resource-compendium-2026-10-23:url-063"
+      ]
+    },
+    {
+      "canonical_url": "https://www.sciencedirect.com/science/article/pii/S0925231221003659",
+      "urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0925231221003659"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S29"
+      ]
+    },
+    {
+      "canonical_url": "https://www.usenix.org/conference/nsdi24/presentation/zeng",
+      "urls": [
+        "https://www.usenix.org/conference/nsdi24/presentation/zeng"
+      ],
+      "references": [
+        "dataset-properties-2026-10-24:S09"
+      ]
+    },
+    {
+      "canonical_url": "https://www.usenix.org/system/files/fast26-desai.pdf",
+      "urls": [
+        "https://www.usenix.org/system/files/fast26-desai.pdf"
+      ],
+      "references": [
+        "dataset-properties-2026-10-24:S15"
+      ]
+    },
+    {
+      "canonical_url": "https://www.vldb.org/pvldb/vol14/p771-mohan.pdf",
+      "urls": [
+        "https://www.vldb.org/pvldb/vol14/p771-mohan.pdf"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S22"
+      ]
+    },
+    {
+      "canonical_url": "https://xgboost.readthedocs.io/en/stable/gpu/",
+      "urls": [
+        "https://xgboost.readthedocs.io/en/stable/gpu/"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S34",
+        "dataset-properties-2026-10-24:S06",
+        "ml-resource-compendium-2026-10-23:url-064"
+      ]
+    },
+    {
+      "canonical_url": "https://xgboost.readthedocs.io/en/stable/gpu/index.html",
+      "urls": [
+        "https://xgboost.readthedocs.io/en/stable/gpu/index.html"
+      ],
+      "references": [
+        "benchmark-coverage-2026-10-24:S17"
+      ]
+    },
+    {
+      "canonical_url": "https://xgboost.readthedocs.io/en/stable/treemethod.html",
+      "urls": [
+        "https://xgboost.readthedocs.io/en/stable/treemethod.html"
+      ],
+      "references": [
+        "quality-preserving-optimizations-2026-10-24:S35"
+      ]
+    },
+    {
+      "canonical_url": "https://xgboost.readthedocs.io/en/stable/tutorials/external_memory.html",
+      "urls": [
+        "https://xgboost.readthedocs.io/en/stable/tutorials/external_memory.html"
+      ],
+      "references": [
+        "bottleneck-transitions-2026-10-23:S34"
+      ]
+    }
+  ]
+}

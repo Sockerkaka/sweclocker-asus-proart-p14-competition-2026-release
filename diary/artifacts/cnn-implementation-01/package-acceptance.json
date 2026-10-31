@@ -1,0 +1,103 @@
+{
+  "archive_sha256": "2972388720feab61238353f43c02c4c8928ccf715d88a8053d3dd3bf629495d4",
+  "archive_bytes": 259841567,
+  "extracted_bytes": 628072157,
+  "source_plan_equivalent": true,
+  "six_trials_quality_pass": true,
+  "offline_exports_identical": true,
+  "gui_executable_worker_exit": 0,
+  "replacement_preserved_external_profile_and_evidence": true,
+  "external_python_in_path": false,
+  "launch_cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\cnn-implementation-2026-10-22\\unrelated working directory",
+  "commands": [
+    {
+      "name": "packaged-list",
+      "arguments": [
+        "cnn-profile",
+        "list"
+      ],
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "name": "packaged-preview",
+      "arguments": [
+        "cnn-experiment",
+        "preview",
+        "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\cnn-implementation-2026-10-22\\profile with spaces.json"
+      ],
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "name": "packaged-six-trials",
+      "arguments": [
+        "cnn-experiment",
+        "run",
+        "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\cnn-implementation-2026-10-22\\profile with spaces.json",
+        "--output",
+        "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\cnn-implementation-2026-10-22\\packaged six trials"
+      ],
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "name": "packaged-reopen",
+      "arguments": [
+        "cnn-experiment",
+        "export",
+        "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\cnn-implementation-2026-10-22\\packaged six trials\\evidence",
+        "--output",
+        "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\cnn-implementation-2026-10-22\\packaged reopened"
+      ],
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "name": "packaged-collision",
+      "arguments": [
+        "cnn-experiment",
+        "run",
+        "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\cnn-implementation-2026-10-22\\profile with spaces.json",
+        "--output",
+        "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\cnn-implementation-2026-10-22\\packaged six trials"
+      ],
+      "exit": 2,
+      "expected": 2
+    },
+    {
+      "name": "packaged-invalid",
+      "arguments": [
+        "cnn-profile",
+        "validate",
+        "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\cnn-implementation-2026-10-22\\invalid profile.json"
+      ],
+      "exit": 2,
+      "expected": 2
+    },
+    {
+      "name": "packaged-default-cpu",
+      "arguments": [
+        "--output-dir",
+        "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\cnn-implementation-2026-10-22\\packaged default cpu"
+      ],
+      "exit": 0,
+      "expected": 0
+    },
+    {
+      "name": "packaged-default-rf",
+      "arguments": [
+        "compare-rf",
+        "--output-dir",
+        "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\cnn-implementation-2026-10-22\\packaged default rf",
+        "--host-label",
+        "development-machine",
+        "--source-revision",
+        "cnn-package-acceptance"
+      ],
+      "exit": 0,
+      "expected": 0
+    }
+  ],
+  "limits": "Development host only; GUI worker is not visible-window acceptance; no accelerator or clean-machine/platform claim."
+}

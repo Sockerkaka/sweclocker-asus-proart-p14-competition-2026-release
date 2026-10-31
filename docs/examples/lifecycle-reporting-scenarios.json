@@ -1,0 +1,644 @@
+{
+  "format": "strategy3-design-scenarios-1",
+  "status": "synthetic_design_examples_not_measurements",
+  "policy": "candidate_all_required_slots_v1",
+  "cases": [
+    {
+      "id": "S3-01",
+      "title": "All required trials pass",
+      "synthetic": true,
+      "valid_plan": true,
+      "attempts": [
+        {
+          "id": "a0",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "pass",
+          "metric_valid": true,
+          "provenance_complete": true
+        },
+        {
+          "id": "a1",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "pass",
+          "metric_valid": true,
+          "provenance_complete": true
+        },
+        {
+          "id": "a2",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "pass",
+          "metric_valid": true,
+          "provenance_complete": true
+        }
+      ],
+      "comparison": "comparable",
+      "expected": {
+        "planned": 3,
+        "quality_pass": 3,
+        "quality_fail": 0,
+        "quality_unknown": 0,
+        "eligible": 3,
+        "configuration": "qualified"
+      },
+      "lifecycle": "All three trials complete; child reaped.",
+      "persistence": "Valid plan and committed outcomes; no raw changes on reopen.",
+      "display": "3/3 eligible under this absolute synthetic-task gate; no generalization claim."
+    },
+    {
+      "id": "S3-02",
+      "title": "Partial epochs and cancellation",
+      "synthetic": true,
+      "valid_plan": true,
+      "attempts": [
+        {
+          "id": "a0",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "pass",
+          "metric_valid": true,
+          "provenance_complete": true
+        },
+        {
+          "id": "a1",
+          "status": "cancelled",
+          "evidence": "partial",
+          "quality": "unknown",
+          "metric_valid": false,
+          "provenance_complete": true
+        },
+        {
+          "id": "a2",
+          "status": "not_run",
+          "evidence": "missing",
+          "quality": "unknown",
+          "metric_valid": false,
+          "provenance_complete": true
+        }
+      ],
+      "comparison": "comparable",
+      "expected": {
+        "planned": 3,
+        "quality_pass": 1,
+        "quality_fail": 0,
+        "quality_unknown": 2,
+        "eligible": 1,
+        "configuration": "incomplete"
+      },
+      "lifecycle": "Second trial acknowledges cancellation at a batch boundary; third does not start.",
+      "persistence": "Keep first commit and partial checkpoint with 112/400 illustrative steps; no model resume.",
+      "display": "1/3 eligible; partial duration is not full training time; configuration comparison unavailable."
+    },
+    {
+      "id": "S3-03",
+      "title": "Runtime unavailable",
+      "synthetic": true,
+      "valid_plan": true,
+      "attempts": [
+        {
+          "id": "a0",
+          "status": "unavailable",
+          "evidence": "valid",
+          "quality": "unknown",
+          "metric_valid": false,
+          "provenance_complete": true
+        },
+        {
+          "id": "a1",
+          "status": "unavailable",
+          "evidence": "valid",
+          "quality": "unknown",
+          "metric_valid": false,
+          "provenance_complete": true
+        },
+        {
+          "id": "a2",
+          "status": "unavailable",
+          "evidence": "valid",
+          "quality": "unknown",
+          "metric_valid": false,
+          "provenance_complete": true
+        }
+      ],
+      "comparison": "comparable",
+      "expected": {
+        "planned": 3,
+        "quality_pass": 0,
+        "quality_fail": 0,
+        "quality_unknown": 3,
+        "eligible": 0,
+        "configuration": "incomplete"
+      },
+      "lifecycle": "Runtime preflight fails; no training starts.",
+      "persistence": "Retain validated plan/context and unavailable outcomes where writes succeeded.",
+      "display": "0/3 completed; required runtime unavailable. Saved reports can still be reopened without it."
+    },
+    {
+      "id": "S3-04",
+      "title": "Optional telemetry absent",
+      "synthetic": true,
+      "valid_plan": true,
+      "attempts": [
+        {
+          "id": "a0",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "pass",
+          "metric_valid": true,
+          "provenance_complete": true
+        },
+        {
+          "id": "a1",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "pass",
+          "metric_valid": true,
+          "provenance_complete": true
+        },
+        {
+          "id": "a2",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "pass",
+          "metric_valid": true,
+          "provenance_complete": true
+        }
+      ],
+      "comparison": "comparable",
+      "expected": {
+        "planned": 3,
+        "quality_pass": 3,
+        "quality_fail": 0,
+        "quality_unknown": 0,
+        "eligible": 3,
+        "configuration": "qualified"
+      },
+      "lifecycle": "Complete valid latency trials; no energy collector.",
+      "persistence": "Timings/quality retained; energy null with not_collected.",
+      "display": "3/3 latency eligible; energy not measured, so no energy comparison.",
+      "metric": "latency",
+      "energy_claim": false
+    },
+    {
+      "id": "S3-05",
+      "title": "Finite low-quality completion",
+      "synthetic": true,
+      "valid_plan": true,
+      "attempts": [
+        {
+          "id": "a0",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "pass",
+          "metric_valid": true,
+          "provenance_complete": true
+        },
+        {
+          "id": "a1",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "fail",
+          "metric_valid": true,
+          "provenance_complete": true
+        },
+        {
+          "id": "a2",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "pass",
+          "metric_valid": true,
+          "provenance_complete": true
+        }
+      ],
+      "comparison": "comparable",
+      "expected": {
+        "planned": 3,
+        "quality_pass": 2,
+        "quality_fail": 1,
+        "quality_unknown": 0,
+        "eligible": 2,
+        "configuration": "disqualified"
+      },
+      "lifecycle": "All work completes and commits; one trial fails the absolute quality gate.",
+      "persistence": "Preserve all three diagnostic timings, including the failed-quality result.",
+      "display": "Finished with a quality failure; 2/3 attempt-eligible, no qualified configuration speedup."
+    },
+    {
+      "id": "S3-06",
+      "title": "Evidence write failure",
+      "synthetic": true,
+      "valid_plan": true,
+      "attempts": [
+        {
+          "id": "a0",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "pass",
+          "metric_valid": true,
+          "provenance_complete": true
+        },
+        {
+          "id": "a1",
+          "status": "write_failed",
+          "evidence": "missing",
+          "quality": "unknown",
+          "metric_valid": false,
+          "provenance_complete": true
+        },
+        {
+          "id": "a2",
+          "status": "not_run",
+          "evidence": "missing",
+          "quality": "unknown",
+          "metric_valid": false,
+          "provenance_complete": true
+        }
+      ],
+      "comparison": "comparable",
+      "expected": {
+        "planned": 3,
+        "quality_pass": 1,
+        "quality_fail": 0,
+        "quality_unknown": 2,
+        "eligible": 1,
+        "configuration": "incomplete"
+      },
+      "lifecycle": "Stop scheduling after persistence failure. Explicit write_failed is RF evidence or parent observation, not a guaranteed CNN status.",
+      "persistence": "Retain earlier commit; latest outcome may not be durable when disk writes fail.",
+      "display": "Could not save latest result; 1/3 eligible from validated earlier evidence."
+    },
+    {
+      "id": "S3-07",
+      "title": "Changed dataset identity",
+      "synthetic": true,
+      "valid_plan": true,
+      "attempts": [
+        {
+          "id": "a0",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "pass",
+          "metric_valid": true,
+          "provenance_complete": true
+        },
+        {
+          "id": "a1",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "pass",
+          "metric_valid": true,
+          "provenance_complete": true
+        },
+        {
+          "id": "a2",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "pass",
+          "metric_valid": true,
+          "provenance_complete": true
+        }
+      ],
+      "comparison": "incompatible",
+      "expected": {
+        "planned": 3,
+        "quality_pass": 3,
+        "quality_fail": 0,
+        "quality_unknown": 0,
+        "eligible": 0,
+        "configuration": "incompatible"
+      },
+      "lifecycle": "All attempts completed but a requested matched-input comparison has unequal input hashes.",
+      "persistence": "Retain each valid source; report mismatch rather than rewriting either hash.",
+      "display": "Show results side by side; no matched-work ratio because inputs differ."
+    },
+    {
+      "id": "S3-08",
+      "title": "Changed seed population",
+      "synthetic": true,
+      "valid_plan": true,
+      "attempts": [
+        {
+          "id": "a0",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "pass",
+          "metric_valid": true,
+          "provenance_complete": true
+        },
+        {
+          "id": "a1",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "pass",
+          "metric_valid": true,
+          "provenance_complete": true
+        },
+        {
+          "id": "a2",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "pass",
+          "metric_valid": true,
+          "provenance_complete": true
+        }
+      ],
+      "comparison": "incompatible",
+      "expected": {
+        "planned": 3,
+        "quality_pass": 3,
+        "quality_fail": 0,
+        "quality_unknown": 0,
+        "eligible": 0,
+        "configuration": "incompatible"
+      },
+      "lifecycle": "All attempts complete; declared paired seed schedule differs.",
+      "persistence": "Retain original seeds/order and separate populations.",
+      "display": "No paired comparison; matching labels do not establish paired initialization."
+    },
+    {
+      "id": "S3-09",
+      "title": "Legacy provenance incomplete",
+      "synthetic": true,
+      "valid_plan": true,
+      "attempts": [
+        {
+          "id": "a0",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "pass",
+          "metric_valid": true,
+          "provenance_complete": false
+        },
+        {
+          "id": "a1",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "pass",
+          "metric_valid": true,
+          "provenance_complete": false
+        },
+        {
+          "id": "a2",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "pass",
+          "metric_valid": true,
+          "provenance_complete": false
+        }
+      ],
+      "comparison": "unknown",
+      "expected": {
+        "planned": 3,
+        "quality_pass": 3,
+        "quality_fail": 0,
+        "quality_unknown": 0,
+        "eligible": 0,
+        "configuration": "unknown"
+      },
+      "lifecycle": "Legacy completion and absolute quality are established; required new placement/process evidence is absent.",
+      "persistence": "Read original format; missing companion does not mutate or invalidate raw files.",
+      "display": "Legacy diagnostic results available; strict comparison eligibility unknown."
+    },
+    {
+      "id": "S3-10",
+      "title": "Corrupt committed trial",
+      "synthetic": true,
+      "valid_plan": true,
+      "attempts": [
+        {
+          "id": "a0",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "pass",
+          "metric_valid": true,
+          "provenance_complete": true
+        },
+        {
+          "id": "a1",
+          "status": "invalid_report",
+          "evidence": "invalid",
+          "quality": "unknown",
+          "metric_valid": false,
+          "provenance_complete": true
+        },
+        {
+          "id": "a2",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "pass",
+          "metric_valid": true,
+          "provenance_complete": true
+        }
+      ],
+      "comparison": "comparable",
+      "expected": {
+        "planned": 3,
+        "quality_pass": 2,
+        "quality_fail": 0,
+        "quality_unknown": 1,
+        "eligible": 2,
+        "configuration": "incomplete"
+      },
+      "lifecycle": "A commit exists but its digest/body is invalid; execution outcome cannot be trusted for that slot.",
+      "persistence": "Proposed reader isolates invalid slot and preserves siblings; current CNN may reject whole summary.",
+      "display": "2/3 eligible; one saved result could not be verified; no configuration speedup."
+    },
+    {
+      "id": "S3-11",
+      "title": "Late cancellation request",
+      "synthetic": true,
+      "valid_plan": true,
+      "attempts": [
+        {
+          "id": "a0",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "pass",
+          "metric_valid": true,
+          "provenance_complete": true
+        },
+        {
+          "id": "a1",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "pass",
+          "metric_valid": true,
+          "provenance_complete": true
+        },
+        {
+          "id": "a2",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "pass",
+          "metric_valid": true,
+          "provenance_complete": true
+        }
+      ],
+      "comparison": "comparable",
+      "expected": {
+        "planned": 3,
+        "quality_pass": 3,
+        "quality_fail": 0,
+        "quality_unknown": 0,
+        "eligible": 3,
+        "configuration": "qualified"
+      },
+      "lifecycle": "All outcomes committed before a cancellation request; ordering is stipulated in this example.",
+      "persistence": "Valid commits take precedence; retain request and exit warning separately.",
+      "display": "Cancellation requested after recorded work completed; saved outcomes remain 3/3 eligible."
+    },
+    {
+      "id": "S3-12",
+      "title": "All trials fail quality",
+      "synthetic": true,
+      "valid_plan": true,
+      "attempts": [
+        {
+          "id": "a0",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "fail",
+          "metric_valid": true,
+          "provenance_complete": true
+        },
+        {
+          "id": "a1",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "fail",
+          "metric_valid": true,
+          "provenance_complete": true
+        },
+        {
+          "id": "a2",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "fail",
+          "metric_valid": true,
+          "provenance_complete": true
+        }
+      ],
+      "comparison": "comparable",
+      "expected": {
+        "planned": 3,
+        "quality_pass": 0,
+        "quality_fail": 3,
+        "quality_unknown": 0,
+        "eligible": 0,
+        "configuration": "disqualified"
+      },
+      "lifecycle": "All trials finish validly; none meets the quality requirement.",
+      "persistence": "All timings retained for diagnosis; qualified population empty.",
+      "display": "0/3 qualify; qualified mean is not measured, not zero."
+    },
+    {
+      "id": "S3-13",
+      "title": "Timing boundaries differ",
+      "synthetic": true,
+      "valid_plan": true,
+      "attempts": [
+        {
+          "id": "a0",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "pass",
+          "metric_valid": true,
+          "provenance_complete": true
+        },
+        {
+          "id": "a1",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "pass",
+          "metric_valid": true,
+          "provenance_complete": true
+        },
+        {
+          "id": "a2",
+          "status": "ok",
+          "evidence": "valid",
+          "quality": "pass",
+          "metric_valid": true,
+          "provenance_complete": true
+        }
+      ],
+      "comparison": "incompatible",
+      "expected": {
+        "planned": 3,
+        "quality_pass": 3,
+        "quality_fail": 0,
+        "quality_unknown": 0,
+        "eligible": 0,
+        "configuration": "incompatible"
+      },
+      "lifecycle": "Resident prediction and load-plus-predict are separately completed measurements.",
+      "persistence": "Keep both boundary descriptors and values.",
+      "display": "Different included work; show separate timings without a hardware speedup ratio."
+    },
+    {
+      "id": "S3-14",
+      "title": "Invalid plan",
+      "synthetic": true,
+      "valid_plan": false,
+      "attempts": [],
+      "comparison": "unknown",
+      "expected": {
+        "planned": null,
+        "quality_pass": null,
+        "quality_fail": null,
+        "quality_unknown": null,
+        "eligible": 0,
+        "configuration": "invalid_plan"
+      },
+      "lifecycle": "Reject configuration before creating a trustworthy session.",
+      "persistence": "Preserve any partial files, but do not invent slot counts from invalid input.",
+      "display": "Configuration invalid; no benchmark started or authoritative denominator established."
+    },
+    {
+      "id": "S3-15",
+      "title": "Unsupported runtime policy",
+      "synthetic": true,
+      "valid_plan": true,
+      "attempts": [
+        {
+          "id": "a0",
+          "status": "unsupported",
+          "evidence": "valid",
+          "quality": "unknown",
+          "metric_valid": false,
+          "provenance_complete": true
+        },
+        {
+          "id": "a1",
+          "status": "unsupported",
+          "evidence": "valid",
+          "quality": "unknown",
+          "metric_valid": false,
+          "provenance_complete": true
+        },
+        {
+          "id": "a2",
+          "status": "unsupported",
+          "evidence": "valid",
+          "quality": "unknown",
+          "metric_valid": false,
+          "provenance_complete": true
+        }
+      ],
+      "comparison": "comparable",
+      "expected": {
+        "planned": 3,
+        "quality_pass": 0,
+        "quality_fail": 0,
+        "quality_unknown": 3,
+        "eligible": 0,
+        "configuration": "incomplete"
+      },
+      "lifecycle": "Runtime exists but cannot establish required thread/numerical policy; no workload substitution.",
+      "persistence": "Retain reason and plan; do not fabricate timings.",
+      "display": "Required policy unsupported; CPU availability alone does not make this configuration executable."
+    }
+  ]
+}

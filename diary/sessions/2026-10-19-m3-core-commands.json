@@ -1,0 +1,71 @@
+[
+  {
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\ChatGPT\\sweclockers ai competition\\m3_core_env\\Scripts\\python.exe",
+      "-c",
+      "import importlib.util; assert importlib.util.find_spec('sklearn') is None; print('scikit-learn absent')"
+    ],
+    "returncode": 0,
+    "stdout": "scikit-learn absent\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\ChatGPT\\sweclockers ai competition\\m3_core_env\\Scripts\\python.exe",
+      "-m",
+      "pytest",
+      "-q",
+      "--tb=short"
+    ],
+    "returncode": 0,
+    "stdout": "........................................................................ [ 19%]\n........................................................................ [ 38%]\n........................................................................ [ 57%]\n...........................................s............................ [ 76%]\n........................................................................ [ 96%]\n...............                                                          [100%]\n=========================== short test summary info ===========================\nSKIPPED [1] tests\\unit\\test_rf_workload.py:116: could not import 'sklearn': No module named 'sklearn'\n374 passed, 1 skipped in 8.54s\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\ChatGPT\\sweclockers ai competition\\m3_core_env\\Scripts\\python.exe",
+      "-m",
+      "hardware_benchmark",
+      "--rows",
+      "128",
+      "--columns",
+      "128",
+      "--output-dir",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\ChatGPT\\sweclockers ai competition\\m3_core_evidence\\cpu"
+    ],
+    "returncode": 0,
+    "stdout": "Benchmark status: ok\nMean workload time: 0.000009780 seconds\nResult saved to: C:\\Users\\benchmark-user\\OneDrive\\Documents\\ChatGPT\\sweclockers ai competition\\m3_core_evidence\\cpu\\cpu-baseline-2026-10-19_10-29-11-106586Z-d64bc19f-711f-49cd-84f6-3abb0afdce4e.json\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\ChatGPT\\sweclockers ai competition\\m3_core_env\\Scripts\\python.exe",
+      "-m",
+      "hardware_benchmark",
+      "summarize-rf",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\m3-evidence-20261019T102741Z\\trial-1",
+      "--output-dir",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\ChatGPT\\sweclockers ai competition\\m3_core_evidence\\rf-export"
+    ],
+    "returncode": 0,
+    "stdout": "RF summary: C:\\Users\\benchmark-user\\OneDrive\\Documents\\ChatGPT\\sweclockers ai competition\\m3_core_evidence\\rf-export\\summary.md\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\ChatGPT\\sweclockers ai competition\\m3_core_env\\Scripts\\python.exe",
+      "-m",
+      "hardware_benchmark",
+      "compare-rf",
+      "--host-label",
+      "core-only",
+      "--source-revision",
+      "verification",
+      "--output-dir",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\ChatGPT\\sweclockers ai competition\\m3_core_evidence\\unavailable"
+    ],
+    "returncode": 1,
+    "stdout": "RF summary: C:\\Users\\benchmark-user\\OneDrive\\Documents\\ChatGPT\\sweclockers ai competition\\m3_core_evidence\\unavailable\\summary.md\n",
+    "stderr": ""
+  }
+]

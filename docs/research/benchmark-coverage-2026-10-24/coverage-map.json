@@ -1,0 +1,516 @@
+{
+  "status": "candidate_mapping_not_measured_coverage",
+  "transitions": [
+    {
+      "transition_id": "BT-01",
+      "mechanism": "Dispatch to useful work",
+      "planned_level": "core",
+      "owner_ids": [
+        "BC-00",
+        "BC-01"
+      ],
+      "scope_and_limit": "Small graphs and completed execution; no enqueue-only timings",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-02",
+      "mechanism": "Weight traffic to dense arithmetic",
+      "planned_level": "core",
+      "owner_ids": [
+        "BC-00",
+        "BC-01"
+      ],
+      "scope_and_limit": "Row/batch reuse sweep; verify effective arithmetic",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-03",
+      "mechanism": "Cache to external memory",
+      "planned_level": "core",
+      "owner_ids": [
+        "BC-03"
+      ],
+      "scope_and_limit": "Table working set and locality; capacity may prevent a full crossing",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-04",
+      "mechanism": "Latency hiding to bandwidth",
+      "planned_level": "core",
+      "owner_ids": [
+        "BC-03"
+      ],
+      "scope_and_limit": "Independent lookups and batching; low bandwidth alone is insufficient evidence",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-05",
+      "mechanism": "Tile and algorithm discontinuities",
+      "planned_level": "core",
+      "owner_ids": [
+        "BC-00",
+        "BC-02"
+      ],
+      "scope_and_limit": "Neighboring shape/layout points and kernel identity",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-06",
+      "mechanism": "Weight versus KV traffic",
+      "planned_level": "core",
+      "owner_ids": [
+        "BC-01"
+      ],
+      "scope_and_limit": "Context/batch and phase evidence; larger scale may be needed",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-07",
+      "mechanism": "Growing-context decode cost",
+      "planned_level": "core",
+      "owner_ids": [
+        "BC-01"
+      ],
+      "scope_and_limit": "Per-step trajectory with thermal state recorded",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-08",
+      "mechanism": "Prefill overhead to efficient execution",
+      "planned_level": "core",
+      "owner_ids": [
+        "BC-01"
+      ],
+      "scope_and_limit": "Input-length and batch sweep; prefix-cache specialization is not mandatory",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-09",
+      "mechanism": "KV capacity and preemption",
+      "planned_level": "partial",
+      "owner_ids": [
+        "BC-01",
+        "DX-05"
+      ],
+      "scope_and_limit": "Core covers allocation/OOM; admission, preemption and recomputation require serving extension",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-10",
+      "mechanism": "Speculation benefit and overhead",
+      "planned_level": "extension",
+      "owner_ids": [
+        "SX-01"
+      ],
+      "scope_and_limit": "Acceptance and verifier work are absent from ordinary decode",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-11",
+      "mechanism": "Autoregressive versus parallel text generation",
+      "planned_level": "extension",
+      "owner_ids": [
+        "SX-02"
+      ],
+      "scope_and_limit": "Requires different generation algorithms and task-quality comparison",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-12",
+      "mechanism": "Small expert batches",
+      "planned_level": "extension",
+      "owner_ids": [
+        "SX-03"
+      ],
+      "scope_and_limit": "Requires actual routing and expert distribution",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-13",
+      "mechanism": "Expert compute to all-to-all",
+      "planned_level": "extension",
+      "owner_ids": [
+        "DX-03"
+      ],
+      "scope_and_limit": "Requires multi-device expert or table partitioning",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-14",
+      "mechanism": "Prefill/decode interference",
+      "planned_level": "extension",
+      "owner_ids": [
+        "DX-05"
+      ],
+      "scope_and_limit": "Requires mixed service load; separation needs appropriate topology",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-15",
+      "mechanism": "Stable service to queue growth",
+      "planned_level": "extension",
+      "owner_ids": [
+        "DX-05"
+      ],
+      "scope_and_limit": "Also executable on one device; omitted from fixed-batch core",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-16",
+      "mechanism": "Residency to host/storage execution",
+      "planned_level": "partial",
+      "owner_ids": [
+        "BC-01",
+        "DX-06"
+      ],
+      "scope_and_limit": "Core records pressure and supported offload; storage-tier behavior needs explicit extension",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-17",
+      "mechanism": "Hidden versus exposed transfers",
+      "planned_level": "core",
+      "owner_ids": [
+        "BC-00",
+        "BC-02"
+      ],
+      "scope_and_limit": "Resident/application contrast; overlap requires timeline evidence",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-18",
+      "mechanism": "Training utilization to activation capacity",
+      "planned_level": "core",
+      "owner_ids": [
+        "BC-01",
+        "BC-02"
+      ],
+      "scope_and_limit": "Update-complete microbatch sweep; no convergence inference",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-19",
+      "mechanism": "Exposed gradient communication",
+      "planned_level": "extension",
+      "owner_ids": [
+        "DX-02"
+      ],
+      "scope_and_limit": "Requires distributed execution and overlap measurement",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-20",
+      "mechanism": "Pipeline bubbles and microbatch loss",
+      "planned_level": "extension",
+      "owner_ids": [
+        "DX-04"
+      ],
+      "scope_and_limit": "Requires partitioned pipeline and full timeline",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-21",
+      "mechanism": "Hardware batch versus learning efficiency",
+      "planned_level": "qualification",
+      "owner_ids": [
+        "BQ-01"
+      ],
+      "scope_and_limit": "Full learning curves and time-to-quality repetitions",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-22",
+      "mechanism": "Compute to input preparation",
+      "planned_level": "core",
+      "owner_ids": [
+        "BC-02"
+      ],
+      "scope_and_limit": "Controlled small-image input contrast; storage realism expands in SX-10",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-23",
+      "mechanism": "Compilation amortization",
+      "planned_level": "core",
+      "owner_ids": [
+        "BC-00"
+      ],
+      "scope_and_limit": "Cold/warm/new-signature probes and total cost",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-24",
+      "mechanism": "Tree histogram cache/memory",
+      "planned_level": "core",
+      "owner_ids": [
+        "BC-05"
+      ],
+      "scope_and_limit": "Feature/bin/depth and row-structure contrasts",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-25",
+      "mechanism": "Factorization efficiency/capacity",
+      "planned_level": "extension",
+      "owner_ids": [
+        "SX-04"
+      ],
+      "scope_and_limit": "GEMM does not cover triangular solves, conditioning or solver iteration",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-26",
+      "mechanism": "Graph sampling versus compute",
+      "planned_level": "core",
+      "owner_ids": [
+        "BC-04"
+      ],
+      "scope_and_limit": "Same sampled neighborhoods in pipeline and resident contrasts",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-27",
+      "mechanism": "Embedding hot set versus random access",
+      "planned_level": "core",
+      "owner_ids": [
+        "BC-03"
+      ],
+      "scope_and_limit": "Matched table and lookup geometry with controlled skew",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-28",
+      "mechanism": "Vision shape/workspace limits",
+      "planned_level": "partial",
+      "owner_ids": [
+        "BC-02",
+        "SX-06"
+      ],
+      "scope_and_limit": "Core covers 2D convolution; large volumes and dense outputs need extension",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-29",
+      "mechanism": "Denoising versus fixed stages",
+      "planned_level": "extension",
+      "owner_ids": [
+        "SX-05"
+      ],
+      "scope_and_limit": "Requires complete generative-image pipeline",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-30",
+      "mechanism": "Burst versus sustained operation",
+      "planned_level": "core",
+      "owner_ids": [
+        "BC-01",
+        "BC-02"
+      ],
+      "scope_and_limit": "Shared sustained protocol; stability may remain unestablished within budget",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-31",
+      "mechanism": "NUMA/local versus remote traffic",
+      "planned_level": "extension",
+      "owner_ids": [
+        "DX-06"
+      ],
+      "scope_and_limit": "Requires multi-domain topology or explicit heterogeneous memory route",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "transition_id": "BT-32",
+      "mechanism": "Fast path versus fallback",
+      "planned_level": "core",
+      "owner_ids": [
+        "BC-00"
+      ],
+      "scope_and_limit": "Placement audit applies to all modules, including internal provider partitions",
+      "evidence_status": "candidate",
+      "observed": null
+    }
+  ],
+  "dataset_properties": [
+    {
+      "property_id": "DP-01",
+      "category": "Sparsity",
+      "core_owner_ids": [
+        "BC-04",
+        "BC-05"
+      ],
+      "extension_owner_ids": [
+        "SX-03",
+        "SX-04"
+      ],
+      "scope_and_limit": "Structural sparsity and row distribution; arbitrary learned weight sparsity remains separate",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "property_id": "DP-02",
+      "category": "Skew",
+      "core_owner_ids": [
+        "BC-03",
+        "BC-04"
+      ],
+      "extension_owner_ids": [
+        "SX-03"
+      ],
+      "scope_and_limit": "Hot-set and degree skew; expert-routing skew is not implied",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "property_id": "DP-03",
+      "category": "Cardinality",
+      "core_owner_ids": [
+        "BC-03",
+        "BC-05"
+      ],
+      "extension_owner_ids": [
+        "DX-03"
+      ],
+      "scope_and_limit": "Table/category footprint and encoding behavior",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "property_id": "DP-04",
+      "category": "Sequence lengths",
+      "core_owner_ids": [
+        "BC-01"
+      ],
+      "extension_owner_ids": [
+        "SX-07",
+        "DX-05"
+      ],
+      "scope_and_limit": "Fixed lengths and state growth; service length mixtures extend coverage",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "property_id": "DP-05",
+      "category": "Graph structure",
+      "core_owner_ids": [
+        "BC-04"
+      ],
+      "extension_owner_ids": [
+        "DX-03"
+      ],
+      "scope_and_limit": "Degree and sampling; dynamic/heterogeneous graph breadth is not complete",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "property_id": "DP-06",
+      "category": "Image geometry",
+      "core_owner_ids": [
+        "BC-02"
+      ],
+      "extension_owner_ids": [
+        "SX-05",
+        "SX-06"
+      ],
+      "scope_and_limit": "2D spatial sweep; video and volumes require additional tests",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "property_id": "DP-07",
+      "category": "Compressibility",
+      "core_owner_ids": [
+        "BC-02"
+      ],
+      "extension_owner_ids": [
+        "SX-10"
+      ],
+      "scope_and_limit": "Lossless input contrast only; broad compression/entropy sweep is outside core",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "property_id": "DP-08",
+      "category": "Locality",
+      "core_owner_ids": [
+        "BC-03",
+        "BC-04"
+      ],
+      "extension_owner_ids": [
+        "DX-06"
+      ],
+      "scope_and_limit": "Lookup reuse and sampled feature access; remote tiers extend it",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "property_id": "DP-09",
+      "category": "Layout",
+      "core_owner_ids": [
+        "BC-00",
+        "BC-02"
+      ],
+      "extension_owner_ids": [
+        "SX-04"
+      ],
+      "scope_and_limit": "Strides, reorders and dense spatial formats; sparse-format conversion needs specific cases",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "property_id": "DP-10",
+      "category": "Learning difficulty",
+      "core_owner_ids": [],
+      "extension_owner_ids": [
+        "BQ-01"
+      ],
+      "scope_and_limit": "Short execution tests do not establish convergence behavior",
+      "evidence_status": "candidate",
+      "observed": null
+    },
+    {
+      "property_id": "DP-11",
+      "category": "Conditional routing",
+      "core_owner_ids": [],
+      "extension_owner_ids": [
+        "SX-01",
+        "SX-03"
+      ],
+      "scope_and_limit": "Acceptance and expert imbalance require real conditional work",
+      "evidence_status": "candidate",
+      "observed": null
+    }
+  ]
+}

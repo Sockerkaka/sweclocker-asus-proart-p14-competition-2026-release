@@ -1,0 +1,43 @@
+diff --git a/src/hardware_benchmark/desktop/custom_window.py b/src/hardware_benchmark/desktop/custom_window.py
+index 0d9aa05..8ec4aab 100644
+--- a/src/hardware_benchmark/desktop/custom_window.py
++++ b/src/hardware_benchmark/desktop/custom_window.py
+@@ -48,9 +48,9 @@ class CustomWindow:
+         actions.pack(fill="x", pady=8)
+         for label, command in (
+             ("Duplicate default", self.duplicate),
+-            ("Load saved / Importâ€¦", self.load),
++            ("Load saved / Import...", self.load),
+             ("Save custom", self.save),
+-            ("Exportâ€¦", self.export),
++            ("Export...", self.export),
+         ):
+             button = ttk.Button(actions, text=label, command=command)
+             button.pack(side="left", padx=2)
+@@ -90,12 +90,12 @@ class CustomWindow:
+         ttk.Label(
+             pane,
+             text=(
+-                "Fixed CNN: CPU Â· 16Ã—16 synthetic images Â· float32 Â· 50 parameters Â· SGD 0.1\n"
+-                "100 epochs Â· batch 32 Â· threads requested 1/1 Â· five prediction samples\n"
++                "Fixed CNN: CPU | 16x16 synthetic images | float32 | 50 parameters | SGD 0.1\n"
++                "100 epochs | batch 32 | threads requested 1/1 | five prediction samples\n"
+                 "Not real-world image-model performance. Seeds control data and independent model initialization."
+                 if cnn_workload
+-                else "Fixed: CPU Â· 16 features Â· float32 Â· 32 trees Â· depth 8 Â· one model thread\n"
+-                "Seeds: training 42, held-out 43, model 314159 Â· 2,048 held-out rows\n"
++                else "Fixed: CPU | 16 features | float32 | 32 trees | depth 8 | one model thread\n"
++                "Seeds: training 42, held-out 43, model 314159 | 2,048 held-out rows\n"
+                 "Each fresh model: one untimed prediction warmup, five timed prediction calls.\n"
+                 "Array budget is an estimate, not a process memory cap. No hard timeout."
+             ),
+@@ -103,7 +103,8 @@ class CustomWindow:
+         preview_button = ttk.Button(pane, text="Validate and preview", command=self.preview)
+         preview_button.pack(anchor="w")
+         self.editable.append(preview_button)
+-        self.preview_text = tk.Text(pane, height=12, wrap="word", state="disabled")
++        # Keep the requested preview small so CNN fields do not clip the footer.
++        self.preview_text = tk.Text(pane, height=4, wrap="word", state="disabled")
+         self.preview_text.pack(fill="both", expand=True, pady=8)
+         self.status = tk.StringVar(value="Duplicate the default or load a profile, then preview.")
+         ttk.Label(pane, textvariable=self.status, wraplength=740).pack(anchor="w")

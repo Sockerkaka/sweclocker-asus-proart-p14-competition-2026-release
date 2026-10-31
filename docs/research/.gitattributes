@@ -1,0 +1,8 @@
+# Preserve imported bytes, including original mixed LF/CRLF, across Git checkouts.
+benchmark-coverage-2026-10-24/** -text
+bottleneck-transitions-2026-10-23/** -text
+cross-platform-execution-2026-10-24/** -text
+dataset-properties-2026-10-24/** -text
+ml-resource-compendium-2026-10-23/** -text
+quality-preserving-optimizations-2026-10-24/** -text
+dataset-properties-proposal-2026-10-24.md -text

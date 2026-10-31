@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "imported_files": 66,
+  "json_files": 34,
+  "markdown_documents": 42,
+  "local_links": 332,
+  "heading_anchors": 30,
+  "adoption_decisions": 10,
+  "task_ids_checked": [
+    "COVERAGE-IMPL-01",
+    "COVERAGE-SELECT-01",
+    "DESIGN-LIFECYCLE-01",
+    "DESIGN-REPORT-01",
+    "DESIGN-SUITE-01",
+    "EXPLAIN-PILOT-01",
+    "GPU-SPIKE-01",
+    "MEASUREMENT-01"
+  ],
+  "errors": [],
+  "limits": [
+    "External URLs not fetched",
+    "No full JSON Schema certification",
+    "No scientific or hardware validation",
+    "No fresh runtime tests"
+  ]
+}

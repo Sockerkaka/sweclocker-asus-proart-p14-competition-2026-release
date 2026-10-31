@@ -1,0 +1,88 @@
+{
+  "schema_version": "0.1-proposed",
+  "status": "template_not_measured",
+  "record_id": null,
+  "transition_id": null,
+  "hypothesis": {
+    "from_regime": null,
+    "to_regime": null,
+    "mechanism": null,
+    "competing_explanations": [],
+    "predicted_interval": null,
+    "prediction_assumptions": [],
+    "source_ids": []
+  },
+  "workload": {
+    "family": null,
+    "model_id_and_revision": null,
+    "phase": null,
+    "dataset_id_and_revision": null,
+    "input_shape_distribution": null,
+    "context_and_output_length_distributions": null,
+    "locality_skew_and_reuse_distance": null,
+    "graph_degree_fanout_or_table_properties": null,
+    "precision_by_component": {},
+    "quantization_metadata": null,
+    "quality_target_and_metric": null,
+    "sampling_or_optimizer_configuration": null
+  },
+  "system": {
+    "host_and_accelerator_models": [],
+    "memory_capacity_by_tier_bytes": {},
+    "effective_bandwidth_by_tier_bytes_per_s": {},
+    "effective_compute_by_precision_FLOP_per_s": {},
+    "topology_and_affinity": null,
+    "operating_system": null,
+    "runtime_library_compiler_driver_versions": {},
+    "power_cooling_and_operating_policy": null,
+    "cloud_instance_and_allocation": null,
+    "operator_placement_and_fallbacks": null
+  },
+  "design": {
+    "fixed_variables": {},
+    "swept_axes_with_units": {},
+    "coarse_grid": [],
+    "refinement_grid": [],
+    "warmup_and_cache_policy": null,
+    "run_order_and_thermal_initial_state": null,
+    "independent_repetitions": null,
+    "random_seeds": [],
+    "arrival_process_open_or_closed_loop": null,
+    "intended_and_actual_load_artifacts": null,
+    "timing_boundaries_and_synchronization": null,
+    "profiler_collection_and_perturbation_check": null
+  },
+  "observation": {
+    "boundary_interval": null,
+    "coordinate_units": null,
+    "classification": null,
+    "causal_status": "unobserved",
+    "dominance_margin_policy": null,
+    "uncertainty_method_and_interval": null,
+    "feasible_region": null,
+    "failure_and_unreachable_points": [],
+    "phase_times_and_exposed_overlap": null,
+    "memory_traffic_residency_and_peak_live_state": null,
+    "kernel_tactic_and_partition_changes": null,
+    "clock_power_temperature_timeline": null,
+    "throughput_latency_and_queue_statistics": null,
+    "quality_and_time_to_quality": null,
+    "energy_measurement_boundary": null
+  },
+  "interventions": [],
+  "negative_controls": [],
+  "portability_validation": {
+    "held_out_shapes": [],
+    "held_out_hardware": [],
+    "prediction_errors_and_revised_scope": null
+  },
+  "reproduction": {
+    "command_or_script": null,
+    "configuration_artifact": null,
+    "raw_results": [],
+    "profiles": [],
+    "environment_lock_or_container": null,
+    "measurement_date": null,
+    "known_limitations": []
+  }
+}

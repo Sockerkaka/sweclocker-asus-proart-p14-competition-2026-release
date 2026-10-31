@@ -1,0 +1,518 @@
+{
+  "profile_id": null,
+  "status": "template_not_measured",
+  "dataset": {
+    "name": null,
+    "revision": null,
+    "subset": null,
+    "transformations": []
+  },
+  "size_vector": {
+    "records": {
+      "status": "unknown",
+      "value": null,
+      "unit": "records",
+      "method": null,
+      "stage": "declare_at_measurement"
+    },
+    "useful_tokens": {
+      "status": "unknown",
+      "value": null,
+      "unit": "tokens",
+      "method": null,
+      "stage": "declare_at_measurement"
+    },
+    "stored_entries": {
+      "status": "unknown",
+      "value": null,
+      "unit": "entries",
+      "method": null,
+      "stage": "declare_at_measurement"
+    },
+    "nodes": {
+      "status": "unknown",
+      "value": null,
+      "unit": "nodes",
+      "method": null,
+      "stage": "declare_at_measurement"
+    },
+    "logical_edges": {
+      "status": "unknown",
+      "value": null,
+      "unit": "edges",
+      "method": null,
+      "stage": "declare_at_measurement"
+    },
+    "decoded_pixels": {
+      "status": "unknown",
+      "value": null,
+      "unit": "pixels",
+      "method": null,
+      "stage": "declare_at_measurement"
+    },
+    "decoded_bytes": {
+      "status": "unknown",
+      "value": null,
+      "unit": "bytes",
+      "method": null,
+      "stage": "declare_at_measurement"
+    },
+    "encoded_bytes": {
+      "status": "unknown",
+      "value": null,
+      "unit": "bytes",
+      "method": null,
+      "stage": "declare_at_measurement"
+    }
+  },
+  "properties": {
+    "DP-01": {
+      "logical_nnz": {
+        "status": "unknown",
+        "value": null,
+        "unit": "entries",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "stored_entries": {
+        "status": "unknown",
+        "value": null,
+        "unit": "entries",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "density": {
+        "status": "unknown",
+        "value": null,
+        "unit": "fraction",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "row_nnz_quantiles": {
+        "status": "unknown",
+        "value": null,
+        "unit": "entries_per_row",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "row_max_mean_ratio": {
+        "status": "unknown",
+        "value": null,
+        "unit": "ratio",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "block_occupancy": {
+        "status": "unknown",
+        "value": null,
+        "unit": "fraction",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "index_width": {
+        "status": "unknown",
+        "value": null,
+        "unit": "bytes",
+        "method": null,
+        "stage": "logical_data"
+      }
+    },
+    "DP-02": {
+      "top_k_mass": {
+        "status": "unknown",
+        "value": null,
+        "unit": "fraction",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "hot_set_size": {
+        "status": "unknown",
+        "value": null,
+        "unit": "keys",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "concentration": {
+        "status": "unknown",
+        "value": null,
+        "unit": "probability",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "entropy": {
+        "status": "unknown",
+        "value": null,
+        "unit": "bits",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "frequency_drift": {
+        "status": "unknown",
+        "value": null,
+        "unit": "declared_distance",
+        "method": null,
+        "stage": "logical_data"
+      }
+    },
+    "DP-03": {
+      "observed_distinct": {
+        "status": "unknown",
+        "value": null,
+        "unit": "keys",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "allocated_capacity": {
+        "status": "unknown",
+        "value": null,
+        "unit": "rows_or_buckets",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "batch_unique": {
+        "status": "unknown",
+        "value": null,
+        "unit": "keys_per_batch",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "occupied_hash_buckets": {
+        "status": "unknown",
+        "value": null,
+        "unit": "buckets",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "coverage": {
+        "status": "unknown",
+        "value": null,
+        "unit": "fraction",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "pooling_length": {
+        "status": "unknown",
+        "value": null,
+        "unit": "lookups_per_present_feature",
+        "method": null,
+        "stage": "logical_data"
+      }
+    },
+    "DP-04": {
+      "useful_tokens": {
+        "status": "unknown",
+        "value": null,
+        "unit": "tokens",
+        "method": null,
+        "stage": "representation"
+      },
+      "supervised_tokens": {
+        "status": "unknown",
+        "value": null,
+        "unit": "tokens",
+        "method": null,
+        "stage": "representation"
+      },
+      "length_quantiles": {
+        "status": "unknown",
+        "value": null,
+        "unit": "tokens_per_sequence",
+        "method": null,
+        "stage": "representation"
+      },
+      "sum_squared_lengths": {
+        "status": "unknown",
+        "value": null,
+        "unit": "token_pairs",
+        "method": null,
+        "stage": "representation"
+      },
+      "padded_slots": {
+        "status": "unknown",
+        "value": null,
+        "unit": "token_slots",
+        "method": null,
+        "stage": "representation"
+      },
+      "batch_maxima": {
+        "status": "unknown",
+        "value": null,
+        "unit": "tokens",
+        "method": null,
+        "stage": "representation"
+      },
+      "input_output_length_joint": {
+        "status": "unknown",
+        "value": null,
+        "unit": "declared_joint_summary",
+        "method": null,
+        "stage": "representation"
+      }
+    },
+    "DP-05": {
+      "degree_quantiles": {
+        "status": "unknown",
+        "value": null,
+        "unit": "neighbors",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "degree_variance": {
+        "status": "unknown",
+        "value": null,
+        "unit": "neighbors_squared",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "clustering": {
+        "status": "unknown",
+        "value": null,
+        "unit": "fraction",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "partition_cut_fraction": {
+        "status": "unknown",
+        "value": null,
+        "unit": "fraction",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "sampled_unique_nodes": {
+        "status": "unknown",
+        "value": null,
+        "unit": "nodes",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "neighbor_overlap": {
+        "status": "unknown",
+        "value": null,
+        "unit": "declared_ratio",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "edge_span": {
+        "status": "unknown",
+        "value": null,
+        "unit": "node_id_distance",
+        "method": null,
+        "stage": "logical_data"
+      }
+    },
+    "DP-06": {
+      "source_shapes": {
+        "status": "unknown",
+        "value": null,
+        "unit": "pixels_or_voxels_per_axis",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "final_shapes": {
+        "status": "unknown",
+        "value": null,
+        "unit": "pixels_or_voxels_per_axis",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "aspect_ratios": {
+        "status": "unknown",
+        "value": null,
+        "unit": "ratio",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "useful_pixels": {
+        "status": "unknown",
+        "value": null,
+        "unit": "pixels",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "padded_pixels": {
+        "status": "unknown",
+        "value": null,
+        "unit": "pixel_slots",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "patch_counts": {
+        "status": "unknown",
+        "value": null,
+        "unit": "tokens",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "frame_counts": {
+        "status": "unknown",
+        "value": null,
+        "unit": "frames",
+        "method": null,
+        "stage": "logical_data"
+      }
+    },
+    "DP-07": {
+      "compression_ratio": {
+        "status": "unknown",
+        "value": null,
+        "unit": "ratio",
+        "method": null,
+        "stage": "representation"
+      },
+      "codec_configuration": {
+        "status": "unknown",
+        "value": null,
+        "unit": "configuration",
+        "method": null,
+        "stage": "representation"
+      },
+      "decode_throughput": {
+        "status": "unknown",
+        "value": null,
+        "unit": "decoded_bytes_per_second",
+        "method": null,
+        "stage": "representation"
+      },
+      "encode_throughput": {
+        "status": "unknown",
+        "value": null,
+        "unit": "decoded_bytes_per_second",
+        "method": null,
+        "stage": "representation"
+      },
+      "block_ratio_distribution": {
+        "status": "unknown",
+        "value": null,
+        "unit": "ratio",
+        "method": null,
+        "stage": "representation"
+      }
+    },
+    "DP-08": {
+      "reuse_distance": {
+        "status": "unknown",
+        "value": null,
+        "unit": "distinct_keys",
+        "method": null,
+        "stage": "access_trace"
+      },
+      "interarrival_gap": {
+        "status": "unknown",
+        "value": null,
+        "unit": "requests_or_seconds",
+        "method": null,
+        "stage": "access_trace"
+      },
+      "run_lengths": {
+        "status": "unknown",
+        "value": null,
+        "unit": "requests",
+        "method": null,
+        "stage": "access_trace"
+      },
+      "order_provenance": {
+        "status": "unknown",
+        "value": null,
+        "unit": "description",
+        "method": null,
+        "stage": "access_trace"
+      }
+    },
+    "DP-09": {
+      "feature_width": {
+        "status": "unknown",
+        "value": null,
+        "unit": "elements",
+        "method": null,
+        "stage": "representation"
+      },
+      "strides": {
+        "status": "unknown",
+        "value": null,
+        "unit": "bytes_or_elements",
+        "method": null,
+        "stage": "representation"
+      },
+      "dtype": {
+        "status": "unknown",
+        "value": null,
+        "unit": "type",
+        "method": null,
+        "stage": "representation"
+      },
+      "conversion_frequency": {
+        "status": "unknown",
+        "value": null,
+        "unit": "conversions_per_job",
+        "method": null,
+        "stage": "representation"
+      }
+    },
+    "DP-10": {
+      "conditioning": {
+        "status": "unknown",
+        "value": null,
+        "unit": "condition_number",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "stopping_tolerance": {
+        "status": "unknown",
+        "value": null,
+        "unit": "declared_error_unit",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "label_distribution": {
+        "status": "unknown",
+        "value": null,
+        "unit": "counts_or_probabilities",
+        "method": null,
+        "stage": "logical_data"
+      },
+      "work_to_quality": {
+        "status": "unknown",
+        "value": null,
+        "unit": "updates_tokens_or_iterations",
+        "method": null,
+        "stage": "logical_data"
+      }
+    },
+    "DP-11": {
+      "expert_load_distribution": {
+        "status": "unknown",
+        "value": null,
+        "unit": "tokens_per_expert",
+        "method": null,
+        "stage": "model_conditioned_trace"
+      },
+      "distinct_experts": {
+        "status": "unknown",
+        "value": null,
+        "unit": "experts",
+        "method": null,
+        "stage": "model_conditioned_trace"
+      },
+      "routing_consistency": {
+        "status": "unknown",
+        "value": null,
+        "unit": "declared_ratio",
+        "method": null,
+        "stage": "model_conditioned_trace"
+      },
+      "remote_routing_fraction": {
+        "status": "unknown",
+        "value": null,
+        "unit": "fraction",
+        "method": null,
+        "stage": "model_conditioned_trace"
+      }
+    }
+  },
+  "execution_context": {},
+  "provenance": {
+    "measurement_date": null,
+    "sampling_design": null,
+    "artifacts": []
+  }
+}

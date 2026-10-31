@@ -1,0 +1,21 @@
+[
+  "agent-design-and-project-goals-documentations/task_tree.md",
+  "diary/artifacts/strategy-03-contracts/README.md",
+  "diary/sessions/2026-10-26-strategy-03-contracts.md",
+  "diary/usage.md",
+  "docs/documentation_map.md",
+  "docs/lifecycle_reporting_scenarios.md",
+  "docs/measurement_01_implementation_packet.md",
+  "src/hardware_benchmark/backends/backends_design.md",
+  "src/hardware_benchmark/benchmarks/benchmark_design.md",
+  "src/hardware_benchmark/datasets/datasets_design.md",
+  "src/hardware_benchmark/experiments/experiments_design.md",
+  "src/hardware_benchmark/experiments/lifecycle_contract.md",
+  "src/hardware_benchmark/experiments/session_composition_contract.md",
+  "src/hardware_benchmark/experiments/suites_design.md",
+  "src/hardware_benchmark/main_design.md",
+  "src/hardware_benchmark/presentation/presentation_design.md",
+  "src/hardware_benchmark/presentation/report_wireframes.md",
+  "src/hardware_benchmark/reports/comparison_contract.md",
+  "src/hardware_benchmark/reports/reports_design.md"
+]

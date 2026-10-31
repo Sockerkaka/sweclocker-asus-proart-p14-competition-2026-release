@@ -1,0 +1,183 @@
+{
+  "status": "passed",
+  "date": "2026-10-26",
+  "source_files_checked": 19,
+  "scenarios_checked": 15,
+  "documents_checked": 19,
+  "local_links_checked": 295,
+  "anchors_checked": 33,
+  "decisions": [
+    {
+      "id": "S3-01",
+      "result": {
+        "planned": 3,
+        "quality_pass": 3,
+        "quality_fail": 0,
+        "quality_unknown": 0,
+        "eligible": 3,
+        "configuration": "qualified"
+      }
+    },
+    {
+      "id": "S3-02",
+      "result": {
+        "planned": 3,
+        "quality_pass": 1,
+        "quality_fail": 0,
+        "quality_unknown": 2,
+        "eligible": 1,
+        "configuration": "incomplete"
+      }
+    },
+    {
+      "id": "S3-03",
+      "result": {
+        "planned": 3,
+        "quality_pass": 0,
+        "quality_fail": 0,
+        "quality_unknown": 3,
+        "eligible": 0,
+        "configuration": "incomplete"
+      }
+    },
+    {
+      "id": "S3-04",
+      "result": {
+        "planned": 3,
+        "quality_pass": 3,
+        "quality_fail": 0,
+        "quality_unknown": 0,
+        "eligible": 3,
+        "configuration": "qualified"
+      }
+    },
+    {
+      "id": "S3-05",
+      "result": {
+        "planned": 3,
+        "quality_pass": 2,
+        "quality_fail": 1,
+        "quality_unknown": 0,
+        "eligible": 2,
+        "configuration": "disqualified"
+      }
+    },
+    {
+      "id": "S3-06",
+      "result": {
+        "planned": 3,
+        "quality_pass": 1,
+        "quality_fail": 0,
+        "quality_unknown": 2,
+        "eligible": 1,
+        "configuration": "incomplete"
+      }
+    },
+    {
+      "id": "S3-07",
+      "result": {
+        "planned": 3,
+        "quality_pass": 3,
+        "quality_fail": 0,
+        "quality_unknown": 0,
+        "eligible": 0,
+        "configuration": "incompatible"
+      }
+    },
+    {
+      "id": "S3-08",
+      "result": {
+        "planned": 3,
+        "quality_pass": 3,
+        "quality_fail": 0,
+        "quality_unknown": 0,
+        "eligible": 0,
+        "configuration": "incompatible"
+      }
+    },
+    {
+      "id": "S3-09",
+      "result": {
+        "planned": 3,
+        "quality_pass": 3,
+        "quality_fail": 0,
+        "quality_unknown": 0,
+        "eligible": 0,
+        "configuration": "unknown"
+      }
+    },
+    {
+      "id": "S3-10",
+      "result": {
+        "planned": 3,
+        "quality_pass": 2,
+        "quality_fail": 0,
+        "quality_unknown": 1,
+        "eligible": 2,
+        "configuration": "incomplete"
+      }
+    },
+    {
+      "id": "S3-11",
+      "result": {
+        "planned": 3,
+        "quality_pass": 3,
+        "quality_fail": 0,
+        "quality_unknown": 0,
+        "eligible": 3,
+        "configuration": "qualified"
+      }
+    },
+    {
+      "id": "S3-12",
+      "result": {
+        "planned": 3,
+        "quality_pass": 0,
+        "quality_fail": 3,
+        "quality_unknown": 0,
+        "eligible": 0,
+        "configuration": "disqualified"
+      }
+    },
+    {
+      "id": "S3-13",
+      "result": {
+        "planned": 3,
+        "quality_pass": 3,
+        "quality_fail": 0,
+        "quality_unknown": 0,
+        "eligible": 0,
+        "configuration": "incompatible"
+      }
+    },
+    {
+      "id": "S3-14",
+      "result": {
+        "planned": null,
+        "quality_pass": null,
+        "quality_fail": null,
+        "quality_unknown": null,
+        "eligible": 0,
+        "configuration": "invalid_plan"
+      }
+    },
+    {
+      "id": "S3-15",
+      "result": {
+        "planned": 3,
+        "quality_pass": 0,
+        "quality_fail": 0,
+        "quality_unknown": 3,
+        "eligible": 0,
+        "configuration": "incomplete"
+      }
+    }
+  ],
+  "errors": [],
+  "limits": [
+    "Documentation consistency only",
+    "No production tests or native runs",
+    "No browser/screen/input access",
+    "No external literature revalidation"
+  ]
+}

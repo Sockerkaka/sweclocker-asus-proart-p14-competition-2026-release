@@ -1,0 +1,696 @@
+{
+  "schema_version": "0.1-proposed",
+  "date": "2026-10-23",
+  "cases": [
+    {
+      "id": "E01",
+      "case_and_tier": "Dense GEMM, local",
+      "controlled_sweep": "M/N/K, aligned/unaligned sizes, dtype",
+      "suspected_bottlenecks": [
+        "B01",
+        "B05"
+      ],
+      "outputs_and_quality_control": "FLOP/s and numerical error; isolate compile time",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E02",
+      "case_and_tier": "Memory streaming, local",
+      "controlled_sweep": "Working set below/above cache, dtype",
+      "suspected_bottlenecks": [
+        "B02"
+      ],
+      "outputs_and_quality_control": "Effective GB/s; bytes actually read/written",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E03",
+      "case_and_tier": "Random gather, local",
+      "controlled_sweep": "Index skew, stride, working set, query parallelism",
+      "suspected_bottlenecks": [
+        "B04"
+      ],
+      "outputs_and_quality_control": "Latency and achieved traffic; identical index trace",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E04",
+      "case_and_tier": "Host-device transfer, local",
+      "controlled_sweep": "Payload size, pageable/pinned, sync/async",
+      "suspected_bottlenecks": [
+        "B06"
+      ],
+      "outputs_and_quality_control": "Directional bandwidth and overlap; verify copy completion",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E05",
+      "case_and_tier": "Dispatch and fusion, local",
+      "controlled_sweep": "Operator chain length, eager/compile/replay",
+      "suspected_bottlenecks": [
+        "B05"
+      ],
+      "outputs_and_quality_control": "Kernel count, CPU gaps, startup amortization",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E06",
+      "case_and_tier": "Storage/input pipeline, local",
+      "controlled_sweep": "Small files/shards, compressed/raw, cache state",
+      "suspected_bottlenecks": [
+        "B07",
+        "B08"
+      ],
+      "outputs_and_quality_control": "Read/decode throughput and accelerator wait",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E07",
+      "case_and_tier": "Thread and NUMA scaling, local/server",
+      "controlled_sweep": "Threads, SMT, affinity, local/remote memory",
+      "suspected_bottlenecks": [
+        "B04",
+        "B08"
+      ],
+      "outputs_and_quality_control": "CPU time, memory traffic, wall time",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E08",
+      "case_and_tier": "Collective primitives, distributed",
+      "controlled_sweep": "Message size, ranks, intra/inter-node topology",
+      "suspected_bottlenecks": [
+        "B09"
+      ],
+      "outputs_and_quality_control": "All-reduce/all-gather/all-to-all latency and payload rate",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E09",
+      "case_and_tier": "Precision support qualification, local",
+      "controlled_sweep": "FP32/BF16/FP16/INT8/low-bit supported paths",
+      "suspected_bottlenecks": [
+        "B01",
+        "B12"
+      ],
+      "outputs_and_quality_control": "Actual operator/backend assignment and error",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E10",
+      "case_and_tier": "Sustained power/thermal behavior, local",
+      "controlled_sweep": "Runtime duration, OEM mode, AC/battery",
+      "suspected_bottlenecks": [
+        "B11"
+      ],
+      "outputs_and_quality_control": "Throughput/temperature/clocks/power time series",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E11",
+      "case_and_tier": "Unified-memory contention, local",
+      "controlled_sweep": "GPU-only versus concurrent CPU streaming",
+      "suspected_bottlenecks": [
+        "B02",
+        "B08",
+        "B11"
+      ],
+      "outputs_and_quality_control": "Shared-memory pressure, bandwidth, throughput",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E12",
+      "case_and_tier": "Cold load and compilation, all",
+      "controlled_sweep": "Process/cache/engine cold versus warm",
+      "suspected_bottlenecks": [
+        "B05",
+        "B07"
+      ],
+      "outputs_and_quality_control": "Load/compile/first-result times and break-even reuse",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E13",
+      "case_and_tier": "Logistic/ridge, local",
+      "controlled_sweep": "Rows/features/density/solver/threads",
+      "suspected_bottlenecks": [
+        "B01",
+        "B02",
+        "B14"
+      ],
+      "outputs_and_quality_control": "Loss, tolerance, accuracy; preprocessing separate",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E14",
+      "case_and_tier": "Random forest, local",
+      "controlled_sweep": "Trees/depth/features/rows/workers",
+      "suspected_bottlenecks": [
+        "B04",
+        "B08",
+        "B03"
+      ],
+      "outputs_and_quality_control": "Accuracy, serialized model size, fit/predict time",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E15",
+      "case_and_tier": "Histogram boosting, local",
+      "controlled_sweep": "Bins/features/leaves, CPU/GPU",
+      "suspected_bottlenecks": [
+        "B02",
+        "B03",
+        "B14"
+      ],
+      "outputs_and_quality_control": "Quality-matched runtime; bin-construction cost",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E16",
+      "case_and_tier": "Sparse tree storage, local",
+      "controlled_sweep": "Fixed nnz with uniform/skewed row lengths",
+      "suspected_bottlenecks": [
+        "B03",
+        "B04"
+      ],
+      "outputs_and_quality_control": "Encoded representation size; identical task difficulty",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E17",
+      "case_and_tier": "External-memory boosting, capacity",
+      "controlled_sweep": "In-core/host-backed/disk-backed cache",
+      "suspected_bottlenecks": [
+        "B03",
+        "B06",
+        "B07"
+      ],
+      "outputs_and_quality_control": "Time including data staging, quality",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E18",
+      "case_and_tier": "Kernel SVM, local",
+      "controlled_sweep": "Samples/kernel/cache budget/tolerance",
+      "suspected_bottlenecks": [
+        "B03",
+        "B04",
+        "B14"
+      ],
+      "outputs_and_quality_control": "Accuracy, support vectors, convergence status",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E19",
+      "case_and_tier": "Gaussian process, local/capacity",
+      "controlled_sweep": "Samples/conditioning/dtype/exact/approximate",
+      "suspected_bottlenecks": [
+        "B01",
+        "B03",
+        "B14"
+      ],
+      "outputs_and_quality_control": "Prediction error, uncertainty, numerical stability",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E20",
+      "case_and_tier": "K-means, local",
+      "controlled_sweep": "Samples/dimensions/clusters/batch",
+      "suspected_bottlenecks": [
+        "B01",
+        "B02"
+      ],
+      "outputs_and_quality_control": "Inertia, iterations, fixed initialization policy",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E21",
+      "case_and_tier": "PCA/SVD, local",
+      "controlled_sweep": "Matrix shape/rank/exact/randomized",
+      "suspected_bottlenecks": [
+        "B01",
+        "B03"
+      ],
+      "outputs_and_quality_control": "Reconstruction error and transform cost",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E22",
+      "case_and_tier": "ANN search, local/capacity",
+      "controlled_sweep": "Index/recall target/query batch/residency",
+      "suspected_bottlenecks": [
+        "B03",
+        "B04"
+      ],
+      "outputs_and_quality_control": "Build time, bytes, recall, p99 query latency",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E23",
+      "case_and_tier": "Cross-validation/AutoML, local",
+      "controlled_sweep": "Outer jobs × inner threads × trials",
+      "suspected_bottlenecks": [
+        "B08",
+        "B03",
+        "B14"
+      ],
+      "outputs_and_quality_control": "Full campaign time/energy and best held-out quality",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E24",
+      "case_and_tier": "Model explanation, local/capacity",
+      "controlled_sweep": "Features/trees/rows/explanation type",
+      "suspected_bottlenecks": [
+        "B01",
+        "B03"
+      ],
+      "outputs_and_quality_control": "Attribution validity and output size; separate from prediction",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E25",
+      "case_and_tier": "Dense CNN, local",
+      "controlled_sweep": "Batch/resolution/precision/layout",
+      "suspected_bottlenecks": [
+        "B01",
+        "B02",
+        "B03"
+      ],
+      "outputs_and_quality_control": "Images/s, accuracy, peak activation memory",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E26",
+      "case_and_tier": "Depthwise versus dense CNN, local",
+      "controlled_sweep": "Matched task/resolution/batch",
+      "suspected_bottlenecks": [
+        "B02",
+        "B05"
+      ],
+      "outputs_and_quality_control": "Quality-speed frontier; avoid parameter-only comparison",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E27",
+      "case_and_tier": "Image pipeline, local",
+      "controlled_sweep": "Resident tensors versus decode/augmentation",
+      "suspected_bottlenecks": [
+        "B07",
+        "B08",
+        "B06"
+      ],
+      "outputs_and_quality_control": "Device idle intervals, full image-to-result latency",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E28",
+      "case_and_tier": "Detection, local",
+      "controlled_sweep": "Image aspect/size/object count",
+      "suspected_bottlenecks": [
+        "B01",
+        "B05",
+        "B12"
+      ],
+      "outputs_and_quality_control": "mAP, post-processing time, dynamic-shape recompiles",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E29",
+      "case_and_tier": "3D U-Net, capacity",
+      "controlled_sweep": "Volume/patch/batch/overlap/checkpointing",
+      "suspected_bottlenecks": [
+        "B03",
+        "B01",
+        "B07"
+      ],
+      "outputs_and_quality_control": "Dice, seconds/volume, stitching cost",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E30",
+      "case_and_tier": "Encoder embedding, local",
+      "controlled_sweep": "Sequence length/batch/bucketing",
+      "suspected_bottlenecks": [
+        "B01",
+        "B03",
+        "B05"
+      ],
+      "outputs_and_quality_control": "Embeddings/s, padding waste, retrieval quality",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E31",
+      "case_and_tier": "Dense LLM prefill, local/capacity",
+      "controlled_sweep": "Prompt length/batch/attention kernel",
+      "suspected_bottlenecks": [
+        "B01",
+        "B02",
+        "B03"
+      ],
+      "outputs_and_quality_control": "TTFT, new input tokens/s, cache creation bytes",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E32",
+      "case_and_tier": "Dense LLM decode, local/capacity",
+      "controlled_sweep": "Context/concurrency/weight precision",
+      "suspected_bottlenecks": [
+        "B02",
+        "B03",
+        "B05"
+      ],
+      "outputs_and_quality_control": "Per-user TPOT, aggregate output tokens/s, quality",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E33",
+      "case_and_tier": "Long-context capacity, capacity",
+      "controlled_sweep": "KV dtype/length/live sequences",
+      "suspected_bottlenecks": [
+        "B03",
+        "B02"
+      ],
+      "outputs_and_quality_control": "Maximum successful context, retrieval/task quality",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E34",
+      "case_and_tier": "Quantization ablation, local",
+      "controlled_sweep": "Weight bits/group size/calibration/backend",
+      "suspected_bottlenecks": [
+        "B02",
+        "B03",
+        "B12"
+      ],
+      "outputs_and_quality_control": "Calibration cost, quality, prefill/decode separately",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E35",
+      "case_and_tier": "Speculative decoding, local/server",
+      "controlled_sweep": "Draft model/length/acceptance/load",
+      "suspected_bottlenecks": [
+        "B15",
+        "B01",
+        "B03"
+      ],
+      "outputs_and_quality_control": "Accepted versus drafted tokens, latency, verification correctness",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E36",
+      "case_and_tier": "Prefix caching, server",
+      "controlled_sweep": "Shared-prefix fraction/cache size/routing",
+      "suspected_bottlenecks": [
+        "B02",
+        "B03",
+        "B13"
+      ],
+      "outputs_and_quality_control": "Hit/eviction counts, cold/warm TTFT, correct isolation",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E37",
+      "case_and_tier": "Chunked prefill, server",
+      "controlled_sweep": "Chunk budget/input mix/offered load",
+      "suspected_bottlenecks": [
+        "B01",
+        "B13"
+      ],
+      "outputs_and_quality_control": "TTFT and inter-token tails, goodput",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E38",
+      "case_and_tier": "MoE inference, capacity/distributed",
+      "controlled_sweep": "Expert routing skew/batch/placement",
+      "suspected_bottlenecks": [
+        "B03",
+        "B09",
+        "B10"
+      ],
+      "outputs_and_quality_control": "Per-expert loads, dispatch/combine time, task quality",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E39",
+      "case_and_tier": "Recurrent/SSM/hybrid, local",
+      "controlled_sweep": "Sequence length/streaming state/backend",
+      "suspected_bottlenecks": [
+        "B01",
+        "B02",
+        "B12"
+      ],
+      "outputs_and_quality_control": "State bytes, latency, matched-task quality",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E40",
+      "case_and_tier": "Diffusion image generation, local",
+      "controlled_sweep": "Resolution/steps/sampler/guidance/batch",
+      "suspected_bottlenecks": [
+        "B01",
+        "B03",
+        "B15"
+      ],
+      "outputs_and_quality_control": "Network evaluations, image quality/diversity, joules/image",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E41",
+      "case_and_tier": "Video generation, capacity",
+      "controlled_sweep": "Frames/resolution/temporal attention/offload",
+      "suspected_bottlenecks": [
+        "B01",
+        "B03",
+        "B07"
+      ],
+      "outputs_and_quality_control": "Seconds/clip, temporal quality, encode/decode phases",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E42",
+      "case_and_tier": "Diffusion language generation, local/capacity",
+      "controlled_sweep": "Block size/refinement steps/concurrency",
+      "suspected_bottlenecks": [
+        "B01",
+        "B15",
+        "B03"
+      ],
+      "outputs_and_quality_control": "First usable block, total latency, quality/diversity",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E43",
+      "case_and_tier": "Speech recognition, local",
+      "controlled_sweep": "Duration/chunking/batch/backend",
+      "suspected_bottlenecks": [
+        "B01",
+        "B05",
+        "B08"
+      ],
+      "outputs_and_quality_control": "WER, real-time factor, first/final transcript latency",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E44",
+      "case_and_tier": "Multimodal inference, local/capacity",
+      "controlled_sweep": "Crops/frames/audio length/prompt",
+      "suspected_bottlenecks": [
+        "B01",
+        "B03",
+        "B08"
+      ],
+      "outputs_and_quality_control": "Encoder/token-expansion/LLM phase times, task accuracy",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E45",
+      "case_and_tier": "Recommendation, capacity",
+      "controlled_sweep": "Tables/cardinality/skew/hot set/multi-hot",
+      "suspected_bottlenecks": [
+        "B03",
+        "B04",
+        "B09"
+      ],
+      "outputs_and_quality_control": "AUC/log loss, cache misses, per-query tails",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E46",
+      "case_and_tier": "GNN, local/capacity",
+      "controlled_sweep": "Degree/fan-out/features/sampling/layout",
+      "suspected_bottlenecks": [
+        "B04",
+        "B06",
+        "B07"
+      ],
+      "outputs_and_quality_control": "Sampled nodes/edges, gather time, official task metric",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E47",
+      "case_and_tier": "Scientific ML, local/capacity",
+      "controlled_sweep": "Grid/precision/derivative order/horizon",
+      "suspected_bottlenecks": [
+        "B01",
+        "B03",
+        "B12"
+      ],
+      "outputs_and_quality_control": "Physical/relative error, stability, FFT/gradient time",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E48",
+      "case_and_tier": "Forecasting, local",
+      "controlled_sweep": "History/horizon/variables/family",
+      "suspected_bottlenecks": [
+        "B01",
+        "B03",
+        "B14"
+      ],
+      "outputs_and_quality_control": "Forecast error on chronological splits, latency",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E49",
+      "case_and_tier": "Fine-tuning memory, local/capacity",
+      "controlled_sweep": "Full/LoRA/QLoRA/rank/context",
+      "suspected_bottlenecks": [
+        "B03",
+        "B01",
+        "B14"
+      ],
+      "outputs_and_quality_control": "Time-to-quality, trainable/total params, peak states",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E50",
+      "case_and_tier": "Checkpointing tradeoff, local",
+      "controlled_sweep": "Recompute granularity/microbatch",
+      "suspected_bottlenecks": [
+        "B03",
+        "B01"
+      ],
+      "outputs_and_quality_control": "Additional work versus feasible batch and time-to-quality",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E51",
+      "case_and_tier": "Optimizer comparison, local/server",
+      "controlled_sweep": "SGD/AdamW/advanced methods, equal search",
+      "suspected_bottlenecks": [
+        "B14",
+        "B01",
+        "B03"
+      ],
+      "outputs_and_quality_control": "Step time, states, samples and wall time to target",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E52",
+      "case_and_tier": "Distributed training, distributed",
+      "controlled_sweep": "DDP/state sharding/tensor/pipeline layouts",
+      "suspected_bottlenecks": [
+        "B09",
+        "B10",
+        "B03"
+      ],
+      "outputs_and_quality_control": "Scaling efficiency, exposed communication, quality",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E53",
+      "case_and_tier": "Distributed MoE, distributed",
+      "controlled_sweep": "Expert/tensor layout/routing/placement",
+      "suspected_bottlenecks": [
+        "B09",
+        "B10"
+      ],
+      "outputs_and_quality_control": "All-to-all payload, rank imbalance, useful tokens/s",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E54",
+      "case_and_tier": "Prefill/decode disaggregation, distributed",
+      "controlled_sweep": "Pools/KV transport/workload mixture",
+      "suspected_bottlenecks": [
+        "B09",
+        "B13"
+      ],
+      "outputs_and_quality_control": "SLO goodput per device and full request latency",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E55",
+      "case_and_tier": "Checkpoint save/restart, all",
+      "controlled_sweep": "Size/storage/async save/restart location",
+      "suspected_bottlenecks": [
+        "B07",
+        "B09"
+      ],
+      "outputs_and_quality_control": "Pause, durable completion, recovery time, state correctness",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E56",
+      "case_and_tier": "Simulation RL, local/server",
+      "controlled_sweep": "Environments/replay ratio/learner batch",
+      "suspected_bottlenecks": [
+        "B08",
+        "B14",
+        "B15"
+      ],
+      "outputs_and_quality_control": "Return versus time, simulator and learner utilization",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E57",
+      "case_and_tier": "LLM post-training, capacity/distributed",
+      "controlled_sweep": "Rollout count/length/verifier/synchronization",
+      "suspected_bottlenecks": [
+        "B15",
+        "B10",
+        "B03"
+      ],
+      "outputs_and_quality_control": "Full cycle, accepted trajectories, task-quality gain",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E58",
+      "case_and_tier": "End-to-end RAG, local/server",
+      "controlled_sweep": "Corpus/chunk/retrieval/rerank/context budget",
+      "suspected_bottlenecks": [
+        "B04",
+        "B07",
+        "B15"
+      ],
+      "outputs_and_quality_control": "Ingestion and query tracks, answer/retrieval quality",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E59",
+      "case_and_tier": "Agent tasks, local/server",
+      "controlled_sweep": "Turns/tool delays/retries/reasoning budget",
+      "suspected_bottlenecks": [
+        "B15",
+        "B13"
+      ],
+      "outputs_and_quality_control": "Correct tasks/hour/joule, full token/tool accounting",
+      "status": "proposed_not_executed"
+    },
+    {
+      "id": "E60",
+      "case_and_tier": "Cloud elasticity and recovery, distributed",
+      "controlled_sweep": "Replicas/startup/bursts/interruption",
+      "suspected_bottlenecks": [
+        "B07",
+        "B09",
+        "B13"
+      ],
+      "outputs_and_quality_control": "Provision-to-ready, backlog, useful work and billed hours",
+      "status": "proposed_not_executed"
+    }
+  ]
+}

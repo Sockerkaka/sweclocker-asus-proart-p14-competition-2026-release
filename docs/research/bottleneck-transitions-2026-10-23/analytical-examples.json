@@ -1,0 +1,194 @@
+{
+  "status": "analytical_illustrations_not_measurements",
+  "units": {
+    "GB": "10^9 bytes",
+    "GiB": "2^30 bytes",
+    "TFLOP": "10^12 FLOP"
+  },
+  "assumptions": [
+    "All hardware rates are hypothetical sustained rates, not product specifications.",
+    "LLM weights stream once per step; ordinary full-context KV is read once.",
+    "Quantization metadata, fragmentation, extra workspace and traffic are omitted.",
+    "Compute ceiling is held fixed between illustrative weight formats.",
+    "MoE tokens independently choose k distinct experts uniformly from E.",
+    "Transfer examples omit startup latency and shared-resource contention."
+  ],
+  "llm_inputs": {
+    "parameters": 8000000000,
+    "layers": 32,
+    "KV_heads": 8,
+    "head_dimension": 128,
+    "KV_element_bytes": 2,
+    "usable_memory_bytes": 17179869184,
+    "other_runtime_bytes": 2147483648
+  },
+  "KV_bytes_per_cached_token_per_sequence": 131072,
+  "llm_capacity_and_traffic": [
+    {
+      "weight_format": "BF16",
+      "weight_bytes": 16000000000,
+      "weight_GiB": 14.901161193847656,
+      "context_tokens": 8192,
+      "KV_bytes_per_sequence": 1073741824,
+      "equal_traffic_batch": 14.901161193847656,
+      "ideal_capacity_batch": 0
+    },
+    {
+      "weight_format": "ideal_4bit",
+      "weight_bytes": 4000000000,
+      "weight_GiB": 3.725290298461914,
+      "context_tokens": 8192,
+      "KV_bytes_per_sequence": 1073741824,
+      "equal_traffic_batch": 3.725290298461914,
+      "ideal_capacity_batch": 10
+    },
+    {
+      "weight_format": "ideal_4bit",
+      "weight_bytes": 4000000000,
+      "weight_GiB": 3.725290298461914,
+      "context_tokens": 32768,
+      "KV_bytes_per_sequence": 4294967296,
+      "equal_traffic_batch": 0.9313225746154785,
+      "ideal_capacity_batch": 2
+    }
+  ],
+  "projection_ridge": {
+    "compute_FLOP_per_s": 100000000000000.0,
+    "bandwidth_bytes_per_s": 500000000000.0,
+    "ridge_FLOP_per_byte": 200.0,
+    "BF16_weight_dominated_rows": 200.0,
+    "ideal_4bit_weight_dominated_rows": 50.0,
+    "BF16_k": 4096,
+    "BF16_n": 4096,
+    "BF16_exact_ideal_GEMM_rows": 221.64502164502164
+  },
+  "memory_parallelism": {
+    "bandwidth_bytes_per_s": 100000000000.0,
+    "latency_s": 1e-07,
+    "request_bytes": 64,
+    "required_outstanding_continuous": 156.25,
+    "required_outstanding_rounded_up": 157
+  },
+  "moe_occupancy": {
+    "experts": 64,
+    "top_k": 2,
+    "points": [
+      {
+        "batch": 1,
+        "expected_active_experts": 2.0,
+        "mean_tokens_per_expert": 0.03125
+      },
+      {
+        "batch": 8,
+        "expected_active_experts": 14.355207696498837,
+        "mean_tokens_per_expert": 0.25
+      },
+      {
+        "batch": 32,
+        "expected_active_experts": 40.82846148759574,
+        "mean_tokens_per_expert": 1.0
+      },
+      {
+        "batch": 64,
+        "expected_active_experts": 55.6106219213776,
+        "mean_tokens_per_expert": 2.0
+      }
+    ]
+  },
+  "transfer_lower_bounds": [
+    {
+      "bandwidth_GB_per_s": 25,
+      "payload_bytes": 1073741824,
+      "payload_time_ms": 42.94967296
+    },
+    {
+      "bandwidth_GB_per_s": 200,
+      "payload_bytes": 1073741824,
+      "payload_time_ms": 5.36870912
+    }
+  ],
+  "decode_KV_growth": {
+    "prompt_tokens": 8192,
+    "generated_tokens": 1024,
+    "total_KV_read_bytes": 1168163995648,
+    "initial_step_KV_bytes": 1073741824,
+    "last_step_KV_bytes": 1207828480
+  },
+  "diffusion_fixed_cost": {
+    "fixed_ms": 80,
+    "denoiser_ms_per_step": 20,
+    "equal_cost_steps": 4,
+    "points": [
+      {
+        "steps": 40,
+        "latency_ms": 880,
+        "fixed_fraction": 0.09090909090909091
+      },
+      {
+        "steps": 4,
+        "latency_ms": 160,
+        "fixed_fraction": 0.5
+      },
+      {
+        "steps": 1,
+        "latency_ms": 100,
+        "fixed_fraction": 0.8
+      }
+    ],
+    "forty_to_one_step_speedup": 8.8
+  },
+  "pipeline_ideal_efficiency": [
+    {
+      "stages": 4,
+      "microbatches": 1,
+      "efficiency": 0.25
+    },
+    {
+      "stages": 4,
+      "microbatches": 4,
+      "efficiency": 0.5714285714285714
+    },
+    {
+      "stages": 4,
+      "microbatches": 16,
+      "efficiency": 0.8421052631578947
+    },
+    {
+      "stages": 4,
+      "microbatches": 64,
+      "efficiency": 0.9552238805970149
+    }
+  ],
+  "compilation_amortization": {
+    "extra_startup_s": 30,
+    "saving_s_per_call": 0.01,
+    "equal_cost_calls": 3000,
+    "first_integer_call_count_with_net_gain": 3001
+  },
+  "illustrative_MM1": {
+    "warning": "Not a calibrated model of LLM serving",
+    "service_rate_per_s": 100,
+    "points": [
+      {
+        "arrival_rate_per_s": 50,
+        "mean_system_time_s": 0.02
+      },
+      {
+        "arrival_rate_per_s": 80,
+        "mean_system_time_s": 0.05
+      },
+      {
+        "arrival_rate_per_s": 90,
+        "mean_system_time_s": 0.1
+      },
+      {
+        "arrival_rate_per_s": 95,
+        "mean_system_time_s": 0.2
+      },
+      {
+        "arrival_rate_per_s": 99,
+        "mean_system_time_s": 1.0
+      }
+    ]
+  }
+}

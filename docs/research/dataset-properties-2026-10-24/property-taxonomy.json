@@ -1,0 +1,746 @@
+{
+  "schema_version": "0.1",
+  "status": "research_ontology",
+  "research_cutoff": "2026-10-24",
+  "properties": [
+    {
+      "id": "DP-01",
+      "name": "Sparsity",
+      "core": true,
+      "stage": [
+        "logical_data",
+        "representation"
+      ],
+      "metrics": [
+        {
+          "name": "logical_nnz",
+          "unit": "entries",
+          "definition": "Mathematically nonzero entries after declared duplicate/zero handling"
+        },
+        {
+          "name": "stored_entries",
+          "unit": "entries",
+          "definition": "Entries physically represented, including explicit zeros if retained"
+        },
+        {
+          "name": "density",
+          "unit": "fraction",
+          "definition": "Logical nnz divided by logical rows times columns"
+        },
+        {
+          "name": "row_nnz_quantiles",
+          "unit": "entries_per_row",
+          "definition": "Quantiles with probabilities and quantile convention declared"
+        },
+        {
+          "name": "row_max_mean_ratio",
+          "unit": "ratio",
+          "definition": "Maximum row occupancy divided by mean; undefined when mean is zero"
+        },
+        {
+          "name": "block_occupancy",
+          "unit": "fraction",
+          "definition": "Occupied entries or blocks under a declared block shape and denominator"
+        },
+        {
+          "name": "index_width",
+          "unit": "bytes",
+          "definition": "Physical index width; record row pointers separately"
+        }
+      ],
+      "matched_invariants": [
+        "dimensions",
+        "nnz",
+        "value multiset where possible",
+        "dense feature width"
+      ],
+      "mechanisms": [
+        "load imbalance",
+        "gather locality",
+        "metadata traffic",
+        "format padding",
+        "kernel eligibility"
+      ],
+      "confounders": [
+        "explicit zeros",
+        "duplicate indices",
+        "conversion",
+        "format",
+        "precision"
+      ],
+      "source_ids": [
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "transition_ids": [
+        "BT-02",
+        "BT-03",
+        "BT-04",
+        "BT-05",
+        "BT-24",
+        "BT-32"
+      ]
+    },
+    {
+      "id": "DP-02",
+      "name": "Frequency skew",
+      "core": true,
+      "stage": [
+        "logical_data",
+        "access_trace"
+      ],
+      "metrics": [
+        {
+          "name": "top_k_mass",
+          "unit": "fraction",
+          "definition": "Access mass covered by k most frequent keys; store k and window"
+        },
+        {
+          "name": "hot_set_size",
+          "unit": "keys",
+          "definition": "Smallest key set covering a declared access-mass target"
+        },
+        {
+          "name": "concentration",
+          "unit": "probability",
+          "definition": "Sum of squared empirical key probabilities"
+        },
+        {
+          "name": "entropy",
+          "unit": "bits",
+          "definition": "Minus sum p log2 p; state estimator and support"
+        },
+        {
+          "name": "frequency_drift",
+          "unit": "declared_distance",
+          "definition": "Distribution distance across specified time windows"
+        }
+      ],
+      "matched_invariants": [
+        "request count",
+        "key universe",
+        "table allocation",
+        "pooling length"
+      ],
+      "mechanisms": [
+        "cache reuse",
+        "contention",
+        "shard imbalance"
+      ],
+      "confounders": [
+        "temporal order",
+        "finite-sample support",
+        "updates versus reads",
+        "placement"
+      ],
+      "source_ids": [
+        "S08",
+        "S09"
+      ],
+      "transition_ids": [
+        "BT-03",
+        "BT-04",
+        "BT-13",
+        "BT-27"
+      ]
+    },
+    {
+      "id": "DP-03",
+      "name": "Cardinality",
+      "core": true,
+      "stage": [
+        "logical_data",
+        "representation",
+        "access_trace"
+      ],
+      "metrics": [
+        {
+          "name": "observed_distinct",
+          "unit": "keys",
+          "definition": "Distinct values observed in the declared subset/window"
+        },
+        {
+          "name": "allocated_capacity",
+          "unit": "rows_or_buckets",
+          "definition": "Physical representation capacity, distinct from observed support"
+        },
+        {
+          "name": "batch_unique",
+          "unit": "keys_per_batch",
+          "definition": "Distribution of unique keys accessed per batch"
+        },
+        {
+          "name": "occupied_hash_buckets",
+          "unit": "buckets",
+          "definition": "Observed occupied buckets under a specified hash mapping"
+        },
+        {
+          "name": "coverage",
+          "unit": "fraction",
+          "definition": "Fraction of samples where a feature is present"
+        },
+        {
+          "name": "pooling_length",
+          "unit": "lookups_per_present_feature",
+          "definition": "Distribution conditional on feature presence"
+        }
+      ],
+      "matched_invariants": [
+        "records",
+        "schema",
+        "lookup count"
+      ],
+      "mechanisms": [
+        "working-set capacity",
+        "duplicate accesses",
+        "dictionary fallback",
+        "hash collisions"
+      ],
+      "confounders": [
+        "skew",
+        "subsampling",
+        "hash allocation",
+        "label relationships"
+      ],
+      "source_ids": [
+        "S08",
+        "S10",
+        "S22"
+      ],
+      "transition_ids": [
+        "BT-03",
+        "BT-16",
+        "BT-24",
+        "BT-27"
+      ]
+    },
+    {
+      "id": "DP-04",
+      "name": "Sequence length distribution",
+      "core": true,
+      "stage": [
+        "representation",
+        "execution_policy"
+      ],
+      "metrics": [
+        {
+          "name": "useful_tokens",
+          "unit": "tokens",
+          "definition": "Tokens retained after declared template/tokenization/truncation"
+        },
+        {
+          "name": "supervised_tokens",
+          "unit": "tokens",
+          "definition": "Tokens contributing to the loss under the declared masking"
+        },
+        {
+          "name": "length_quantiles",
+          "unit": "tokens_per_sequence",
+          "definition": "Quantiles with tokenizer, probabilities and convention"
+        },
+        {
+          "name": "sum_squared_lengths",
+          "unit": "token_pairs",
+          "definition": "Sum of squared sequence lengths, a full-attention work proxy"
+        },
+        {
+          "name": "padded_slots",
+          "unit": "token_slots",
+          "definition": "Sum of actually padded batch slots, not useful tokens"
+        },
+        {
+          "name": "batch_maxima",
+          "unit": "tokens",
+          "definition": "Distribution of longest sequence per batch"
+        },
+        {
+          "name": "input_output_length_joint",
+          "unit": "declared_joint_summary",
+          "definition": "Joint prompt/output lengths with stopping policy"
+        }
+      ],
+      "matched_invariants": [
+        "sequence count",
+        "useful-token budget",
+        "exact multiset for regrouping"
+      ],
+      "mechanisms": [
+        "padding",
+        "attention interactions",
+        "KV residency",
+        "stragglers",
+        "update count"
+      ],
+      "confounders": [
+        "tokenizer",
+        "packing boundaries",
+        "loss weighting",
+        "generation policy",
+        "batching"
+      ],
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "transition_ids": [
+        "BT-06",
+        "BT-07",
+        "BT-08",
+        "BT-09",
+        "BT-14",
+        "BT-15",
+        "BT-18"
+      ]
+    },
+    {
+      "id": "DP-05",
+      "name": "Graph degree and topology",
+      "core": true,
+      "stage": [
+        "logical_data",
+        "representation",
+        "execution_policy"
+      ],
+      "metrics": [
+        {
+          "name": "degree_quantiles",
+          "unit": "neighbors",
+          "definition": "Separate in/out degree; state loops and duplicate policy"
+        },
+        {
+          "name": "degree_variance",
+          "unit": "neighbors_squared",
+          "definition": "Population or sample variance explicitly specified"
+        },
+        {
+          "name": "clustering",
+          "unit": "fraction",
+          "definition": "Specified local/global clustering estimator"
+        },
+        {
+          "name": "partition_cut_fraction",
+          "unit": "fraction",
+          "definition": "Edges crossing a specified partition divided by declared edge count"
+        },
+        {
+          "name": "sampled_unique_nodes",
+          "unit": "nodes",
+          "definition": "Unique nodes materialized by the actual sampler"
+        },
+        {
+          "name": "neighbor_overlap",
+          "unit": "declared_ratio",
+          "definition": "Deduplication/overlap with numerator, denominator and hop defined"
+        },
+        {
+          "name": "edge_span",
+          "unit": "node_id_distance",
+          "definition": "ID-dependent locality proxy, not an invariant graph statistic"
+        }
+      ],
+      "matched_invariants": [
+        "N and E",
+        "degree sequence for rewiring",
+        "exact graph for relabeling"
+      ],
+      "mechanisms": [
+        "sampling expansion",
+        "load imbalance",
+        "reuse",
+        "communication"
+      ],
+      "confounders": [
+        "feature width",
+        "directed conversion",
+        "sampler",
+        "IDs",
+        "task semantics"
+      ],
+      "source_ids": [
+        "S11",
+        "S12",
+        "S21"
+      ],
+      "transition_ids": [
+        "BT-03",
+        "BT-04",
+        "BT-22",
+        "BT-26",
+        "BT-31"
+      ]
+    },
+    {
+      "id": "DP-06",
+      "name": "Image volume and video geometry",
+      "core": true,
+      "stage": [
+        "logical_data",
+        "preprocessing",
+        "representation",
+        "execution_policy"
+      ],
+      "metrics": [
+        {
+          "name": "source_shapes",
+          "unit": "pixels_or_voxels_per_axis",
+          "definition": "Shape distribution before model preprocessing"
+        },
+        {
+          "name": "final_shapes",
+          "unit": "pixels_or_voxels_per_axis",
+          "definition": "Shapes after crop/resize and before batching"
+        },
+        {
+          "name": "aspect_ratios",
+          "unit": "ratio",
+          "definition": "Declared axis ratio with orientation retained"
+        },
+        {
+          "name": "useful_pixels",
+          "unit": "pixels",
+          "definition": "Total useful spatial elements, channels recorded separately"
+        },
+        {
+          "name": "padded_pixels",
+          "unit": "pixel_slots",
+          "definition": "Actual rectangular or other padded execution slots"
+        },
+        {
+          "name": "patch_counts",
+          "unit": "tokens",
+          "definition": "Patch tokens after actual boundary and dropping policy"
+        },
+        {
+          "name": "frame_counts",
+          "unit": "frames",
+          "definition": "Frames retained by the temporal sampling policy"
+        }
+      ],
+      "matched_invariants": [
+        "record count",
+        "pixel budget",
+        "final shape for preprocessing isolation"
+      ],
+      "mechanisms": [
+        "decode work",
+        "padding",
+        "kernel shape",
+        "workspace",
+        "attention interactions"
+      ],
+      "confounders": [
+        "resize quality",
+        "crop",
+        "patch size",
+        "codec",
+        "token dropping"
+      ],
+      "source_ids": [
+        "S13",
+        "S14",
+        "S15",
+        "S23"
+      ],
+      "transition_ids": [
+        "BT-05",
+        "BT-22",
+        "BT-28",
+        "BT-29"
+      ]
+    },
+    {
+      "id": "DP-07",
+      "name": "Compressibility",
+      "core": true,
+      "stage": [
+        "representation",
+        "preprocessing"
+      ],
+      "metrics": [
+        {
+          "name": "compression_ratio",
+          "unit": "ratio",
+          "definition": "Canonical decoded bytes divided by encoded bytes including declared metadata"
+        },
+        {
+          "name": "codec_configuration",
+          "unit": "configuration",
+          "definition": "Codec/version/level/block/window/dictionary and lossless status"
+        },
+        {
+          "name": "decode_throughput",
+          "unit": "decoded_bytes_per_second",
+          "definition": "Measured with hardware, concurrency and timing boundary"
+        },
+        {
+          "name": "encode_throughput",
+          "unit": "decoded_bytes_per_second",
+          "definition": "Measured compression input rate with setup included or excluded explicitly"
+        },
+        {
+          "name": "block_ratio_distribution",
+          "unit": "ratio",
+          "definition": "Compression ratios per declared independent block"
+        }
+      ],
+      "matched_invariants": [
+        "canonical decoded payload",
+        "order",
+        "shape and dtype for redundancy controls"
+      ],
+      "mechanisms": [
+        "transfer bytes",
+        "decode compute",
+        "cache capacity",
+        "resource contention"
+      ],
+      "confounders": [
+        "lossy changes",
+        "block policy",
+        "caching",
+        "codec placement",
+        "encoding amortization"
+      ],
+      "source_ids": [
+        "S10",
+        "S14",
+        "S15",
+        "S16"
+      ],
+      "transition_ids": [
+        "BT-16",
+        "BT-17",
+        "BT-22",
+        "BT-23"
+      ]
+    },
+    {
+      "id": "DP-08",
+      "name": "Ordering and locality",
+      "core": false,
+      "stage": [
+        "access_trace",
+        "execution_policy"
+      ],
+      "metrics": [
+        {
+          "name": "reuse_distance",
+          "unit": "distinct_keys",
+          "definition": "Distinct keys since last occurrence; first access is separate"
+        },
+        {
+          "name": "interarrival_gap",
+          "unit": "requests_or_seconds",
+          "definition": "Gap between occurrences with unit declared"
+        },
+        {
+          "name": "run_lengths",
+          "unit": "requests",
+          "definition": "Consecutive identical or grouped keys under a specified rule"
+        },
+        {
+          "name": "order_provenance",
+          "unit": "description",
+          "definition": "Chronological, shuffled, grouped, partitioned or transformed order"
+        }
+      ],
+      "matched_invariants": [
+        "exact record/request multiset"
+      ],
+      "mechanisms": [
+        "cache reuse",
+        "batch padding",
+        "storage reads",
+        "compression"
+      ],
+      "confounders": [
+        "training trajectory",
+        "online feasibility",
+        "trace truncation",
+        "cache initial state"
+      ],
+      "source_ids": [
+        "S05",
+        "S09",
+        "S11",
+        "S14"
+      ],
+      "transition_ids": [
+        "BT-03",
+        "BT-22",
+        "BT-27",
+        "BT-31"
+      ]
+    },
+    {
+      "id": "DP-09",
+      "name": "Dimensionality and layout",
+      "core": false,
+      "stage": [
+        "representation"
+      ],
+      "metrics": [
+        {
+          "name": "feature_width",
+          "unit": "elements",
+          "definition": "Dense feature or embedding width at the consuming operator"
+        },
+        {
+          "name": "strides",
+          "unit": "bytes_or_elements",
+          "definition": "Actual tensor strides with unit explicit"
+        },
+        {
+          "name": "dtype",
+          "unit": "type",
+          "definition": "Stored and compute types separately"
+        },
+        {
+          "name": "conversion_frequency",
+          "unit": "conversions_per_job",
+          "definition": "When materialization or format conversion occurs"
+        }
+      ],
+      "matched_invariants": [
+        "logical values",
+        "shape",
+        "precision"
+      ],
+      "mechanisms": [
+        "vectorization",
+        "coalescing",
+        "materialization",
+        "kernel choice"
+      ],
+      "confounders": [
+        "hidden copies",
+        "alignment",
+        "unsupported operators"
+      ],
+      "source_ids": [
+        "S05",
+        "S06"
+      ],
+      "transition_ids": [
+        "BT-02",
+        "BT-05",
+        "BT-32"
+      ]
+    },
+    {
+      "id": "DP-10",
+      "name": "Numerical and statistical difficulty",
+      "core": false,
+      "stage": [
+        "logical_data",
+        "learning_or_solver"
+      ],
+      "metrics": [
+        {
+          "name": "conditioning",
+          "unit": "condition_number",
+          "definition": "Matrix/norm/estimator and regularization specified"
+        },
+        {
+          "name": "stopping_tolerance",
+          "unit": "declared_error_unit",
+          "definition": "Residual, prediction or quality stopping rule"
+        },
+        {
+          "name": "label_distribution",
+          "unit": "counts_or_probabilities",
+          "definition": "Class counts and missing-label treatment"
+        },
+        {
+          "name": "work_to_quality",
+          "unit": "updates_tokens_or_iterations",
+          "definition": "Work until the common quality target is reached"
+        }
+      ],
+      "matched_invariants": [
+        "dimensions",
+        "tolerance or target quality",
+        "algorithm family"
+      ],
+      "mechanisms": [
+        "iteration count",
+        "convergence",
+        "learned structure"
+      ],
+      "confounders": [
+        "hyperparameter tuning",
+        "preconditioning",
+        "seeds",
+        "changed task"
+      ],
+      "source_ids": [
+        "S19"
+      ],
+      "transition_ids": [
+        "BT-21",
+        "BT-25"
+      ]
+    },
+    {
+      "id": "DP-11",
+      "name": "Model-conditioned routing",
+      "core": false,
+      "stage": [
+        "model_conditioned_trace"
+      ],
+      "metrics": [
+        {
+          "name": "expert_load_distribution",
+          "unit": "tokens_per_expert",
+          "definition": "Per layer/step/rank, including shared experts separately"
+        },
+        {
+          "name": "distinct_experts",
+          "unit": "experts",
+          "definition": "Union activated over a declared token window"
+        },
+        {
+          "name": "routing_consistency",
+          "unit": "declared_ratio",
+          "definition": "Repeat/overlap statistic with exact window and definition"
+        },
+        {
+          "name": "remote_routing_fraction",
+          "unit": "fraction",
+          "definition": "Token-expert assignments crossing the declared device/node boundary"
+        }
+      ],
+      "matched_invariants": [
+        "checkpoint",
+        "length distribution",
+        "tokenizer",
+        "decoding policy",
+        "placement"
+      ],
+      "mechanisms": [
+        "expert reuse",
+        "load imbalance",
+        "communication",
+        "offload"
+      ],
+      "confounders": [
+        "domain composition",
+        "routing implementation",
+        "generated lengths",
+        "capacity policy"
+      ],
+      "source_ids": [
+        "S17",
+        "S18"
+      ],
+      "transition_ids": [
+        "BT-12",
+        "BT-13",
+        "BT-27"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+$ C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\.venv\Scripts\python.exe -m hardware_benchmark cnn validate C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\docs\examples\cnn-size-plan.json
+{
+  "plan": {
+    "format": "cnn-plan-1",
+    "question": "How do image dimensions change fixed-epoch CNN training and held-out quality?",
+    "varied_axes": [
+      "rows",
+      "columns"
+    ],
+    "trials": 2,
+    "cases": [
+      {
+        "name": "images-8",
+        "config": {
+          "rows": 8,
+          "columns": 8,
+          "examples": 64,
+          "evaluation_examples": 64,
+          "seed": 42,
+          "model_seed": 7,
+          "epochs": 20,
+          "batch_size": 16,
+          "learning_rate": 0.5
+        }
+      },
+      {
+        "name": "images-12",
+        "config": {
+          "rows": 12,
+          "columns": 12,
+          "examples": 64,
+          "evaluation_examples": 64,
+          "seed": 42,
+          "model_seed": 7,
+          "epochs": 20,
+          "batch_size": 16,
+          "learning_rate": 0.5
+        }
+      }
+    ]
+  },
+  "plan_sha256": "73fe67340ed7949c2fe377ca14a75c953ca51cb641d2c8100a2c3d74323aeab7",
+  "workload": "numpy-cnn-sgd-1",
+  "dataset_recipe": "lines-1",
+  "target": "cpu",
+  "dtype": "float64",
+  "trial_count": 4,
+  "cases": [
+    {
+      "name": "images-8",
+      "convolution_multiply_adds": 5640192,
+      "managed_bytes_estimate": 565248,
+      "updates_per_trial": 80,
+      "parameter_count": 50
+    },
+    {
+      "name": "images-12",
+      "convolution_multiply_adds": 15667200,
+      "managed_bytes_estimate": 1417216,
+      "updates_per_trial": 80,
+      "parameter_count": 50
+    }
+  ],
+  "hard_timeout_seconds": null,
+  "effective_thread_count": null,
+  "memory_limit_enforced": false
+}
+
+exit_code=0

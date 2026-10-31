@@ -1,0 +1,54 @@
+{
+  "status": "synthetic_analytical_examples_not_measurements",
+  "factorial": {
+    "latency_ms": {
+      "H1_S1": 100,
+      "H1_S2": 60,
+      "H2_S1": 80,
+      "H2_S2": 30
+    },
+    "hardware_speedup_under_S1": 1.25,
+    "hardware_speedup_under_S2": 2.0,
+    "software_speedup_on_H1": 1.6666666666666667,
+    "software_speedup_on_H2": 2.6666666666666665,
+    "ratio_of_software_speedups": 1.5999999999999999
+  },
+  "compile_break_even": {
+    "baseline_setup_s": 0,
+    "candidate_setup_s": 30,
+    "baseline_request_s": 0.1,
+    "candidate_request_s": 0.04,
+    "equal_total_time_requests": 500,
+    "interpretation": "Candidate is strictly faster only above 500 requests under this constant-cost model"
+  },
+  "fallback_amdahl": {
+    "baseline_serial_fraction_cpu": 0.2,
+    "accelerator_region_speedup": 4,
+    "result_speedup_without_extra_transfer": 2.5,
+    "extra_serial_transfer_fraction": 0.1,
+    "result_with_extra_transfer": 2,
+    "assumption": "Serial normalized model; not an estimate from node counts"
+  },
+  "overlap": {
+    "compute_interval_ms": [
+      0,
+      10
+    ],
+    "copy_interval_ms": [
+      6,
+      14
+    ],
+    "sum_event_durations_ms": 18,
+    "union_elapsed_ms": 14,
+    "interpretation": "Summed event duration overcounts elapsed time when events overlap"
+  },
+  "energy_boundary": {
+    "configuration_A_board_j": 10,
+    "configuration_A_other_system_j": 20,
+    "configuration_B_board_j": 15,
+    "configuration_B_other_system_j": 5,
+    "configuration_A_total_j": 30,
+    "configuration_B_total_j": 20,
+    "interpretation": "Board-only and whole-system rankings can reverse; additive components here are stipulated"
+  }
+}

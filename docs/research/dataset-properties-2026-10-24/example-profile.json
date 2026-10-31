@@ -1,0 +1,45 @@
+{
+  "profile_id": "synthetic-lengths-uniform-4x256",
+  "status": "analytical_example",
+  "dataset": {
+    "name": "Four declared sequence lengths",
+    "revision": "1",
+    "subset": "all four lengths",
+    "transformations": []
+  },
+  "size_vector": {},
+  "properties": {
+    "DP-04": {
+      "useful_tokens": {
+        "status": "analytical",
+        "value": 1024,
+        "unit": "tokens",
+        "method": "four lengths of 256; batch padded to maximum",
+        "stage": "execution_policy"
+      },
+      "sum_squared_lengths": {
+        "status": "analytical",
+        "value": 262144,
+        "unit": "token_pairs",
+        "method": "four lengths of 256; batch padded to maximum",
+        "stage": "execution_policy"
+      },
+      "padded_slots": {
+        "status": "analytical",
+        "value": 1024,
+        "unit": "token_slots",
+        "method": "four lengths of 256; batch padded to maximum",
+        "stage": "execution_policy"
+      }
+    }
+  },
+  "execution_context": {
+    "model": null,
+    "tokenizer": "not applicable; lengths declared directly"
+  },
+  "provenance": {
+    "method": "integer arithmetic",
+    "hardware_benchmark": false,
+    "artifact": "analytical-examples.json"
+  }
+}

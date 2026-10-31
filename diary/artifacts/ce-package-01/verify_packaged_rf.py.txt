@@ -1,0 +1,145 @@
+"""Development-machine native extracted-bundle checks, not clean-machine certification."""
+from pathlib import Path
+import hashlib
+import json
+import os
+import shutil
+import subprocess
+import sys
+import time
+import zipfile
+
+repo = Path(r"C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026")
+out = repo / "diary/artifacts/ce-package-01"
+out.mkdir(parents=True, exist_ok=True)
+verification = repo / "dist/ce-package-01-extracted verification"
+verification.mkdir(exist_ok=False)
+archive = repo / "dist/ce-package-01-build/HardwareBenchmark-Windows-x64.zip"
+with zipfile.ZipFile(archive) as z:
+    z.extractall(verification / "first install")
+app = verification / "first install/HardwareBenchmark"
+cli = app / "HardwareBenchmarkCLI.exe"
+gui = app / "HardwareBenchmark.exe"
+cwd = verification / "unrelated working folder"
+cwd.mkdir()
+env = dict(os.environ)
+for key in ("PYTHONPATH", "PYTHONHOME", "VIRTUAL_ENV"):
+    env.pop(key, None)
+env["PATH"] = str(Path(os.environ["SystemRoot"]) / "System32") + ";" + os.environ["SystemRoot"]
+records = []
+def hashes(folder):
+    return {str(p.relative_to(folder)): hashlib.sha256(p.read_bytes()).hexdigest()
+            for p in folder.rglob("*") if p.is_file()} if folder.exists() else {}
+prior_roots = [Path.home() / "HardwareBenchmark/Profiles",
+               repo / "diary/artifacts/ce-cli-01", repo / "diary/artifacts/ce-desktop-01"]
+before = {str(p): hashes(p) for p in prior_roots}
+bundle_before = hashes(app)
+def command(args, expected=0, exe=cli):
+    completed = subprocess.run([str(exe), *args], cwd=cwd, env=env,
+        capture_output=True, text=True, timeout=120, creationflags=subprocess.CREATE_NO_WINDOW)
+    records.append({"executable": str(exe), "arguments": args, "exit_code": completed.returncode,
+                    "stdout": completed.stdout, "stderr": completed.stderr})
+    (out / "commands.json").write_text(json.dumps(records, indent=2), encoding="utf-8")
+    assert completed.returncode == expected, records[-1]
+    return completed
+user_data = out / "user data"
+user_data.mkdir()
+profile = user_data / "repeatability.json"
+command(["rf-profile", "list"])
+command(["rf-profile", "export-preset", "repeatability", "--output", str(profile)])
+command(["rf-profile", "validate", str(profile)])
+preview = json.loads(command(["rf-experiment", "preview", str(profile)]).stdout)
+native = user_data / "console run"
+command(["rf-experiment", "run", str(profile), "--output-dir", str(native),
+         "--host-label", "development-machine-packaged", "--source-revision", "private-revision-048-working-package"])
+summary = json.loads((native / "reports/summary.json").read_text(encoding="utf-8"))
+assert summary["coverage"] == {"ok": 6}
+rebuilt = user_data / "offline rebuilt"
+command(["rf-experiment", "export", str(native / "evidence"), "--output-dir", str(rebuilt)])
+for name in ("summary.json", "report.md", "report.html"):
+    assert (native / "reports" / name).read_bytes() == (rebuilt / name).read_bytes()
+invalid = user_data / "invalid profile.json"
+invalid.write_text('{"format":"rf_experiment_profile","version":"999"}', encoding="utf-8")
+command(["rf-profile", "validate", str(invalid)], 2)
+command(["rf-profile", "export-preset", "default", "--output", str(profile)], 1)
+command(["--rows", "16", "--columns", "16", "--output-dir", str(user_data / "legacy cpu")])
+
+# Default packaged GUI worker: no visible-window claim.
+from hardware_benchmark.desktop.session import new_session
+legacy = new_session(user_data / "legacy desktop")
+command(["--worker", str(legacy)], exe=gui)
+assert json.loads((legacy / "outcome.json").read_text())["status"] == "completed"
+
+# Same GUI ProfileEditor/CustomController used by Tk, with the extracted GUI as its child.
+# Parent is the source test driver; children and all numerical work are frozen.
+from hardware_benchmark.desktop.profiles import ProfileEditor
+from hardware_benchmark.desktop.custom_controller import CustomController
+editor = ProfileEditor()
+editor.load(profile)
+plan = editor.preview()
+assert plan.wire() == preview["plan"]
+old_executable = sys.executable
+old_frozen = getattr(sys, "frozen", None)
+old_cwd = Path.cwd()
+old_environment = dict(os.environ)
+gui_runs = []
+try:
+    sys.executable = str(gui)
+    sys.frozen = True
+    os.environ.clear()
+    os.environ.update(env)
+    os.chdir(cwd)
+    for action in ("complete", "cancel", "force"):
+        controller = CustomController()
+        path = controller.start(user_data / f"gui {action}", plan)
+        if action == "cancel":
+            controller.cancel()
+        elif action == "force":
+            controller.stop_now()
+        deadline = time.monotonic() + 120
+        while controller.active and time.monotonic() < deadline:
+            controller.poll()
+            time.sleep(0.05)
+        assert not controller.active
+        expected = "completed" if action == "complete" else "cancelled"
+        assert controller.outcome["status"] == expected, controller.outcome
+        report = json.loads((path / "reports/summary.json").read_text(encoding="utf-8"))
+        assert len(report["trials"]) == 6
+        assert json.loads((path / "evidence/plan.json").read_text()) == plan.wire()
+        if action == "complete":
+            assert report["coverage"] == {"ok": 6}
+        gui_runs.append({"action": action, "path": str(path), "outcome": controller.outcome})
+finally:
+    sys.executable = old_executable
+    if old_frozen is None:
+        del sys.frozen
+    else:
+        sys.frozen = old_frozen
+    os.chdir(old_cwd)
+    os.environ.clear()
+    os.environ.update(old_environment)
+
+# Replacement via a fresh sibling extraction, leaving user-owned storage untouched.
+user_before = hashes(user_data)
+with zipfile.ZipFile(archive) as z:
+    z.extractall(verification / "replacement install")
+replacement = verification / "replacement install/HardwareBenchmark/HardwareBenchmarkCLI.exe"
+command(["rf-profile", "validate", str(profile)], exe=replacement)
+assert hashes(user_data) == user_before
+assert hashes(app) == bundle_before
+assert {str(p): hashes(p) for p in prior_roots} == before
+result = {
+    "archive": str(archive), "archive_sha256": hashlib.sha256(archive.read_bytes()).hexdigest(),
+    "extracted_app": str(app), "cwd": str(cwd), "PATH": env["PATH"],
+    "python_on_test_path": shutil.which("python", path=env["PATH"]),
+    "native_console_coverage": summary["coverage"], "gui_controller_driver": "source",
+    "gui_numerical_workers": "native extracted windowed executable", "gui_runs": gui_runs,
+    "equivalent_plans": True, "offline_exports_byte_identical": True,
+    "user_data_survived_replacement": True, "prior_profiles_evidence_unchanged": True,
+    "bundle_unchanged_by_execution": True,
+    "limitations": ["development machine only", "no visible packaged-window review",
+                    "no browser reopening verified; offline regeneration verified",
+                    "no clean-machine or cross-platform claim"],
+}
+(out / "native-acceptance.json").write_text(json.dumps(result, indent=2), encoding="utf-8")
+print(json.dumps(result, indent=2))

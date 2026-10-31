@@ -1,0 +1,4 @@
+$ C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\.venv\Scripts\python.exe -m hardware_benchmark cnn summarize C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\diary\artifacts\cnn-experiment-01\native-run --output-dir C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\diary\artifacts\cnn-experiment-01\offline-export
+{"status": "ok", "summary": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\diary\\artifacts\\cnn-experiment-01\\offline-export\\summary.json"}
+
+exit_code=0

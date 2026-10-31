@@ -1,0 +1,225 @@
+{
+  "status": "analytical_examples_not_hardware_measurements",
+  "assumptions": [
+    "Independent attention sequences; full or ideal causal interaction counts",
+    "Rectangular image padding to per-batch maximum height and width",
+    "Simple undirected graphs; each node a seed; up to two distinct neighbors",
+    "Compression uses hypothetical rates and serial transfer plus decode",
+    "Static cache of top-frequency equal-size keys; no cold-start overhead",
+    "Simple CSR/ELLPACK storage accounting, not a library allocation measurement"
+  ],
+  "sequence_lengths": [
+    {
+      "lengths": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "sequences": 4,
+      "useful_tokens": 1024,
+      "full_attention_pairs": 262144,
+      "causal_attention_pairs": 131584,
+      "padded_token_slots": 1024
+    },
+    {
+      "lengths": [
+        128,
+        128,
+        128,
+        640
+      ],
+      "sequences": 4,
+      "useful_tokens": 1024,
+      "full_attention_pairs": 458752,
+      "causal_attention_pairs": 229888,
+      "padded_token_slots": 2560
+    }
+  ],
+  "image_geometry": [
+    {
+      "shapes_HW": [
+        [
+          256,
+          256
+        ],
+        [
+          256,
+          256
+        ]
+      ],
+      "useful_pixels": 131072,
+      "padded_pixel_slots": 131072
+    },
+    {
+      "shapes_HW": [
+        [
+          128,
+          512
+        ],
+        [
+          512,
+          128
+        ]
+      ],
+      "useful_pixels": 131072,
+      "padded_pixel_slots": 524288
+    }
+  ],
+  "graph_sampling": [
+    {
+      "nodes": 6,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "degrees": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "fanout_cap": 2,
+      "selected_seed_neighbor_incidences": 12
+    },
+    {
+      "nodes": 6,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "degrees": [
+        5,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "fanout_cap": 2,
+      "selected_seed_neighbor_incidences": 9
+    }
+  ],
+  "compression": [
+    {
+      "decoded_bytes": 1073741824,
+      "ratio": 4,
+      "decode_bytes_per_s": 2000000000.0,
+      "link_bytes_per_s": 1000000000.0,
+      "raw_s": 1.073741824,
+      "compressed_serial_s": 0.8053063680000001,
+      "required_decode_rate_for_benefit": 1333333333.3333333
+    },
+    {
+      "decoded_bytes": 1073741824,
+      "ratio": 4,
+      "decode_bytes_per_s": 2000000000.0,
+      "link_bytes_per_s": 10000000000.0,
+      "raw_s": 0.1073741824,
+      "compressed_serial_s": 0.5637144576,
+      "required_decode_rate_for_benefit": 13333333333.333334
+    }
+  ],
+  "sparse_storage": [
+    {
+      "row_nnz": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "dimensions": [
+        4,
+        8
+      ],
+      "nnz": 8,
+      "CSR_bytes_FP32_int32": 84,
+      "simple_ELLPACK_entry_slots": 8
+    },
+    {
+      "row_nnz": [
+        1,
+        1,
+        1,
+        5
+      ],
+      "dimensions": [
+        4,
+        8
+      ],
+      "nnz": 8,
+      "CSR_bytes_FP32_int32": 84,
+      "simple_ELLPACK_entry_slots": 20
+    }
+  ],
+  "static_cache": {
+    "keys": 1000,
+    "cached_keys": 100,
+    "uniform_hit_probability": 0.1,
+    "concentrated_hit_probability": 0.9,
+    "miss_ratio_uniform_to_concentrated": 9
+  },
+  "uniform_expected_unique": [
+    {
+      "cardinality": 100,
+      "draws": 1000,
+      "expected_unique": 99.99568287525892
+    },
+    {
+      "cardinality": 1000,
+      "draws": 1000,
+      "expected_unique": 632.3045752290359
+    },
+    {
+      "cardinality": 10000,
+      "draws": 1000,
+      "expected_unique": 951.6710644145373
+    }
+  ]
+}

@@ -1,0 +1,949 @@
+[
+  {
+    "label": "initial-status",
+    "command": [
+      "git",
+      "status",
+      "--short",
+      "--branch"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 0.08551836013793945
+  },
+  {
+    "label": "revision",
+    "command": [
+      "git",
+      "rev-parse",
+      "HEAD"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 0.07151103019714355
+  },
+  {
+    "label": "environment",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv\\Scripts\\python.exe",
+      "-c",
+      "import platform,sys,os,json; print(json.dumps(dict(python=sys.version,executable=sys.executable,platform=platform.platform(),machine=platform.machine(),processor_architecture=os.environ.get(\"PROCESSOR_ARCHITECTURE\"),processor_architew6432=os.environ.get(\"PROCESSOR_ARCHITEW6432\")),indent=2))"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 0.2477409839630127
+  },
+  {
+    "label": "development-packages",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv\\Scripts\\python.exe",
+      "-m",
+      "pip",
+      "freeze"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 1.348524808883667
+  },
+  {
+    "label": "source-archive",
+    "command": [
+      "git",
+      "archive",
+      "--format=zip",
+      "--output",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\source-private-revision-028.zip",
+      "private-revision-028"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 1.2482030391693115
+  },
+  {
+    "label": "pytest",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv\\Scripts\\python.exe",
+      "-m",
+      "pytest",
+      "-q"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 77.92088294029236
+  },
+  {
+    "label": "create-clean-core",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv\\Scripts\\python.exe",
+      "-m",
+      "venv",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\clean-core"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 8.39237093925476
+  },
+  {
+    "label": "pyright",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv\\Scripts\\python.exe",
+      "-m",
+      "pyright"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 6.094215154647827
+  },
+  {
+    "label": "ruff",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv\\Scripts\\python.exe",
+      "-m",
+      "ruff",
+      "check",
+      "."
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 0.7729101181030273
+  },
+  {
+    "label": "ruff-format",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv\\Scripts\\python.exe",
+      "-m",
+      "ruff",
+      "format",
+      "--check",
+      "."
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 0.2989542484283447
+  },
+  {
+    "label": "install-clean-core",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\clean-core\\Scripts\\python.exe",
+      "-m",
+      "pip",
+      "install",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\source-snapshot"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 15.836988925933838
+  },
+  {
+    "label": "clean-core-packages",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\clean-core\\Scripts\\python.exe",
+      "-m",
+      "pip",
+      "freeze"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 0.6028742790222168
+  },
+  {
+    "label": "clean-core-pip-check",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\clean-core\\Scripts\\python.exe",
+      "-m",
+      "pip",
+      "check"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 0.5896861553192139
+  },
+  {
+    "label": "core-isolation",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\clean-core\\Scripts\\python.exe",
+      "-c",
+      "import hardware_benchmark,importlib.util,json; print(json.dumps(dict(module=hardware_benchmark.__file__,sklearn=importlib.util.find_spec(\"sklearn\") is not None,torch=importlib.util.find_spec(\"torch\") is not None))); assert importlib.util.find_spec(\"sklearn\") is None; assert importlib.util.find_spec(\"torch\") is None"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 0.10904955863952637
+  },
+  {
+    "label": "core-native",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\clean-core\\Scripts\\python.exe",
+      "-m",
+      "hardware_benchmark",
+      "--rows",
+      "128",
+      "--columns",
+      "128",
+      "--seed",
+      "42",
+      "--output-dir",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\core-runs"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 4.3344035148620605
+  },
+  {
+    "label": "core-export",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\clean-core\\Scripts\\python.exe",
+      "-m",
+      "hardware_benchmark",
+      "export",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\core-runs\\cpu-baseline-2026-10-24_22-48-08-757247Z-8c624cab-9680-457d-951a-7b31b34aaac9.json",
+      "--output",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\core-report.md"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 0.37453579902648926
+  },
+  {
+    "label": "core-collision",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\clean-core\\Scripts\\python.exe",
+      "-m",
+      "hardware_benchmark",
+      "export",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\core-runs\\cpu-baseline-2026-10-24_22-48-08-757247Z-8c624cab-9680-457d-951a-7b31b34aaac9.json",
+      "--output",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\core-report.md"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 1,
+    "expected_exit": 1,
+    "seconds": 0.36241936683654785
+  },
+  {
+    "label": "core-invalid",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\clean-core\\Scripts\\python.exe",
+      "-m",
+      "hardware_benchmark",
+      "--rows",
+      "0"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 2,
+    "expected_exit": 2,
+    "seconds": 0.3377552032470703
+  },
+  {
+    "label": "core-comparison",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\clean-core\\Scripts\\python.exe",
+      "-m",
+      "hardware_benchmark",
+      "compare-cpu",
+      "--host-label",
+      "release-development-host",
+      "--source-revision",
+      "private-revision-028",
+      "--output-dir",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\core-comparisons"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 8.0698561668396
+  },
+  {
+    "label": "core-reopen",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\clean-core\\Scripts\\python.exe",
+      "-m",
+      "hardware_benchmark",
+      "summarize-cpu",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\core-comparisons\\cpu-comparison-717bc0f0-a343-44d9-88de-a54110982930",
+      "--output-dir",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\core-reopened"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 0.3735229969024658
+  },
+  {
+    "label": "create-clean-ml",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv\\Scripts\\python.exe",
+      "-m",
+      "venv",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\clean-ml"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 6.164875268936157
+  },
+  {
+    "label": "install-clean-ml",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\clean-ml\\Scripts\\python.exe",
+      "-m",
+      "pip",
+      "install",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\source-snapshot[ml]"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 40.77094602584839
+  },
+  {
+    "label": "clean-ml-packages",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\clean-ml\\Scripts\\python.exe",
+      "-m",
+      "pip",
+      "freeze"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 0.63686203956604
+  },
+  {
+    "label": "clean-ml-pip-check",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\clean-ml\\Scripts\\python.exe",
+      "-m",
+      "pip",
+      "check"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 0.59256911277771
+  },
+  {
+    "label": "rf-create-help",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\clean-ml\\Scripts\\python.exe",
+      "-m",
+      "hardware_benchmark",
+      "rf-profile",
+      "create",
+      "--help"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 0.9177188873291016
+  },
+  {
+    "label": "rf-list",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\clean-ml\\Scripts\\python.exe",
+      "-m",
+      "hardware_benchmark",
+      "rf-profile",
+      "list"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 0.39920878410339355
+  },
+  {
+    "label": "rf-create",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\clean-ml\\Scripts\\python.exe",
+      "-m",
+      "hardware_benchmark",
+      "rf-profile",
+      "create",
+      "--name",
+      "Release acceptance",
+      "--sizes",
+      "1024",
+      "4096",
+      "--trials",
+      "3",
+      "--output",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\rf acceptance profile.json"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 0.40642714500427246
+  },
+  {
+    "label": "rf-preview",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\clean-ml\\Scripts\\python.exe",
+      "-m",
+      "hardware_benchmark",
+      "rf-experiment",
+      "preview",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\rf acceptance profile.json"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 0.42825746536254883
+  },
+  {
+    "label": "rf-native",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\clean-ml\\Scripts\\python.exe",
+      "-m",
+      "hardware_benchmark",
+      "rf-experiment",
+      "run",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\rf acceptance profile.json",
+      "--output-dir",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\rf-native",
+      "--host-label",
+      "release-development-host",
+      "--source-revision",
+      "private-revision-028"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 12.33187985420227
+  },
+  {
+    "label": "rf-core-reopen",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\clean-core\\Scripts\\python.exe",
+      "-m",
+      "hardware_benchmark",
+      "rf-experiment",
+      "export",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\rf-native\\evidence",
+      "--output-dir",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\rf-core-reopened"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 0.5984981060028076
+  },
+  {
+    "label": "rf-default",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\clean-ml\\Scripts\\python.exe",
+      "-m",
+      "hardware_benchmark",
+      "compare-rf",
+      "--host-label",
+      "release-development-host",
+      "--source-revision",
+      "private-revision-028",
+      "--output-dir",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\rf-default"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 5.9146411418914795
+  },
+  {
+    "label": "package-cpu",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\fresh extracted package\\HardwareBenchmark\\HardwareBenchmarkCLI.exe",
+      "--rows",
+      "128",
+      "--columns",
+      "128",
+      "--output-dir",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\package-cpu"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 1.7705473899841309
+  },
+  {
+    "label": "package-cnn-list",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\fresh extracted package\\HardwareBenchmark\\HardwareBenchmarkCLI.exe",
+      "cnn-profile",
+      "list"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 0.6997137069702148
+  },
+  {
+    "label": "package-rf-list",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\fresh extracted package\\HardwareBenchmark\\HardwareBenchmarkCLI.exe",
+      "rf-profile",
+      "list"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 0.39696598052978516
+  },
+  {
+    "label": "build-current",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Scripts\\python.exe",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\tools\\build_desktop.py",
+      "--cnn",
+      "--output",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\dist\\release-2026-10-25"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 228.00201225280762
+  },
+  {
+    "label": "package-no-python-on-path",
+    "command": [
+      "C:\\Windows\\System32\\where.exe",
+      "python"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 1,
+    "expected_exit": 1,
+    "seconds": 0.041748762130737305
+  },
+  {
+    "label": "current-package-cpu",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\current extracted package\\HardwareBenchmark\\HardwareBenchmarkCLI.exe",
+      "--rows",
+      "128",
+      "--columns",
+      "128",
+      "--output-dir",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\current-package-cpu"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 1.7299189567565918
+  },
+  {
+    "label": "package-rf-preview",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\current extracted package\\HardwareBenchmark\\HardwareBenchmarkCLI.exe",
+      "rf-experiment",
+      "preview",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\rf acceptance profile.json"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 0.6285457611083984
+  },
+  {
+    "label": "package-rf-native",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\current extracted package\\HardwareBenchmark\\HardwareBenchmarkCLI.exe",
+      "rf-experiment",
+      "run",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\rf acceptance profile.json",
+      "--output-dir",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\package-rf",
+      "--host-label",
+      "release-development-host",
+      "--source-revision",
+      "build-source-matched-private-revision-028"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 7.820717096328735
+  },
+  {
+    "label": "cnn-source-packages",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Scripts\\python.exe",
+      "-m",
+      "pip",
+      "freeze"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 0.8754756450653076
+  },
+  {
+    "label": "cnn-source-native",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Scripts\\python.exe",
+      "-m",
+      "hardware_benchmark",
+      "cnn-experiment",
+      "run",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\cnn acceptance profile.json",
+      "--output",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\source-cnn"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 16.847875595092773
+  },
+  {
+    "label": "package-cnn-preview",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\current extracted package\\HardwareBenchmark\\HardwareBenchmarkCLI.exe",
+      "cnn-experiment",
+      "preview",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\cnn acceptance profile.json"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 0.47661828994750977
+  },
+  {
+    "label": "package-cnn-native",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\current extracted package\\HardwareBenchmark\\HardwareBenchmarkCLI.exe",
+      "cnn-experiment",
+      "run",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\cnn acceptance profile.json",
+      "--output",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\package-cnn"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 14.64564299583435
+  },
+  {
+    "label": "cnn-core-reopen",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\clean-core\\Scripts\\python.exe",
+      "-m",
+      "hardware_benchmark",
+      "cnn-experiment",
+      "export",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\package-cnn\\evidence",
+      "--output",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\cnn-core-reopened"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 0.5750901699066162
+  },
+  {
+    "label": "package-cnn-collision",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\current extracted package\\HardwareBenchmark\\HardwareBenchmarkCLI.exe",
+      "cnn-experiment",
+      "run",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\cnn acceptance profile.json",
+      "--output",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\package-cnn"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 2,
+    "expected_exit": 2,
+    "seconds": 0.4116630554199219
+  },
+  {
+    "label": "package-invalid",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\current extracted package\\HardwareBenchmark\\HardwareBenchmarkCLI.exe",
+      "--rows",
+      "0"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 2,
+    "expected_exit": 2,
+    "seconds": 0.39739155769348145
+  },
+  {
+    "label": "repaired-pytest",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv\\Scripts\\python.exe",
+      "-m",
+      "pytest",
+      "-q"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 68.88019800186157
+  },
+  {
+    "label": "repaired-pyright",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv\\Scripts\\python.exe",
+      "-m",
+      "pyright"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 5.164322376251221
+  },
+  {
+    "label": "repaired-ruff",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv\\Scripts\\python.exe",
+      "-m",
+      "ruff",
+      "check",
+      "."
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 0.1907641887664795
+  },
+  {
+    "label": "repaired-ruff-format",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv\\Scripts\\python.exe",
+      "-m",
+      "ruff",
+      "format",
+      "--check",
+      "."
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 0.18990397453308105
+  },
+  {
+    "label": "build-repaired",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Scripts\\python.exe",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\tools\\build_desktop.py",
+      "--cnn",
+      "--output",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\dist\\release-2026-10-25-r2"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 175.2602093219757
+  },
+  {
+    "label": "repaired-package-cpu",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\repaired extracted package\\HardwareBenchmark\\HardwareBenchmarkCLI.exe",
+      "--rows",
+      "128",
+      "--columns",
+      "128",
+      "--output-dir",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\repaired-cpu"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 2.077179431915283
+  },
+  {
+    "label": "repaired-package-rf",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\repaired extracted package\\HardwareBenchmark\\HardwareBenchmarkCLI.exe",
+      "rf-experiment",
+      "run",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\rf acceptance profile.json",
+      "--output-dir",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\repaired-rf",
+      "--host-label",
+      "release-development-host",
+      "--source-revision",
+      "private-revision-028-plus-label-repair"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 8.491446018218994
+  },
+  {
+    "label": "repaired-package-cnn",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\repaired extracted package\\HardwareBenchmark\\HardwareBenchmarkCLI.exe",
+      "cnn-experiment",
+      "run",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\cnn acceptance profile.json",
+      "--output",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\repaired-cnn"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 12.844393491744995
+  },
+  {
+    "label": "repaired-cnn-core-reopen",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\clean-core\\Scripts\\python.exe",
+      "-m",
+      "hardware_benchmark",
+      "cnn-experiment",
+      "export",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\repaired-cnn\\evidence",
+      "--output",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\repaired-cnn-reopened"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 0.6992032527923584
+  },
+  {
+    "label": "final-pytest",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv\\Scripts\\python.exe",
+      "-m",
+      "pytest",
+      "-q"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 67.47546696662903
+  },
+  {
+    "label": "final-pyright",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv\\Scripts\\python.exe",
+      "-m",
+      "pyright"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 5.004644870758057
+  },
+  {
+    "label": "final-ruff",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv\\Scripts\\python.exe",
+      "-m",
+      "ruff",
+      "check",
+      "."
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 1.0166563987731934
+  },
+  {
+    "label": "final-ruff-format",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv\\Scripts\\python.exe",
+      "-m",
+      "ruff",
+      "format",
+      "--check",
+      "."
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 0.1999340057373047
+  },
+  {
+    "label": "build-final",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Scripts\\python.exe",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\tools\\build_desktop.py",
+      "--cnn",
+      "--output",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\dist\\release-2026-10-25-r3"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 209.18758249282837
+  },
+  {
+    "label": "final-package-cpu",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\final extracted package\\HardwareBenchmark\\HardwareBenchmarkCLI.exe",
+      "--rows",
+      "128",
+      "--columns",
+      "128",
+      "--output-dir",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\final-cpu"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 1.8470897674560547
+  },
+  {
+    "label": "final-package-rf",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\final extracted package\\HardwareBenchmark\\HardwareBenchmarkCLI.exe",
+      "rf-experiment",
+      "run",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\rf acceptance profile.json",
+      "--output-dir",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\final-rf",
+      "--host-label",
+      "release-development-host",
+      "--source-revision",
+      "private-revision-028-plus-profile-display-repair"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 7.613694667816162
+  },
+  {
+    "label": "final-package-cnn",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\final extracted package\\HardwareBenchmark\\HardwareBenchmarkCLI.exe",
+      "cnn-experiment",
+      "run",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\cnn acceptance profile.json",
+      "--output",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\final-cnn"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 11.227015256881714
+  },
+  {
+    "label": "final-cnn-core-reopen",
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\clean-core\\Scripts\\python.exe",
+      "-m",
+      "hardware_benchmark",
+      "cnn-experiment",
+      "export",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\final-cnn\\evidence",
+      "--output",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25\\final-cnn-reopened"
+    ],
+    "cwd": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\release-2026-10-25",
+    "exit_code": 0,
+    "expected_exit": 0,
+    "seconds": 1.1490058898925781
+  }
+]

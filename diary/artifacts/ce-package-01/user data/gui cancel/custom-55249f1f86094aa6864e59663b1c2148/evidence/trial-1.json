@@ -1,0 +1,18 @@
+{
+  "format": "rf_experiment_trial",
+  "version": "1.0",
+  "session_id": "e559be21-fac1-4591-b3bf-8996d5feec74",
+  "plan_sha256": "f131ea25dd832ee55175dae4f9f1a7006fca6e6d75e9a1056eb39fb7ec6dab30",
+  "slot": {
+    "index": 1,
+    "rows": 1024,
+    "repetition": 1,
+    "case_key": "91f6073dca337ed5425ebee790139190af0c0309e3bef4242e67a3fbb4b9d4eb"
+  },
+  "attempt_id": "96d4f776-0476-4922-a441-d5f82909578b",
+  "status": "not_run",
+  "phase": "pending",
+  "reason": "Run stopped",
+  "legacy_measurement": null,
+  "traceback": null
+}

@@ -1,0 +1,15 @@
+{
+  "property_families": 11,
+  "core_families": 7,
+  "metric_definitions": 60,
+  "experiments": 20,
+  "sources": 25,
+  "word_counts": {
+    "evidence-ledger.md": 1335,
+    "experiments.md": 1554,
+    "README.md": 292,
+    "report.md": 6610
+  },
+  "checks": "calculations, graph invariants, IDs, JSON parsing, profile structure, local links passed",
+  "not_checked": "external URL availability and full JSON Schema conformance"
+}

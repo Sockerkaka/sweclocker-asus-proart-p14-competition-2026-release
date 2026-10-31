@@ -1,0 +1,139 @@
+{
+  "format": "desktop_rf_session",
+  "version": "2.0",
+  "plan": {
+    "format": "rf_experiment_plan",
+    "version": "1.0",
+    "profile": {
+      "format": "rf_experiment_profile",
+      "version": "1.0",
+      "name": "Size repeatability",
+      "training_sizes": [
+        1024,
+        4096
+      ],
+      "trials_per_size": 3,
+      "fixed_recipe": {
+        "dtype": "float32",
+        "layout": "C",
+        "max_slots": 9,
+        "max_trials_per_size": 3,
+        "measurement": {
+          "dataset": "rf-linear-labels-v1",
+          "evaluation_rows": 2048,
+          "evaluation_seed": 43,
+          "features": 16,
+          "fits": 1,
+          "hard_timeout_seconds": null,
+          "managed_array_budget": 16777216,
+          "managed_array_estimate": {
+            "master_and_evaluation": 1198080,
+            "prepared_training": 1064960,
+            "validation_hash_sort_and_output_scratch": 4194304
+          },
+          "parameters": {
+            "bootstrap": true,
+            "ccp_alpha": 0.0,
+            "class_weight": null,
+            "criterion": "gini",
+            "max_depth": 8,
+            "max_features": "sqrt",
+            "max_leaf_nodes": null,
+            "max_samples": null,
+            "min_impurity_decrease": 0.0,
+            "min_samples_leaf": 1,
+            "min_samples_split": 2,
+            "min_weight_fraction_leaf": 0.0,
+            "monotonic_cst": null,
+            "n_estimators": 32,
+            "n_jobs": 1,
+            "oob_score": false,
+            "random_state": 314159,
+            "verbose": 0,
+            "warm_start": false
+          },
+          "policy": "rf-training-size-v1",
+          "prediction_samples": 5,
+          "prediction_warmups": 1,
+          "requested_device": "cpu",
+          "train_seed": 42,
+          "training_rows": [
+            1024,
+            4096,
+            16384
+          ],
+          "workload": "sklearn_random_forest_classifier:1.0"
+        },
+        "model": "RandomForestClassifier",
+        "order": "serial-round-major",
+        "policy": "rf-configurable-size-repeat-v1",
+        "required_runtime": {
+          "joblib": "1.6.0",
+          "scikit-learn": "1.9.1",
+          "scipy": "1.18.1",
+          "threadpoolctl": "3.7.0"
+        }
+      }
+    },
+    "profile_sha256": "610a456963b6e21b3913c18f10057e386839994432e1c4355ab2f1d1d5a0f69d",
+    "semantic_sha256": "f131ea25dd832ee55175dae4f9f1a7006fca6e6d75e9a1056eb39fb7ec6dab30",
+    "slots": [
+      {
+        "index": 1,
+        "rows": 1024,
+        "repetition": 1,
+        "case_key": "91f6073dca337ed5425ebee790139190af0c0309e3bef4242e67a3fbb4b9d4eb"
+      },
+      {
+        "index": 2,
+        "rows": 4096,
+        "repetition": 1,
+        "case_key": "1651b4e1d0343faf726932c20c0b3d9b510da00cc82b0802dd91aecdf846e2f0"
+      },
+      {
+        "index": 3,
+        "rows": 1024,
+        "repetition": 2,
+        "case_key": "91f6073dca337ed5425ebee790139190af0c0309e3bef4242e67a3fbb4b9d4eb"
+      },
+      {
+        "index": 4,
+        "rows": 4096,
+        "repetition": 2,
+        "case_key": "1651b4e1d0343faf726932c20c0b3d9b510da00cc82b0802dd91aecdf846e2f0"
+      },
+      {
+        "index": 5,
+        "rows": 1024,
+        "repetition": 3,
+        "case_key": "91f6073dca337ed5425ebee790139190af0c0309e3bef4242e67a3fbb4b9d4eb"
+      },
+      {
+        "index": 6,
+        "rows": 4096,
+        "repetition": 3,
+        "case_key": "1651b4e1d0343faf726932c20c0b3d9b510da00cc82b0802dd91aecdf846e2f0"
+      }
+    ],
+    "capability": {
+      "requested_target": "cpu",
+      "required_runtime": {
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1",
+        "joblib": "1.6.0",
+        "threadpoolctl": "3.7.0"
+      },
+      "status": "not_probed",
+      "reason": "Runtime rechecked in worker"
+    },
+    "estimates": {
+      "fits": 6,
+      "prediction_calls": 30,
+      "warmup_calls": 6,
+      "managed_array_bytes": 6457344,
+      "managed_array_budget": 16777216,
+      "process_memory_limit": null,
+      "hard_timeout_seconds": null
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "image": "cpu-reproduction.png",
+  "source": "benchmark_results\\release-2026-10-25\\core-comparisons\\cpu-comparison-717bc0f0-a343-44d9-88de-a54110982930",
+  "rows": [
+    {
+      "shape": [
+        128,
+        128
+      ],
+      "median_ms": 0.008100003469735384,
+      "samples": 5
+    },
+    {
+      "shape": [
+        512,
+        512
+      ],
+      "median_ms": 0.6807000027038157,
+      "samples": 5
+    },
+    {
+      "shape": [
+        1024,
+        1024
+      ],
+      "median_ms": 2.6863000239245594,
+      "samples": 5
+    }
+  ],
+  "kind": "Original table graphic derived from native evidence; not a UI screenshot",
+  "rights": "No third-party photographs, logos or external dataset images used; generated from project measurements",
+  "limits": "Owner must review publication rights and current form image requirements before submission"
+}

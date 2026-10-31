@@ -1,0 +1,31 @@
+{
+  "finite_difference_parameters": 50,
+  "maximum_absolute_gradient_error": 0.00034892186522483826,
+  "observations": {
+    "memory_only": {
+      "total_wall_seconds": 0.4987812000035774,
+      "epoch_sum_seconds": 0.4712772,
+      "training_wall_seconds": 0.4841061,
+      "final_parameters": [
+        "0f9ce7f587e68375bd90cd4e1813dbb6c810d1d805bef4c3040eef35e04807ce",
+        "ae1b56c3db2e514b0dae1910d8b3ad404cd12d6fd39ba2d7bc99acdecb623902",
+        "62b32a297dba79d520a32746256ec5570bdab27485901a90b29d54775363ee47",
+        "fd0b6ee3c802f8875bbb772ffc185ef713c3c1ca43ecfacfcef0a6083acbe3db"
+      ],
+      "quality_pass": true
+    },
+    "durable_checkpoint": {
+      "total_wall_seconds": 0.8991003999981331,
+      "epoch_sum_seconds": 0.5323036,
+      "training_wall_seconds": 0.8808467,
+      "final_parameters": [
+        "0f9ce7f587e68375bd90cd4e1813dbb6c810d1d805bef4c3040eef35e04807ce",
+        "ae1b56c3db2e514b0dae1910d8b3ad404cd12d6fd39ba2d7bc99acdecb623902",
+        "62b32a297dba79d520a32746256ec5570bdab27485901a90b29d54775363ee47",
+        "fd0b6ee3c802f8875bbb772ffc185ef713c3c1ca43ecfacfcef0a6083acbe3db"
+      ],
+      "quality_pass": true
+    }
+  },
+  "interpretation": "Single ordered pair on a development machine with concurrent package build; no causal overhead estimate, correction, speed assertion or hard bound. Durable checkpoint cost appears in stage wall time, not epoch sum."
+}

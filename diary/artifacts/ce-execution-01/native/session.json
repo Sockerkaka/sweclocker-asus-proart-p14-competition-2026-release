@@ -1,0 +1,17 @@
+{
+  "format": "rf_experiment_session",
+  "version": "1.0",
+  "session_id": "8584b765-0945-4002-8947-43b9518a118b",
+  "created_at": "2026-10-20T08:18:11.725445+00:00",
+  "plan_file_sha256": "1f6e577cc185545da5721363a44effcffd4d60ff531ea1095d054d54ea4b6420",
+  "host_label": "local Windows source worker",
+  "source_revision": "private-revision-043 + CE-PROFILE-01/CE-RUN-01 working changes",
+  "attempts": [
+    "fb650cb0-17e8-4431-89d2-712bb96cda27",
+    "92330937-5445-47a3-a61b-fe812b2a05da",
+    "bf4bc4f1-24f7-4fff-bded-b27af639d9db",
+    "3540bfb6-b870-47eb-89d2-9dd0fa617382",
+    "ce0cae59-9dc8-4358-b4b3-36586eed2b3f",
+    "463e6882-3aaa-42c0-9679-6d4608db0adb"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "status": "invented_coverage_and_costs_not_benchmark_measurements",
+  "scope": "Simple additive binary coverage only; omits evidence roles, pair dependencies and shared setup",
+  "required_mechanisms": [
+    "dispatch",
+    "dense",
+    "state",
+    "irregular",
+    "input",
+    "branch"
+  ],
+  "candidates": [
+    {
+      "id": "toy-language",
+      "cost_units": 5,
+      "covers": [
+        "dense",
+        "state"
+      ]
+    },
+    {
+      "id": "toy-vision",
+      "cost_units": 4,
+      "covers": [
+        "dense",
+        "input"
+      ]
+    },
+    {
+      "id": "toy-embedding",
+      "cost_units": 3,
+      "covers": [
+        "irregular"
+      ]
+    },
+    {
+      "id": "toy-trees",
+      "cost_units": 3,
+      "covers": [
+        "branch"
+      ]
+    },
+    {
+      "id": "toy-probes",
+      "cost_units": 2,
+      "covers": [
+        "dispatch",
+        "dense"
+      ]
+    },
+    {
+      "id": "toy-combined",
+      "cost_units": 7,
+      "covers": [
+        "state",
+        "input",
+        "irregular"
+      ]
+    }
+  ],
+  "exact_solution": {
+    "cost_units": 12,
+    "selected_ids": [
+      "toy-combined",
+      "toy-probes",
+      "toy-trees"
+    ]
+  },
+  "greedy_solution": {
+    "cost_units": 12,
+    "selected_ids": [
+      "toy-combined",
+      "toy-probes",
+      "toy-trees"
+    ]
+  },
+  "all_candidates_cost_units": 24,
+  "first_five_candidates_cost_units": 17,
+  "interpretation": "Optimality holds only for this invented finite model; no core-suite minimality claim"
+}

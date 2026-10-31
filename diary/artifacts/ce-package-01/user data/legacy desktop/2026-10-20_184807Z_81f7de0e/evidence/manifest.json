@@ -1,0 +1,33 @@
+{
+  "format": "rf_training_manifest",
+  "version": "1.0",
+  "comparison_id": "47000ed0-f44d-4fbf-aac6-6eae0b6221b1",
+  "finished_at": "2026-10-20T18:48:11.491345+00:00",
+  "generation_seconds": 0.003648900004918687,
+  "outcomes": [
+    {
+      "case_id": "train-1024",
+      "status": "ok",
+      "reason": null,
+      "report": "train-1024-0124ddc4-f47c-4f57-a416-367402348a7c.json",
+      "sha256": "af569125389cca9e752098de3614a3f11381c59bf04bfb659a6c7f3d7bebc0d4",
+      "trial_id": "0124ddc4-f47c-4f57-a416-367402348a7c"
+    },
+    {
+      "case_id": "train-4096",
+      "status": "ok",
+      "reason": null,
+      "report": "train-4096-a23c21e2-db25-4322-ae29-bd148b8712a9.json",
+      "sha256": "b5ad2d436d9e774b0e15b9667b151efc50a1924a1b240319d102474adce6aab7",
+      "trial_id": "a23c21e2-db25-4322-ae29-bd148b8712a9"
+    },
+    {
+      "case_id": "train-16384",
+      "status": "ok",
+      "reason": null,
+      "report": "train-16384-dec0e420-ac18-408b-a79d-252643448319.json",
+      "sha256": "5113f11fd1f418b878fe26b3e81baaf5c7febe9c1eb45ecd76546da3fcd2b7c7",
+      "trial_id": "dec0e420-ac18-408b-a79d-252643448319"
+    }
+  ]
+}

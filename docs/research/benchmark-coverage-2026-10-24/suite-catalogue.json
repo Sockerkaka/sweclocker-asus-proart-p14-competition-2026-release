@@ -1,0 +1,311 @@
+{
+  "schema_version": "1.0",
+  "research_end": "2026-10-25",
+  "status": "candidate_suite_not_empirically_minimized",
+  "core_modules": [
+    {
+      "id": "BC-00",
+      "name": "Execution probes",
+      "tier": "core",
+      "required_case_groups": 4,
+      "retention_rationale": "Controlled interventions for dispatch, reuse, transfer and compilation/placement",
+      "source_ids": [
+        "S03",
+        "S04"
+      ],
+      "status": "proposed_not_benchmarked"
+    },
+    {
+      "id": "BC-01",
+      "name": "Dense causal transformer",
+      "tier": "core",
+      "required_case_groups": 4,
+      "retention_rationale": "Distinguishes prefill, incremental decode, state pressure and dense training execution",
+      "source_ids": [
+        "S05",
+        "S10"
+      ],
+      "status": "proposed_not_benchmarked"
+    },
+    {
+      "id": "BC-02",
+      "name": "Convolutional vision",
+      "tier": "core",
+      "required_case_groups": 3,
+      "retention_rationale": "Spatial kernels, input preparation and convolutional activation/backward behavior",
+      "source_ids": [
+        "S11",
+        "S12"
+      ],
+      "status": "proposed_not_benchmarked"
+    },
+    {
+      "id": "BC-03",
+      "name": "Embedding interaction",
+      "tier": "core",
+      "required_case_groups": 2,
+      "retention_rationale": "Table footprint and access skew without topology or growing sequence state",
+      "source_ids": [
+        "S13",
+        "S14"
+      ],
+      "status": "proposed_not_benchmarked"
+    },
+    {
+      "id": "BC-04",
+      "name": "Graph learning",
+      "tier": "core",
+      "required_case_groups": 2,
+      "retention_rationale": "Sampling and topology-dependent aggregation, including degree imbalance",
+      "source_ids": [
+        "S15",
+        "S16"
+      ],
+      "status": "proposed_not_benchmarked"
+    },
+    {
+      "id": "BC-05",
+      "name": "Histogram trees",
+      "tier": "core",
+      "required_case_groups": 2,
+      "retention_rationale": "Split construction and histogram storage, then data-dependent traversal",
+      "source_ids": [
+        "S17",
+        "S18"
+      ],
+      "status": "proposed_not_benchmarked"
+    }
+  ],
+  "extensions": [
+    {
+      "id": "SX-01",
+      "name": "Speculative generation",
+      "tier": "specialist",
+      "inclusion_trigger": "Drafting or multi-token verification is a deployment option",
+      "minimum_additional_test": "Same target model with speculation off/on; prompt difficulty and acceptance sweep",
+      "quality_requirement_or_limit": "Target-distribution guarantee where applicable, implementation checks and task evaluation",
+      "source_ids": [
+        "S28"
+      ],
+      "status": "proposed_not_benchmarked"
+    },
+    {
+      "id": "SX-02",
+      "name": "Alternative sequence execution",
+      "tier": "specialist",
+      "inclusion_trigger": "Parallel text generation, recurrent/state-space or hybrid models are relevant",
+      "minimum_additional_test": "Separate matched-task protocols for each architecture; context and generation-length curves",
+      "quality_requirement_or_limit": "Task-level quality; do not assert same-model equivalence",
+      "source_ids": [
+        "S26"
+      ],
+      "status": "proposed_not_benchmarked"
+    },
+    {
+      "id": "SX-03",
+      "name": "Conditional experts and sparse recommendation updates",
+      "tier": "specialist",
+      "inclusion_trigger": "MoE routing or training large categorical tables matters",
+      "minimum_additional_test": "Balanced/skewed routing, expert batch sizes; separately test repeated-index sparse updates",
+      "quality_requirement_or_limit": "Token-drop policy, output quality and update correctness",
+      "source_ids": [
+        "S13",
+        "S20"
+      ],
+      "status": "proposed_not_benchmarked"
+    },
+    {
+      "id": "SX-04",
+      "name": "Factorization and iterative solvers",
+      "tier": "specialist",
+      "inclusion_trigger": "Gaussian processes, kernel methods or scientific ML matter",
+      "minimum_additional_test": "Cholesky/triangular solve versus declared iterative route; size and conditioning sweep",
+      "quality_requirement_or_limit": "Residual, predictive quality and solver tolerance",
+      "source_ids": [
+        "S29"
+      ],
+      "status": "proposed_not_benchmarked"
+    },
+    {
+      "id": "SX-05",
+      "name": "Image and video diffusion",
+      "tier": "specialist",
+      "inclusion_trigger": "Image/video generation is a target application",
+      "minimum_additional_test": "Complete encoder/denoiser/decoder pipeline; resolution, steps and batch contrasts",
+      "quality_requirement_or_limit": "Quality at each step policy; stage-correctness checks",
+      "source_ids": [
+        "S19"
+      ],
+      "status": "proposed_not_benchmarked"
+    },
+    {
+      "id": "SX-06",
+      "name": "Dense prediction and volumetric vision",
+      "tier": "specialist",
+      "inclusion_trigger": "Detection, segmentation, 3D or large outputs matter",
+      "minimum_additional_test": "One target task with native geometry, output/postprocessing and shape sweep",
+      "quality_requirement_or_limit": "Task metric such as AP or Dice with fixed evaluation policy",
+      "source_ids": [
+        "S07"
+      ],
+      "status": "proposed_not_benchmarked"
+    },
+    {
+      "id": "SX-07",
+      "name": "Audio and streaming perception",
+      "tier": "specialist",
+      "inclusion_trigger": "Speech or low-latency audio is part of the workload",
+      "minimum_additional_test": "Feature extraction plus encoder/decoder; duration and chunk-boundary contrasts",
+      "quality_requirement_or_limit": "Word error or relevant task metric and deadline failures",
+      "source_ids": [
+        "S30"
+      ],
+      "status": "proposed_not_benchmarked"
+    },
+    {
+      "id": "SX-08",
+      "name": "Retrieval and multi-model pipelines",
+      "tier": "specialist",
+      "inclusion_trigger": "ANN search, RAG or reranking is deployed",
+      "minimum_additional_test": "Index build and query at fixed recall, then embedding/retrieval/reranking/generation pipeline",
+      "quality_requirement_or_limit": "Retrieval recall plus end-task quality; index-build cost retained",
+      "source_ids": [
+        "S06",
+        "S24"
+      ],
+      "status": "proposed_not_benchmarked"
+    },
+    {
+      "id": "SX-09",
+      "name": "Simulation and reinforcement learning",
+      "tier": "specialist",
+      "inclusion_trigger": "Environment interaction or online learning dominates",
+      "minimum_additional_test": "Policy-only versus full rollout/update with same environment semantics",
+      "quality_requirement_or_limit": "Return distribution or success rate; reset/termination correctness",
+      "source_ids": [
+        "S31"
+      ],
+      "status": "proposed_not_benchmarked"
+    },
+    {
+      "id": "SX-10",
+      "name": "Storage, compression and checkpoints",
+      "tier": "specialist",
+      "inclusion_trigger": "Real input/storage scale exceeds the core's small image contrast",
+      "minimum_additional_test": "File/shard/layout and entropy contrasts; loading plus checkpoint write/read",
+      "quality_requirement_or_limit": "Identical decoded records or declared lossy quality; recoverable checkpoint",
+      "source_ids": [
+        "S22",
+        "S23"
+      ],
+      "status": "proposed_not_benchmarked"
+    },
+    {
+      "id": "DX-01",
+      "name": "Collective and point-to-point probes",
+      "tier": "distributed_or_topology",
+      "inclusion_trigger": "More than one device or node communicates",
+      "minimum_additional_test": "Message-size sweep for required collectives and links; synchronized correctness",
+      "quality_requirement_or_limit": "Link/collective results do not establish application scaling",
+      "source_ids": [
+        "S21",
+        "S27"
+      ],
+      "status": "proposed_not_benchmarked"
+    },
+    {
+      "id": "DX-02",
+      "name": "Data-parallel training",
+      "tier": "distributed_or_topology",
+      "inclusion_trigger": "Replicated training or sharded optimizer state",
+      "minimum_additional_test": "Strong/weak scaling lanes with update semantics and overlap recorded",
+      "quality_requirement_or_limit": "Step efficiency is separate from time to learning quality",
+      "source_ids": [
+        "S08",
+        "S09",
+        "S27"
+      ],
+      "status": "proposed_not_benchmarked"
+    },
+    {
+      "id": "DX-03",
+      "name": "Expert and embedding distribution",
+      "tier": "distributed_or_topology",
+      "inclusion_trigger": "Expert/table sharding or all-to-all exchange",
+      "minimum_additional_test": "Balanced and skewed work with real dispatch/return paths",
+      "quality_requirement_or_limit": "Average traffic hides stragglers and routing imbalance",
+      "source_ids": [
+        "S13",
+        "S20",
+        "S27"
+      ],
+      "status": "proposed_not_benchmarked"
+    },
+    {
+      "id": "DX-04",
+      "name": "Tensor and pipeline parallelism",
+      "tier": "distributed_or_topology",
+      "inclusion_trigger": "A model is partitioned across devices",
+      "minimum_additional_test": "Partition and microbatch sweep; bubbles, communication and memory",
+      "quality_requirement_or_limit": "Larger effective batch or changed model cannot be hidden in speedup",
+      "source_ids": [
+        "S27"
+      ],
+      "status": "proposed_not_benchmarked"
+    },
+    {
+      "id": "DX-05",
+      "name": "Serving queues and stage separation",
+      "tier": "distributed_or_topology",
+      "inclusion_trigger": "Concurrent service, continuous batching or prefill/decode separation",
+      "minimum_additional_test": "Offered-load and length-mixture sweep; colocated versus separated stages",
+      "quality_requirement_or_limit": "Fixed-batch throughput does not imply latency-constrained capacity",
+      "source_ids": [
+        "S05",
+        "S06"
+      ],
+      "status": "proposed_not_benchmarked"
+    },
+    {
+      "id": "DX-06",
+      "name": "NUMA and memory tiers",
+      "tier": "distributed_or_topology",
+      "inclusion_trigger": "Remote sockets, shared links or host/storage offload matter",
+      "minimum_additional_test": "Local/remote placement and residency-pressure contrasts",
+      "quality_requirement_or_limit": "This pack can apply to one machine; it is not necessarily distributed computing",
+      "source_ids": [
+        "S17",
+        "S21",
+        "S27"
+      ],
+      "status": "proposed_not_benchmarked"
+    }
+  ],
+  "qualification": {
+    "id": "BQ-01",
+    "name": "Time to learning quality",
+    "tier": "qualification",
+    "required_for": [
+      "training_efficiency",
+      "optimizer_comparison",
+      "effective_batch_learning_claim"
+    ],
+    "source_ids": [
+      "S08",
+      "S09"
+    ],
+    "status": "proposed_not_benchmarked"
+  },
+  "planning_caps_not_runtime_predictions": {
+    "smoke_execution_minutes_per_route": 15,
+    "screening_execution_minutes_per_route": 90
+  },
+  "release_requirements": [
+    "artifact_and_data_pins",
+    "reference_correctness",
+    "task_quality_gates",
+    "placement_and_timing_controls",
+    "pilot_cost_and_variance",
+    "deletion_and_holdout_analysis_or_candidate_label"
+  ]
+}

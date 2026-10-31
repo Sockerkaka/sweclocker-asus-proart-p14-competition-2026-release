@@ -1,0 +1,87 @@
+[
+  {
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv\\Scripts\\python.exe",
+      "-m",
+      "pytest",
+      "-q"
+    ],
+    "exit_code": 0,
+    "stdout": "........................................................................ [ 13%]\n........................................................................ [ 26%]\n........................................................................ [ 40%]\n........................................................................ [ 53%]\n........................................................................ [ 67%]\n........................................................................ [ 80%]\n........................................................................ [ 94%]\n...............................                                          [100%]\n535 passed in 104.14s (0:01:44)\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv\\Scripts\\python.exe",
+      "-m",
+      "pyright"
+    ],
+    "exit_code": 0,
+    "stdout": "0 errors, 0 warnings, 0 informations\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv\\Scripts\\python.exe",
+      "-m",
+      "ruff",
+      "check",
+      "."
+    ],
+    "exit_code": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv\\Scripts\\python.exe",
+      "-m",
+      "ruff",
+      "format",
+      "--check",
+      "."
+    ],
+    "exit_code": 0,
+    "stdout": "192 files already formatted\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv\\Scripts\\python.exe",
+      "-m",
+      "hardware_benchmark",
+      "rf-experiment",
+      "run",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\diary\\artifacts\\ce-package-01\\user data\\repeatability.json",
+      "--output-dir",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\diary\\artifacts\\ce-package-01\\source acceptance",
+      "--host-label",
+      "development-source",
+      "--source-revision",
+      "private-revision-048-working-package"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"format\": \"rf_command_result\", \"version\": \"1.0\", \"command\": \"rf-experiment run\", \"exit_code\": 0, \"status\": \"ok\", \"coverage\": {\"ok\": 6}, \"evidence\": \"C:\\\\Users\\\\benchmark-user\\\\OneDrive\\\\Documents\\\\GitHub\\\\sweclocker-asus-proart-p14-competition-2026\\\\diary\\\\artifacts\\\\ce-package-01\\\\source acceptance\\\\evidence\", \"artifacts\": {\"summary.json\": \"C:\\\\Users\\\\benchmark-user\\\\OneDrive\\\\Documents\\\\GitHub\\\\sweclocker-asus-proart-p14-competition-2026\\\\diary\\\\artifacts\\\\ce-package-01\\\\source acceptance\\\\reports\\\\summary.json\", \"report.md\": \"C:\\\\Users\\\\benchmark-user\\\\OneDrive\\\\Documents\\\\GitHub\\\\sweclocker-asus-proart-p14-competition-2026\\\\diary\\\\artifacts\\\\ce-package-01\\\\source acceptance\\\\reports\\\\report.md\", \"report.html\": \"C:\\\\Users\\\\benchmark-user\\\\OneDrive\\\\Documents\\\\GitHub\\\\sweclocker-asus-proart-p14-competition-2026\\\\diary\\\\artifacts\\\\ce-package-01\\\\source acceptance\\\\reports\\\\report.html\"}}\n",
+    "stderr": "Running 6 trials; evidence: C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\diary\\artifacts\\ce-package-01\\source acceptance\\evidence\n"
+  },
+  {
+    "command": [
+      "node",
+      "tests/support/rf_experiment_chart_checks.cjs",
+      "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\diary\\artifacts\\ce-package-01\\user data\\console run\\reports\\report.html"
+    ],
+    "exit_code": 0,
+    "stdout": "PASS: group/size filtering, sample toggle, empty selection, reset, and no table mutation.\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "git",
+      "diff",
+      "--check"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "warning: in the working copy of 'docs/DESKTOP_QUICKSTART.txt', LF will be replaced by CRLF the next time Git touches it\n"
+  }
+]

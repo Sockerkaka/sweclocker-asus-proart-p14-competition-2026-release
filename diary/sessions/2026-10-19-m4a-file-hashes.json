@@ -1,0 +1,15 @@
+{
+  "src/hardware_benchmark/cli.py": "51fcfa24eb23da5679efb8b6095792be0b918fb7c64aeb4a48fd0818400122a8",
+  "src/hardware_benchmark/presentation/__init__.py": "bb800724c7504045f10cdc7ee739342bca9c65367bf3f32c9e712f8e09509061",
+  "src/hardware_benchmark/presentation/rf_assets.py": "df835b90d5bcd2f1370ca99004383c323d3c0869b0eac8936cb4f9f8d6d90985",
+  "src/hardware_benchmark/presentation/rf_html.py": "be0ab452eff7174ebba7fb3cecb64b84c739a99d37c5b45a08e6097d0fafe4fb",
+  "tests/integration/test_rf_html.py": "1954cdf5ee4a490847d695e00107b7854efc851796aa5bba25baf5e31020d4ea",
+  "tests/support/rf_chart_checks.cjs": "570165e166c93a81e40dab7f2b9f9c1c2b48286acfefe3b696660d4d01df522c",
+  "benchmark_results/m4a-report.html": "1cec9080f064648e3cac9cb0df4d2a49fed5e1facc69ab584aad39c260fc804a",
+  "docs/m4a_report_viewer_design.md": "d6213055788bf5b346bf447d20b5d98ec0201a958d72dd07b9b43bfb6dc67ece",
+  "task_tree.md": "9c40ed37bbad360c98ce16953d95bf1594e58c794015bba91443a3efa1c45052",
+  "competition_rules_and_goals.md": "a13a331d0617aff1cae56cdbadff55d09a4c852891431e28f0028be2f49826f8",
+  "src/hardware_benchmark/presentation/presentation_design.md": "1e052cbf26e51d73a8760967768100f1e6b9196e42121654dc7c26aac2728c23",
+  "README.md": "995bd831e1f3dd30d1c16226a32990fa998af5aee0bc5633acdf15ab04fc2c32",
+  "diary/sessions/2026-10-19-m4a.md": "6468a6b9a8a43531625216c5753e3b69ef839dc8620b7b8862498d18277c2c48"
+}

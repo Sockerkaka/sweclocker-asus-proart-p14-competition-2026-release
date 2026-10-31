@@ -1,0 +1,14 @@
+{
+  "markdown_files": 4,
+  "transition_protocols": 32,
+  "evidence_entries": 40,
+  "word_counts": {
+    "evidence-ledger.md": 2268,
+    "README.md": 203,
+    "report.md": 9663,
+    "transition-atlas.md": 2756
+  },
+  "local_link_validation": "passed",
+  "external_links": "not checked by this offline script"
+}
+MoE expected active experts: [(1, 2.0), (8, 14.36), (32, 40.83), (64, 55.61)]

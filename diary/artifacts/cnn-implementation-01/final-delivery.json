@@ -1,0 +1,12 @@
+{
+  "archive": "dist\\cnn-package-final-2026-10-22\\HardwareBenchmark-Windows-x64.zip",
+  "sha256": "c3a53add09bc3252f942ed33b6d14e6ec31ba5254ff1bf9441667c67da281078",
+  "bytes": 259834517,
+  "documentation_only_changes": [
+    "HardwareBenchmark/COMMANDS.md",
+    "HardwareBenchmark/START HERE.txt"
+  ],
+  "unchanged_verified_entries": 4184,
+  "native_execution_reference": "package-acceptance.json",
+  "verification": "ZIP contents compared byte-for-byte except the two documentation entries; no native rerun for prose"
+}

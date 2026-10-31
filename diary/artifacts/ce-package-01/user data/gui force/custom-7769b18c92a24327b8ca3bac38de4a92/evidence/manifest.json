@@ -1,0 +1,68 @@
+{
+  "format": "rf_experiment_manifest",
+  "version": "1.0",
+  "session_id": "d4791eb8-5ffe-4a10-bb2b-681c11827836",
+  "finished_at": "2026-10-20T18:48:19.421225+00:00",
+  "outcomes": [
+    {
+      "index": 1,
+      "attempt_id": "f8f4730f-6a92-4882-9927-71b425b536e8",
+      "case_key": "91f6073dca337ed5425ebee790139190af0c0309e3bef4242e67a3fbb4b9d4eb",
+      "status": "not_run",
+      "phase": "pending",
+      "reason": "Worker ended before this slot",
+      "report": null,
+      "sha256": null
+    },
+    {
+      "index": 2,
+      "attempt_id": "d9a5da0b-8863-4e47-837f-22eb0294dfa8",
+      "case_key": "1651b4e1d0343faf726932c20c0b3d9b510da00cc82b0802dd91aecdf846e2f0",
+      "status": "not_run",
+      "phase": "pending",
+      "reason": "Worker ended before this slot",
+      "report": null,
+      "sha256": null
+    },
+    {
+      "index": 3,
+      "attempt_id": "3219782d-d8ef-4886-8598-0d9c8f896be3",
+      "case_key": "91f6073dca337ed5425ebee790139190af0c0309e3bef4242e67a3fbb4b9d4eb",
+      "status": "not_run",
+      "phase": "pending",
+      "reason": "Worker ended before this slot",
+      "report": null,
+      "sha256": null
+    },
+    {
+      "index": 4,
+      "attempt_id": "bba5b3f3-9ff8-4a1d-b24f-29d032a55d26",
+      "case_key": "1651b4e1d0343faf726932c20c0b3d9b510da00cc82b0802dd91aecdf846e2f0",
+      "status": "not_run",
+      "phase": "pending",
+      "reason": "Worker ended before this slot",
+      "report": null,
+      "sha256": null
+    },
+    {
+      "index": 5,
+      "attempt_id": "006cf134-5c24-4aca-9cd3-362585aee9de",
+      "case_key": "91f6073dca337ed5425ebee790139190af0c0309e3bef4242e67a3fbb4b9d4eb",
+      "status": "not_run",
+      "phase": "pending",
+      "reason": "Worker ended before this slot",
+      "report": null,
+      "sha256": null
+    },
+    {
+      "index": 6,
+      "attempt_id": "a5054484-1e98-445d-8171-0a9de9fcfd76",
+      "case_key": "1651b4e1d0343faf726932c20c0b3d9b510da00cc82b0802dd91aecdf846e2f0",
+      "status": "not_run",
+      "phase": "pending",
+      "reason": "Worker ended before this slot",
+      "report": null,
+      "sha256": null
+    }
+  ]
+}

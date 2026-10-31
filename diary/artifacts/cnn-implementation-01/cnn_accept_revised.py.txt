@@ -1,0 +1,5 @@
+from pathlib import Path
+source = Path(__file__).with_name('cnn_qualification_probe.py').read_text()
+source = source.replace('xe, ye = data(128, 1)', 'xe, ye = data(128, 3)')
+source = source.replace('range(20)', 'range(100)')
+exec(compile(source, 'cnn_frozen_revision_2_probe', 'exec'))

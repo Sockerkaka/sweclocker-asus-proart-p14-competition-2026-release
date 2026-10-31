@@ -1,0 +1,166 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Dataset property profile",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "profile_id",
+    "status",
+    "dataset",
+    "size_vector",
+    "properties",
+    "execution_context",
+    "provenance"
+  ],
+  "properties": {
+    "profile_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "status": {
+      "enum": [
+        "template_not_measured",
+        "measured",
+        "source_reported",
+        "analytical_example"
+      ]
+    },
+    "dataset": {
+      "type": "object",
+      "required": [
+        "name",
+        "revision",
+        "subset",
+        "transformations"
+      ],
+      "properties": {
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "revision": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "subset": {},
+        "transformations": {
+          "type": "array"
+        }
+      }
+    },
+    "size_vector": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/measurement"
+      }
+    },
+    "properties": {
+      "type": "object",
+      "propertyNames": {
+        "enum": [
+          "DP-01",
+          "DP-02",
+          "DP-03",
+          "DP-04",
+          "DP-05",
+          "DP-06",
+          "DP-07",
+          "DP-08",
+          "DP-09",
+          "DP-10",
+          "DP-11"
+        ]
+      },
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": {
+          "$ref": "#/$defs/measurement"
+        }
+      }
+    },
+    "execution_context": {
+      "type": "object"
+    },
+    "provenance": {
+      "type": "object"
+    }
+  },
+  "$defs": {
+    "measurement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "value",
+        "unit",
+        "method",
+        "stage"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "unknown",
+            "exact",
+            "sampled",
+            "estimated",
+            "source_reported",
+            "analytical"
+          ]
+        },
+        "value": {
+          "type": [
+            "number",
+            "string",
+            "array",
+            "object",
+            "boolean",
+            "null"
+          ]
+        },
+        "unit": {
+          "type": "string"
+        },
+        "method": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "stage": {
+          "type": "string"
+        },
+        "uncertainty": {},
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "unknown"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

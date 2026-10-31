@@ -1,0 +1,17 @@
+{
+  "scope": "Documentation integration and archival tooling",
+  "remote_screen_or_input": "Not used",
+  "git_diff_check": {
+    "exit_code": 0
+  },
+  "ruff_format": {
+    "exit_code": 0,
+    "output": "222 files already formatted"
+  },
+  "imported_git_text_attribute": "unset; original newline bytes preserved",
+  "runtime_tests": "Not rerun for documentation-only changes",
+  "ruff_check": {
+    "exit_code": 0,
+    "output": "All checks passed!"
+  }
+}

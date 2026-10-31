@@ -1,0 +1,117 @@
+"""Offline checks of documentation examples and links, not production behavior."""
+import hashlib
+import json
+import re
+import sys
+from pathlib import Path
+from urllib.parse import unquote
+
+root=Path.cwd().resolve()
+overlay=Path(sys.argv[1]).resolve() if len(sys.argv)>1 else root
+artifact=Path('diary/artifacts/strategy-03-contracts')
+def resolve(relative):
+    path=overlay/relative
+    return path if path.exists() else root/relative
+
+output=overlay/artifact/'validation.json'
+if not output.exists():
+    output.write_text('{"status":"pending"}\n',encoding='utf-8')
+source=json.loads(resolve(artifact/'source-audit.json').read_text(encoding='utf-8'))
+for entry in source['files']:
+    assert hashlib.sha256((root/entry['path']).read_bytes()).hexdigest()==entry['sha256'],entry['path']
+fixture=json.loads(resolve('docs/examples/lifecycle-reporting-scenarios.json').read_text(encoding='utf-8'))
+assert fixture['status']=='synthetic_design_examples_not_measurements'
+assert len(fixture['cases'])==15
+assert len({c['id'] for c in fixture['cases']})==15
+decisions=[]
+for case in fixture['cases']:
+    assert case['synthetic'] is True
+    assert all(case[k] for k in ('lifecycle','persistence','display'))
+    attempts=case['attempts']
+    assert len({a['id'] for a in attempts})==len(attempts)
+    expected=case['expected']
+    if not case['valid_plan']:
+        assert not attempts
+        actual=dict(planned=None,quality_pass=None,quality_fail=None,quality_unknown=None,
+                    eligible=0,configuration='invalid_plan')
+    else:
+        assert len(attempts)>0
+        for attempt in attempts:
+            assert attempt['quality'] in ('pass','fail','unknown')
+            if attempt['status']!='ok' or attempt['evidence']!='valid':
+                assert attempt['quality']=='unknown',case['id']
+        counts={q:sum(a['quality']==q for a in attempts) for q in ('pass','fail','unknown')}
+        selected=[a['id'] for a in attempts if a['status']=='ok' and a['evidence']=='valid'
+                  and a['quality']=='pass' and a['metric_valid'] and a['provenance_complete']
+                  and case['comparison']=='comparable']
+        if counts['fail']:
+            state='disqualified'
+        elif case['comparison']=='incompatible':
+            state='incompatible'
+        elif case['comparison']=='unknown' or any(not a['provenance_complete'] for a in attempts):
+            state='unknown'
+        elif len(selected)==len(attempts):
+            state='qualified'
+        else:
+            state='incomplete'
+        actual=dict(planned=len(attempts),quality_pass=counts['pass'],quality_fail=counts['fail'],
+                    quality_unknown=counts['unknown'],eligible=len(selected),configuration=state)
+        assert sum(counts.values())==len(attempts)
+    assert actual==expected,(case['id'],actual,expected)
+    decisions.append(dict(id=case['id'],result=actual))
+
+def anchors(path):
+    found=set()
+    seen={}
+    fence=False
+    for line in path.read_text(encoding='utf-8').splitlines():
+        if line.lstrip().startswith(('```','~~~')):
+            fence=not fence
+        if fence:
+            continue
+        if re.match(r'^#{1,6} ',line):
+            title=re.sub(r'^#{1,6}\s+','',line).strip().rstrip('#').strip().lower()
+            title=re.sub(r'<[^>]+>','',title)
+            slug=re.sub(r'[^\w\- ]','',title).replace(' ','-')
+            index=seen.get(slug,0)
+            seen[slug]=index+1
+            found.add(slug if index==0 else f'{slug}-{index}')
+    return found
+
+documents=json.loads(resolve(artifact/'changed-documents.json').read_text(encoding='utf-8'))
+errors=[]
+links=0
+fragments=0
+for name in documents:
+    relative=Path(name)
+    path=resolve(relative)
+    text=path.read_text(encoding='utf-8')
+    text=re.sub(r'```.*?```','',text,flags=re.S)
+    for match in re.finditer(r'\]\(([^)]+)\)',text):
+        link=match[1].strip('<>')
+        if re.match(r'^[a-zA-Z][a-zA-Z0-9+.-]*:',link):
+            continue
+        filename,_,anchor=unquote(link).partition('#')
+        rel=(root/relative.parent/filename).resolve().relative_to(root) if filename else relative
+        destination=resolve(rel)
+        links+=1
+        if not destination.exists():
+            errors.append(f'{name}: missing {link}')
+        elif anchor and destination.suffix=='.md':
+            fragments+=1
+            if anchor not in anchors(destination):
+                errors.append(f'{name}: missing anchor {link}')
+task=resolve('agent-design-and-project-goals-documentations/task_tree.md').read_text(encoding='utf-8')
+assert '| DESIGN-LIFECYCLE-01 / review |' in task
+assert '| DESIGN-REPORT-01 / review |' in task
+assert '| DESIGN-SUITE-01 / backlog |' in task
+assert '| MEASUREMENT-01 | P1 | backlog |' in task
+result=dict(status='passed' if not errors else 'failed',date='2026-10-26',
+    source_files_checked=len(source['files']),scenarios_checked=len(decisions),
+    documents_checked=len(documents),local_links_checked=links,anchors_checked=fragments,
+    decisions=decisions,errors=errors,
+    limits=['Documentation consistency only','No production tests or native runs',
+            'No browser/screen/input access','No external literature revalidation'])
+output.write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8')
+print(json.dumps({k:v for k,v in result.items() if k!='decisions'},indent=2))
+assert not errors,errors

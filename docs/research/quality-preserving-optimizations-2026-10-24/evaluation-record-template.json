@@ -1,0 +1,175 @@
+{
+  "schema_version": "0.1",
+  "record_id": null,
+  "status": "not_measured",
+  "allowed_statuses": [
+    "qualified_win",
+    "qualified_tradeoff",
+    "quality_regression",
+    "performance_regression",
+    "correctness_failure",
+    "inconclusive",
+    "unsupported",
+    "not_measured"
+  ],
+  "optimization_ids": [],
+  "protocol_ids": [],
+  "source_ids": [],
+  "comparison": {
+    "question": null,
+    "comparison_view": null,
+    "allowed_views": [
+      "matched_execution",
+      "matched_resources",
+      "matched_service_target",
+      "lifecycle"
+    ],
+    "baseline": {
+      "model": null,
+      "checkpoint_hash": null,
+      "configuration_hash": null
+    },
+    "candidate": {
+      "model": null,
+      "checkpoint_hash": null,
+      "configuration_hash": null
+    },
+    "changed_factors": [],
+    "controlled_factors": [],
+    "baseline_feasible": null,
+    "candidate_feasible": null,
+    "preservation_class": null,
+    "guarantee_boundary_and_assumptions": null
+  },
+  "data": {
+    "dataset_revision": null,
+    "subset_hash": null,
+    "profile_path": null,
+    "property_ids": [],
+    "calibration_split": null,
+    "tuning_split": null,
+    "final_test_split": null,
+    "leakage_check": null,
+    "tokenizer_revision": null,
+    "input_length_distribution": null,
+    "actual_output_length_distribution": null,
+    "sampling_and_augmentation": null
+  },
+  "system": {
+    "device_skus": [],
+    "device_count": null,
+    "memory_topology": null,
+    "interconnect": null,
+    "host_ram_bytes": null,
+    "power_mode": null,
+    "software_versions": {},
+    "kernel_backend": null,
+    "precision_recipe": null,
+    "thermal_conditions": null,
+    "cloud_instance_and_sharing": null
+  },
+  "correctness": {
+    "tests": [],
+    "reference_dtype": null,
+    "absolute_tolerance": null,
+    "relative_tolerance": null,
+    "forward_error": null,
+    "gradient_error": null,
+    "cache_or_sampler_checks": null,
+    "passed": null
+  },
+  "quality_gates": [
+    {
+      "metric": null,
+      "direction": null,
+      "primary": null,
+      "required": null,
+      "subgroup": null,
+      "margin": null,
+      "margin_unit": null,
+      "preregistered_at": null,
+      "baseline_score": null,
+      "candidate_score": null,
+      "difference_candidate_minus_baseline": null,
+      "confidence_level": null,
+      "interval_method": null,
+      "difference_interval": null,
+      "pairing": null,
+      "independent_sampling_unit": null,
+      "sample_size": null,
+      "training_seeds": null,
+      "multiplicity_policy": null,
+      "evaluator_revision": null,
+      "decision": "not_measured"
+    }
+  ],
+  "performance": {
+    "batch_and_concurrency": null,
+    "offered_load": null,
+    "slo_definition": null,
+    "cold_or_warm": null,
+    "warmup_policy": null,
+    "timing_boundary": null,
+    "synchronization_policy": null,
+    "repetitions": null,
+    "randomized_run_order": null,
+    "total_wall_seconds": null,
+    "latency_quantiles_seconds": null,
+    "goodput_per_second": null,
+    "useful_throughput_per_second": null,
+    "raw_output_tokens": null,
+    "draft_tokens_attempted": null,
+    "target_tokens_committed": null,
+    "flops_convention_and_estimate": null,
+    "peak_memory_by_tier_bytes": null,
+    "energy_joules": null,
+    "energy_boundary": null,
+    "cost_currency_and_basis": null,
+    "time_to_quality_seconds": null,
+    "target_attained": null,
+    "censoring_budget_seconds": null
+  },
+  "lifecycle": {
+    "conversion_seconds": null,
+    "calibration_seconds": null,
+    "retraining_or_distillation_seconds": null,
+    "index_build_seconds": null,
+    "compilation_seconds": null,
+    "tuning_budget": null,
+    "checkpoint_and_recovery_seconds": null,
+    "deployment_horizon_calls": null,
+    "break_even_calls": null
+  },
+  "outcomes": {
+    "offered_requests": null,
+    "completed_requests": null,
+    "timeouts": null,
+    "rejections": null,
+    "invalid_outputs": null,
+    "retries": null,
+    "ooms": null,
+    "numerical_failures": null,
+    "failed_training_runs": null
+  },
+  "attribution": {
+    "transition_ids": [],
+    "phase_timings": null,
+    "actual_kernel_dispatch": null,
+    "alternative_explanations": [],
+    "ablation_evidence": null
+  },
+  "decision": {
+    "all_required_quality_gates_pass": null,
+    "performance_objective_met": null,
+    "sustained_validation_complete": null,
+    "rationale": null,
+    "scope_and_exclusions": null
+  },
+  "artifacts": {
+    "raw_logs": [],
+    "outputs_or_predictions": [],
+    "config_files": [],
+    "hashes": {},
+    "analysis_script": null
+  }
+}

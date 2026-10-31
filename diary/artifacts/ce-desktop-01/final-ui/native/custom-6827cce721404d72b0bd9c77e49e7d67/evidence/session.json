@@ -1,0 +1,17 @@
+{
+  "format": "rf_experiment_session",
+  "version": "1.0",
+  "session_id": "5114317c-f074-45b2-955c-9e73a5b38a98",
+  "created_at": "2026-10-20T18:14:49.112747+00:00",
+  "plan_file_sha256": "8b409213572a4a99e9025aee5a9cd19ea11c33f1554577bed870f2ad776edac2",
+  "host_label": "development-host",
+  "source_revision": "source-desktop",
+  "attempts": [
+    "1a152371-c3b9-493f-a2e6-898a9c5d8f2e",
+    "7e1802cc-2f9d-462b-97d6-de6e3cc26171",
+    "6c6b98c4-ffd6-41ef-9f84-96bdc924016e",
+    "3fd58cef-7f60-40da-bbb2-9e265e56c964",
+    "5603f69c-ef20-4957-8986-9b708cb451c9",
+    "e52e4eee-04b7-417d-a908-6d9eee3f14c7"
+  ]
+}

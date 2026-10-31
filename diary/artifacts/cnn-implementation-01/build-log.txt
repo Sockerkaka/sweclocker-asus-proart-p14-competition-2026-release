@@ -1,0 +1,190 @@
+221 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.9
+221 INFO: Python: 3.14.7
+247 INFO: Platform: Windows-11-10.0.26200-SP0
+247 INFO: Python environment: C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\.venv-cnn-qualification
+290 INFO: Module search paths (PYTHONPATH):
+['C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026',
+ 'C:\\Users\\benchmark-user\\AppData\\Local\\Python\\pythoncore-3.14-64\\python314.zip',
+ 'C:\\Users\\benchmark-user\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs',
+ 'C:\\Users\\benchmark-user\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib',
+ 'C:\\Users\\benchmark-user\\AppData\\Local\\Python\\pythoncore-3.14-64',
+ 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification',
+ 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages',
+ 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\src',
+ 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\tools',
+ 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\src']
+824 INFO: Appending 'datas' from .spec
+862 INFO: checking Analysis
+863 INFO: Building Analysis because Analysis-00.toc is non existent
+863 INFO: Looking for Python shared library...
+863 INFO: Using Python shared library: C:\Users\benchmark-user\AppData\Local\Python\pythoncore-3.14-64\python314.dll
+863 INFO: Running Analysis Analysis-00.toc
+863 INFO: Target bytecode optimization level: 0
+863 INFO: Initializing module dependency graph...
+865 INFO: Initializing module graph hook caches...
+929 INFO: Analyzing modules for base_library.zip ...
+3554 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks'
+4217 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks'
+4370 INFO: Processing standard module hook 'hook-math.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks'
+4594 INFO: Processing standard module hook 'hook-difflib.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks'
+4616 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks'
+9116 INFO: Caching module dependency graph...
+9145 INFO: Analyzing C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\tools\portable_entry.py
+9220 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks'
+9379 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks'
+9862 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks'
+9874 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks'
+9988 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks'
+10058 INFO: Processing standard module hook 'hook-numpy.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks'
+10702 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+10704 INFO: SetuptoolsInfo: initializing cached setuptools info...
+13507 INFO: Processing standard module hook 'hook-webbrowser.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks'
+15684 INFO: Processing standard module hook 'hook-psutil.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+17035 INFO: Processing pre-find-module-path hook 'hook-tkinter.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+17038 INFO: TclTkInfo: initializing cached Tcl/Tk info...
+17570 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks'
+17753 INFO: Analyzing hidden import 'sklearn.ensemble'
+17758 INFO: Processing standard module hook 'hook-sklearn.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+18273 INFO: Processing standard module hook 'hook-sklearn.utils.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+18355 INFO: Processing standard module hook 'hook-scipy.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks'
+19440 INFO: Processing standard module hook 'hook-torch.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+1742 WARNING: Failed to collect submodules for 'torch.utils.tensorboard' because importing 'torch.utils.tensorboard' raised: ModuleNotFoundError: No module named 'tensorboard'
+C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\.venv-cnn-qualification\Lib\site-packages\PyInstaller\utils\hooks\__init__.py:665: DeprecationWarning: `torch.distributed._sharding_spec` will be deprecated, use `torch.distributed._shard.sharding_spec` instead
+  __import__(name)
+C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\.venv-cnn-qualification\Lib\site-packages\PyInstaller\utils\hooks\__init__.py:665: DeprecationWarning: `torch.distributed._sharded_tensor` will be deprecated, use `torch.distributed._shard.sharded_tensor` instead
+  __import__(name)
+C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\.venv-cnn-qualification\Lib\site-packages\PyInstaller\utils\hooks\__init__.py:665: DeprecationWarning: `torch.distributed._shard.checkpoint` will be deprecated, use `torch.distributed.checkpoint` instead
+  __import__(name)
+30607 INFO: hook-torch: this torch build does not depend on MKL...
+46106 INFO: Processing standard module hook 'hook-scipy.linalg.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks'
+46307 INFO: Processing standard module hook 'hook-scipy.special._ufuncs.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks'
+57169 INFO: Processing standard module hook 'hook-setuptools.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks'
+57213 INFO: Processing pre-safe-import-module hook 'hook-distutils.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+57285 INFO: Processing pre-safe-import-module hook 'hook-jaraco.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+57287 INFO: Setuptools: 'jaraco' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.jaraco'!
+57307 INFO: Processing pre-safe-import-module hook 'hook-more_itertools.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+57309 INFO: Setuptools: 'more_itertools' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.more_itertools'!
+57523 INFO: Processing standard module hook 'hook-_osx_support.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks'
+57561 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+57929 INFO: Processing standard module hook 'hook-setuptools._vendor.jaraco.text.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks'
+57931 INFO: Processing pre-safe-import-module hook 'hook-importlib_resources.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+57951 INFO: Processing pre-safe-import-module hook 'hook-backports.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+57952 INFO: Setuptools: 'backports' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.backports'!
+59342 INFO: Processing pre-safe-import-module hook 'hook-tomli.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+59343 INFO: Setuptools: 'tomli' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.tomli'!
+60207 INFO: Processing pre-safe-import-module hook 'hook-wheel.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+60208 INFO: Setuptools: 'wheel' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.wheel'!
+60307 INFO: Processing pre-safe-import-module hook 'hook-win32com.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\pre_safe_import_module'
+60675 INFO: Processing standard module hook 'hook-sqlite3.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks'
+77093 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks'
+80627 INFO: Processing standard module hook 'hook-scipy.spatial._ckdtree.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks'
+81976 INFO: Processing standard module hook 'hook-scipy.spatial.transform.rotation.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks'
+83137 INFO: Processing standard module hook 'hook-scipy.stats._stats.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks'
+83872 INFO: Processing standard module hook 'hook-scipy.sparse.csgraph.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks'
+89261 INFO: Processing standard module hook 'hook-scipy.io.matlab.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks'
+100333 INFO: Processing standard module hook 'hook-jinja2.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+106811 INFO: Processing standard module hook 'hook-fsspec.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+117237 INFO: Processing standard module hook 'hook-scipy.special._ellip_harm_2.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks'
+121182 INFO: Processing standard module hook 'hook-xml.dom.domreg.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks'
+C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\.venv-cnn-qualification\Lib\site-packages\sympy\testing\runtests.py:283: SyntaxWarning: 'return' in a 'finally' block
+  return p.returncode
+125622 INFO: Processing standard module hook 'hook-cloudpickle.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+126061 INFO: Processing standard module hook 'hook-narwhals.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+128263 INFO: Processing standard module hook 'hook-sklearn.externals.array_api_compat.numpy.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+128332 INFO: Processing standard module hook 'hook-sklearn.externals.array_api_compat.cupy.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+128351 INFO: Processing standard module hook 'hook-sklearn.externals.array_api_compat.torch.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+128407 INFO: Processing standard module hook 'hook-sklearn.externals.array_api_compat.dask.array.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+128844 INFO: Processing standard module hook 'hook-sklearn.metrics.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+136228 INFO: Processing standard module hook 'hook-sklearn.metrics.cluster.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+136317 INFO: Processing standard module hook 'hook-sklearn.metrics.pairwise.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+136527 INFO: Processing standard module hook 'hook-sklearn.cluster.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+136747 INFO: Processing standard module hook 'hook-sklearn.neighbors.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+136886 INFO: Processing standard module hook 'hook-sklearn.linear_model.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+138609 INFO: Processing standard module hook 'hook-sklearn.tree.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+138897 INFO: Processing module hooks (post-graph stage)...
+142705 INFO: Processing pre-safe-import-module hook 'hook-tensorflow.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\pre_safe_import_module'
+150767 WARNING: Hidden import "scipy.special._cdflib" not found!
+150857 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks'
+150902 INFO: Performing binary vs. data reclassification (609 entries)
+153143 INFO: Looking for ctypes DLLs
+153269 WARNING: Library nvcuda.dll required via ctypes not found
+153365 WARNING: Ignoring /usr/lib64/libgomp.so.1 imported from C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\.venv-cnn-qualification\Lib\site-packages\torch\_inductor\codecache.py - only basenames are supported with ctypes imports!
+153850 INFO: Analyzing run-time hooks ...
+153876 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+153880 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+153885 INFO: Including run-time hook 'pyi_rth_setuptools.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+153889 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+153893 INFO: Including run-time hook 'pyi_rth__tkinter.py' from 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+154004 INFO: Creating base_library.zip...
+154027 INFO: Looking for dynamic libraries
+C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\.venv-cnn-qualification\Lib\site-packages\PyInstaller\building\build_main.py:227: DeprecationWarning: `torch.distributed._sharding_spec` will be deprecated, use `torch.distributed._shard.sharding_spec` instead
+  __import__(package)
+C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\.venv-cnn-qualification\Lib\site-packages\PyInstaller\building\build_main.py:227: DeprecationWarning: `torch.distributed._sharded_tensor` will be deprecated, use `torch.distributed._shard.sharded_tensor` instead
+  __import__(package)
+C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\.venv-cnn-qualification\Lib\site-packages\PyInstaller\building\build_main.py:227: DeprecationWarning: `torch.distributed._shard.checkpoint` will be deprecated, use `torch.distributed.checkpoint` instead
+  __import__(package)
+164314 INFO: Extra DLL search directories (AddDllDirectory): ['C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\torch\\lib', 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\numpy.libs', 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\scipy.libs']
+164314 INFO: Extra DLL search directories (PATH): []
+167459 WARNING: Library not found: could not resolve 'dbghelp.dll', dependency of 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\torch\\lib\\c10.dll'.
+167462 WARNING: Library not found: could not resolve 'imagehlp.dll', dependency of 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\torch\\lib\\libiomp5md.dll'.
+167463 WARNING: Library not found: could not resolve 'WINTRUST.dll', dependency of 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\torch\\lib\\libiomp5md.dll'.
+167465 WARNING: Library not found: could not resolve 'IPHLPAPI.DLL', dependency of 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\torch\\lib\\uv.dll'.
+167467 WARNING: Library not found: could not resolve 'PSAPI.DLL', dependency of 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\torch\\lib\\uv.dll'.
+167468 WARNING: Library not found: could not resolve 'USERENV.dll', dependency of 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\torch\\lib\\uv.dll'.
+167471 WARNING: Library not found: could not resolve 'MSVCP140_ATOMIC_WAIT.dll', dependency of 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\torch\\lib\\torch_python.dll'.
+167474 WARNING: Library not found: could not resolve 'VCRUNTIME140_THREADS.dll', dependency of 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\torch\\lib\\torch_cpu.dll'.
+167479 WARNING: Library not found: could not resolve 'VERSION.dll', dependency of 'C:\\Users\\benchmark-user\\AppData\\Local\\Python\\pythoncore-3.14-64\\python314.dll'.
+167481 WARNING: Library not found: could not resolve 'bcrypt.dll', dependency of 'C:\\Users\\benchmark-user\\AppData\\Local\\Python\\pythoncore-3.14-64\\python314.dll'.
+167497 WARNING: Library not found: could not resolve 'IPHLPAPI.DLL', dependency of 'C:\\Users\\benchmark-user\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs\\_socket.pyd'.
+167503 WARNING: Library not found: could not resolve 'PROPSYS.dll', dependency of 'C:\\Users\\benchmark-user\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs\\_wmi.pyd'.
+167505 WARNING: Library not found: could not resolve 'POWRPROF.dll', dependency of 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\psutil\\_psutil_windows.pyd'.
+167506 WARNING: Library not found: could not resolve 'IPHLPAPI.DLL', dependency of 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\psutil\\_psutil_windows.pyd'.
+167507 WARNING: Library not found: could not resolve 'PSAPI.DLL', dependency of 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\psutil\\_psutil_windows.pyd'.
+167507 WARNING: Library not found: could not resolve 'pdh.dll', dependency of 'C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\.venv-cnn-qualification\\Lib\\site-packages\\psutil\\_psutil_windows.pyd'.
+167712 WARNING: Library not found: could not resolve 'NETAPI32.dll', dependency of 'C:\\Users\\benchmark-user\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs\\tcl90.dll'.
+167713 WARNING: Library not found: could not resolve 'USERENV.dll', dependency of 'C:\\Users\\benchmark-user\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs\\tcl90.dll'.
+167713 WARNING: Library not found: could not resolve 'WINSPOOL.DRV', dependency of 'C:\\Users\\benchmark-user\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs\\tcl9tk90.dll'.
+167714 WARNING: Library not found: could not resolve 'COMDLG32.dll', dependency of 'C:\\Users\\benchmark-user\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs\\tcl9tk90.dll'.
+167714 WARNING: Library not found: could not resolve 'COMCTL32.dll', dependency of 'C:\\Users\\benchmark-user\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs\\tcl9tk90.dll'.
+167715 WARNING: Library not found: could not resolve 'IMM32.dll', dependency of 'C:\\Users\\benchmark-user\\AppData\\Local\\Python\\pythoncore-3.14-64\\DLLs\\tcl9tk90.dll'.
+167860 INFO: Warnings written to C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\dist\cnn-package-2026-10-22\build\portable\warn-portable.txt
+168448 INFO: Graph cross-reference written to C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\dist\cnn-package-2026-10-22\build\portable\xref-portable.html
+168662 INFO: checking PYZ
+168662 INFO: Building PYZ because PYZ-00.toc is non existent
+168663 INFO: Building PYZ (ZlibArchive) C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\dist\cnn-package-2026-10-22\build\portable\PYZ-00.pyz
+171775 INFO: Building PYZ (ZlibArchive) C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\dist\cnn-package-2026-10-22\build\portable\PYZ-00.pyz completed successfully.
+171914 INFO: checking PKG
+171915 INFO: Building PKG because PKG-00.toc is non existent
+171915 INFO: Building PKG (CArchive) HardwareBenchmark.pkg
+171967 INFO: Building PKG (CArchive) HardwareBenchmark.pkg completed successfully.
+171969 INFO: Bootloader C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\.venv-cnn-qualification\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+171969 INFO: checking EXE
+171969 INFO: Building EXE because EXE-00.toc is non existent
+171969 INFO: Building EXE from EXE-00.toc
+171970 INFO: Copying bootloader EXE to C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\dist\cnn-package-2026-10-22\build\portable\HardwareBenchmark.exe
+172078 INFO: Copying icon to EXE
+172123 INFO: Copying 0 resources to EXE
+172123 INFO: Embedding manifest in EXE
+172159 INFO: Appending PKG archive to EXE
+172558 INFO: Fixing EXE headers
+174255 INFO: Building EXE from EXE-00.toc completed successfully.
+174258 INFO: checking PKG
+174259 INFO: Building PKG because PKG-01.toc is non existent
+174259 INFO: Building PKG (CArchive) HardwareBenchmarkCLI.pkg
+174310 INFO: Building PKG (CArchive) HardwareBenchmarkCLI.pkg completed successfully.
+174312 INFO: Bootloader C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\.venv-cnn-qualification\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\run.exe
+174312 INFO: checking EXE
+174312 INFO: Building EXE because EXE-01.toc is non existent
+174312 INFO: Building EXE from EXE-01.toc
+174312 INFO: Copying bootloader EXE to C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\dist\cnn-package-2026-10-22\build\portable\HardwareBenchmarkCLI.exe
+174392 INFO: Copying icon to EXE
+174433 INFO: Copying 0 resources to EXE
+174433 INFO: Embedding manifest in EXE
+174469 INFO: Appending PKG archive to EXE
+174534 INFO: Fixing EXE headers
+176303 INFO: Building EXE from EXE-01.toc completed successfully.
+176328 INFO: checking COLLECT
+176328 INFO: Building COLLECT because COLLECT-00.toc is non existent
+176329 INFO: Building COLLECT COLLECT-00.toc
+190930 INFO: Building COLLECT COLLECT-00.toc completed successfully.
+190997 INFO: Build complete! The results are available in: C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026\dist\cnn-package-2026-10-22

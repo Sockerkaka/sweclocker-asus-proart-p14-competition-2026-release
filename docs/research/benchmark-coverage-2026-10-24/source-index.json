@@ -1,0 +1,374 @@
+[
+  {
+    "id": "S01",
+    "title": "Fathom",
+    "url": "https://arxiv.org/abs/1608.06581",
+    "type": "Research paper",
+    "inspection": "Abstract",
+    "scope_and_limit": "Archetypal workload diversity; historical models do not define current completeness",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S02",
+    "title": "AIBench Training",
+    "url": "https://arxiv.org/html/2004.14690v4",
+    "type": "Research paper",
+    "inspection": "Full-text subset-selection and cost sections",
+    "scope_and_limit": "Different ranking/characterization subsets; reported savings apply to its experiment",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S03",
+    "title": "FAMBench",
+    "url": "https://github.com/facebookresearch/FAMBench",
+    "type": "Original project",
+    "inspection": "Indexed README",
+    "scope_and_limit": "Model/implementation/mode/configuration structure; no universal smallest suite",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S04",
+    "title": "DeepBench",
+    "url": "https://github.com/baidu-research/DeepBench",
+    "type": "Original project",
+    "inspection": "README sections",
+    "scope_and_limit": "Operation probes; not complete application or quality evaluation",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S05",
+    "title": "MLPerf Inference paper",
+    "url": "https://arxiv.org/abs/1911.02549",
+    "type": "Research paper",
+    "inspection": "Abstract and indexed paper sections",
+    "scope_and_limit": "Scenario, quality and comparability rationale; historical results not reused as current numbers",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S06",
+    "title": "MLPerf Inference v6.1 announcement",
+    "url": "https://mlcommons.org/2026/09/mlperf-inference-v6-1-results/",
+    "type": "Benchmark organization",
+    "inspection": "Indexed announcement",
+    "scope_and_limit": "New RAG/agentic scenarios; does not prescribe this core",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S07",
+    "title": "MLPerf Inference reference suite",
+    "url": "https://github.com/mlcommons/inference",
+    "type": "Benchmark implementation",
+    "inspection": "Version/model-list sections",
+    "scope_and_limit": "Current workload examples; old explanatory pages can differ",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S08",
+    "title": "DAWNBench",
+    "url": "https://dawn.cs.stanford.edu/publications/dawnbench/dawnbench-end-end-deep-learning-benchmark-and-competition",
+    "type": "Author publication page",
+    "inspection": "Abstract",
+    "scope_and_limit": "Time-to-quality motivation; short-step speed is insufficient",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S09",
+    "title": "AlgoPerf",
+    "url": "https://mlcommons.org/benchmarks/algorithms/",
+    "type": "Benchmark organization",
+    "inspection": "Indexed methodology/results description",
+    "scope_and_limit": "Training-target and tuning distinction; same-system algorithm comparison",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S10",
+    "title": "Qwen2.5-0.5B-Instruct",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct",
+    "type": "Model-owner card",
+    "inspection": "Card sections",
+    "scope_and_limit": "Candidate small decoder and supported context; no local qualification",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S11",
+    "title": "CIFAR datasets",
+    "url": "https://www.cs.toronto.edu/~kriz/cifar.html",
+    "type": "Dataset-owner documentation",
+    "inspection": "Indexed dataset description",
+    "scope_and_limit": "Compact natural image anchor; native images are small",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S12",
+    "title": "Torchvision ResNet-18",
+    "url": "https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resnet18.html",
+    "type": "Official library documentation",
+    "inspection": "Model page",
+    "scope_and_limit": "Architecture/reference route; proposed CIFAR adaptation is distinct",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S13",
+    "title": "DLRM",
+    "url": "https://arxiv.org/abs/1906.00091",
+    "type": "Research paper",
+    "inspection": "Abstract",
+    "scope_and_limit": "Categorical embeddings and dense interaction motivation; synthetic fixture is our proposal",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S14",
+    "title": "Criteo datasets",
+    "url": "https://ailab.criteo.com/ressources/",
+    "type": "Dataset-owner page",
+    "inspection": "Indexed dataset list",
+    "scope_and_limit": "Optional natural recommendation data; terms and preparation require pinning",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S15",
+    "title": "GNNMark",
+    "url": "https://people.bu.edu/joshi/files/gnnmark-ispass-2021.pdf",
+    "type": "Author-hosted research paper",
+    "inspection": "Abstract and indexed introductory sections",
+    "scope_and_limit": "Graph diversity and execution characterization; not all graphs represented by core",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S16",
+    "title": "Open Graph Benchmark node tasks",
+    "url": "https://ogb.stanford.edu/docs/nodeprop/",
+    "type": "Dataset/benchmark documentation",
+    "inspection": "Dataset and split sections",
+    "scope_and_limit": "Natural graph anchor and semantics; synthetic rewiring is a different task",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S17",
+    "title": "XGBoost GPU support",
+    "url": "https://xgboost.readthedocs.io/en/stable/gpu/index.html",
+    "type": "Official documentation",
+    "inspection": "Memory and execution sections",
+    "scope_and_limit": "Histogram and storage mechanisms; support is version-specific",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S18",
+    "title": "UCI Adult",
+    "url": "https://archive.ics.uci.edu/dataset/2/adult",
+    "type": "Dataset-owner documentation",
+    "inspection": "Dataset page",
+    "scope_and_limit": "Small mixed-type task anchor; not a memory-scale stress dataset",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S19",
+    "title": "Latent diffusion models",
+    "url": "https://arxiv.org/abs/2112.10752",
+    "type": "Research paper",
+    "inspection": "Abstract",
+    "scope_and_limit": "Iterative denoising and latent pipeline motivation; no universal performance extrapolation",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S20",
+    "title": "MegaBlocks",
+    "url": "https://arxiv.org/abs/2211.15841",
+    "type": "Research paper",
+    "inspection": "Abstract",
+    "scope_and_limit": "Routing/padding/token-dropping distinction; no speedup imported into proposed suite",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S21",
+    "title": "NCCL Tests",
+    "url": "https://github.com/NVIDIA/nccl-tests",
+    "type": "Original project",
+    "inspection": "Indexed usage and measurement sections",
+    "scope_and_limit": "Collective-probe route; application scaling requires separate tests",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S22",
+    "title": "DLIO",
+    "url": "https://github.com/argonne-lcf/dlio_benchmark",
+    "type": "Original project",
+    "inspection": "Indexed README and current documentation description",
+    "scope_and_limit": "Configurable I/O emulation; inspect release-specific capabilities",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S23",
+    "title": "MLPerf Storage",
+    "url": "https://github.com/mlcommons/storage",
+    "type": "Benchmark implementation",
+    "inspection": "Repository overview",
+    "scope_and_limit": "Dedicated storage scope; not an application-quality benchmark",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S24",
+    "title": "ANN-Benchmarks",
+    "url": "https://github.com/erikbern/ann-benchmarks",
+    "type": "Original project",
+    "inspection": "Repository and indexed result dimensions",
+    "scope_and_limit": "Recall/performance and index costs; RAG quality requires further evaluation",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S25",
+    "title": "WikiText",
+    "url": "https://huggingface.co/datasets/Salesforce/wikitext",
+    "type": "Dataset-owner card",
+    "inspection": "Dataset card",
+    "scope_and_limit": "Text split and preprocessing choices; language-modeling quality is not general assistant quality",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S26",
+    "title": "Mamba",
+    "url": "https://arxiv.org/abs/2312.00752",
+    "type": "Research paper",
+    "inspection": "Abstract",
+    "scope_and_limit": "Alternative state-space execution; does not substantiate diffusion-text claims",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S27",
+    "title": "PyTorch distributed communication",
+    "url": "https://docs.pytorch.org/docs/2.14/distributed.html",
+    "type": "Official documentation",
+    "inspection": "API overview",
+    "scope_and_limit": "Candidate communication route; exact backend/topology support must be checked",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S28",
+    "title": "Speculative decoding",
+    "url": "https://arxiv.org/abs/2211.17192",
+    "type": "Research paper",
+    "inspection": "Abstract",
+    "scope_and_limit": "Draft/verification and distribution-preserving algorithm; implementation conditions matter",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S29",
+    "title": "GPyTorch inference",
+    "url": "https://arxiv.org/abs/1809.11165",
+    "type": "Research paper",
+    "inspection": "Abstract",
+    "scope_and_limit": "Iterative matrix-based GP route; solver convergence remains part of experiment",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S30",
+    "title": "Whisper",
+    "url": "https://github.com/openai/whisper",
+    "type": "Original model project",
+    "inspection": "Repository overview",
+    "scope_and_limit": "Candidate speech pipeline; streaming/deployment behavior needs separate qualification",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  },
+  {
+    "id": "S31",
+    "title": "Gymnasium basic usage",
+    "url": "https://gymnasium.farama.org/introduction/basic_usage/",
+    "type": "Official project documentation",
+    "inspection": "Environment API sections",
+    "scope_and_limit": "Environment-step and episode semantics; no claim about RL algorithm efficiency",
+    "research_window": [
+      "2026-10-24",
+      "2026-10-25"
+    ]
+  }
+]

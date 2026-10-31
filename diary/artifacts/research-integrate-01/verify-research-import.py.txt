@@ -1,0 +1,94 @@
+"""Verify the preserved research import and its documentation links, offline."""
+import hashlib
+import json
+import re
+import sys
+from pathlib import Path
+from urllib.parse import unquote
+
+root = Path.cwd().resolve()
+# Optional overlay is used only before deployment; final verification uses the checkout.
+overlay = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else root
+def resolve(relative):
+    candidate = overlay / relative
+    return candidate if candidate.exists() else root / relative
+
+research = resolve('docs/research')
+manifest = json.loads((research/'import-manifest.json').read_text(encoding='utf-8'))
+for entry in manifest['files']:
+    raw=(research/entry['path']).read_bytes()
+    assert len(raw)==entry['bytes'], entry['path']
+    assert hashlib.sha256(raw).hexdigest()==entry['sha256'], entry['path']
+
+def headings(path):
+    anchors=set()
+    counts={}
+    fence=False
+    for line in path.read_text(encoding='utf-8').splitlines():
+        if line.lstrip().startswith(('```','~~~')):
+            fence=not fence
+        if fence:
+            continue
+        if re.match(r'^#{1,6} ',line):
+            title=re.sub(r'^#{1,6}\s+','',line).strip().rstrip('#').strip().lower()
+            title=re.sub(r'<[^>]+>','',title)
+            slug=re.sub(r'[^\w\- ]','',title).replace(' ','-')
+            number=counts.get(slug,0)
+            counts[slug]=number+1
+            anchors.add(slug if number==0 else f'{slug}-{number}')
+    anchors.update(re.findall(r'<a\s+(?:id|name)=["\']([^"\']+)',path.read_text(encoding='utf-8')))
+    return anchors
+
+changed = ['docs/documentation_map.md','agent-design-and-project-goals-documentations/task_tree.md',
+ 'diary/usage.md','diary/sessions/2026-10-25-research-integrate-01.md',
+ 'diary/artifacts/research-integrate-01/README.md']
+changed += ['src/hardware_benchmark/'+p for p in (
+ 'reports/reports_design.md','experiments/experiments_design.md','datasets/datasets_design.md',
+ 'backends/backends_design.md','benchmarks/benchmark_design.md','experiments/suites_design.md')]
+docs=[p.relative_to(overlay) for p in research.rglob('*.md')]+[Path(p) for p in changed]
+errors=[]
+links=0
+anchor_checks=0
+for relative in docs:
+    path=resolve(relative)
+    body=path.read_text(encoding='utf-8')
+    body=re.sub(r'```.*?```','',body,flags=re.S)
+    for match in re.finditer(r'\]\(([^)]+)\)',body):
+        link=match[1].strip('<>')
+        if re.match(r'^[a-zA-Z][a-zA-Z0-9+.-]*:',link):
+            continue
+        file,_,anchor=unquote(link).partition('#')
+        rel=(root/relative.parent/file).resolve().relative_to(root) if file else relative
+        dest=resolve(rel)
+        links+=1
+        if not dest.exists():
+            errors.append(f'{relative}: missing {link}')
+        elif anchor and dest.suffix=='.md':
+            anchor_checks+=1
+            if anchor not in headings(dest):
+                errors.append(f'{relative}: missing anchor {link}')
+
+json_files=list(research.rglob('*.json'))
+for path in json_files:
+    json.loads(path.read_text(encoding='utf-8'))
+bib=json.loads((research/'bibliography.json').read_text(encoding='utf-8'))
+assert len({r['reference_key'] for r in bib['references']})==len(bib['references'])
+assert bib['source_entries']==len(bib['references'])
+assert bib['exact_distinct_urls']==len({u for r in bib['references'] for u in r['urls']})
+assert bib['canonical_url_groups']==len(bib['groups'])
+task=resolve('agent-design-and-project-goals-documentations/task_tree.md').read_text(encoding='utf-8')
+adoption=(research/'adoption-map.md').read_text(encoding='utf-8')
+task_ids=set(re.findall(r'\b[A-Z]+(?:-[A-Z]+)*-\d{2}\b',adoption))
+task_ids={identifier for identifier in task_ids if not identifier.startswith(('RI-', 'BT-', 'DP-', 'PX-', 'QX-', 'QO-', 'CX-', 'CP-', 'BC-', 'CC-'))}
+for task_id in task_ids:
+    assert task_id in task,task_id
+assert len(re.findall(r'^## RI-\d{2}',adoption,re.M))==10
+output=dict(status='passed' if not errors else 'failed', imported_files=len(manifest['files']),
+    json_files=len(json_files), markdown_documents=len(docs), local_links=links,
+    heading_anchors=anchor_checks, adoption_decisions=10, task_ids_checked=sorted(task_ids),
+    errors=errors, limits=['External URLs not fetched','No full JSON Schema certification',
+                          'No scientific or hardware validation','No fresh runtime tests'])
+artifact=overlay/'diary/artifacts/research-integrate-01/integration-checks.json'
+artifact.write_text(json.dumps(output,indent=2)+'\n',encoding='utf-8')
+print(json.dumps(output,indent=2))
+assert not errors,errors

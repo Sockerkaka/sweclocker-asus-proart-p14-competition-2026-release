@@ -1,0 +1,68 @@
+{
+  "format": "rf_experiment_manifest",
+  "version": "1.0",
+  "session_id": "1b40173b-66d9-4068-ac2b-377dbb8d0db9",
+  "finished_at": "2026-10-20T18:48:16.086144+00:00",
+  "outcomes": [
+    {
+      "index": 1,
+      "attempt_id": "fd517a42-abae-469b-b487-e24d92b01653",
+      "case_key": "91f6073dca337ed5425ebee790139190af0c0309e3bef4242e67a3fbb4b9d4eb",
+      "status": "ok",
+      "phase": "complete",
+      "reason": null,
+      "report": "trial-1.json",
+      "sha256": "57e67d8653728e7d3c80e790548c56d83bd10b02b56d382a0aead3a03af3f41d"
+    },
+    {
+      "index": 2,
+      "attempt_id": "9011e49f-add4-4747-b1bb-970826d8f2eb",
+      "case_key": "1651b4e1d0343faf726932c20c0b3d9b510da00cc82b0802dd91aecdf846e2f0",
+      "status": "ok",
+      "phase": "complete",
+      "reason": null,
+      "report": "trial-2.json",
+      "sha256": "1ae72e111168e2407e0f03c3a9e0ec054864c5552f1a86510d8c254baac3793a"
+    },
+    {
+      "index": 3,
+      "attempt_id": "de0ebe1e-240b-4cf0-a30b-0f34c2deea73",
+      "case_key": "91f6073dca337ed5425ebee790139190af0c0309e3bef4242e67a3fbb4b9d4eb",
+      "status": "ok",
+      "phase": "complete",
+      "reason": null,
+      "report": "trial-3.json",
+      "sha256": "8eb28204e933a1a0a8fec95bbde4b4be2189da34e116410749e8b014a6465186"
+    },
+    {
+      "index": 4,
+      "attempt_id": "ac325381-c490-495b-a5ec-df0bcdbe5e95",
+      "case_key": "1651b4e1d0343faf726932c20c0b3d9b510da00cc82b0802dd91aecdf846e2f0",
+      "status": "ok",
+      "phase": "complete",
+      "reason": null,
+      "report": "trial-4.json",
+      "sha256": "9e9e3eaa3c17b33f4049a6f3cc849379e90a62062156e0f8df613cc730607a79"
+    },
+    {
+      "index": 5,
+      "attempt_id": "f3295d7a-c028-4ba1-969c-a1089db459d1",
+      "case_key": "91f6073dca337ed5425ebee790139190af0c0309e3bef4242e67a3fbb4b9d4eb",
+      "status": "ok",
+      "phase": "complete",
+      "reason": null,
+      "report": "trial-5.json",
+      "sha256": "d5b827feaeba370959f6fd5283351aad7ace9c59e69fbc60032c38e8a84ddf5a"
+    },
+    {
+      "index": 6,
+      "attempt_id": "dbde776c-3489-462a-9a17-7eb1ae854ff2",
+      "case_key": "1651b4e1d0343faf726932c20c0b3d9b510da00cc82b0802dd91aecdf846e2f0",
+      "status": "ok",
+      "phase": "complete",
+      "reason": null,
+      "report": "trial-6.json",
+      "sha256": "8774a12d6b9dcc42ed09d83ffe1890a5a41b6188cf096ab364bfe4605ccc7d4a"
+    }
+  ]
+}

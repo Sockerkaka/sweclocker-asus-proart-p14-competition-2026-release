@@ -1,0 +1,19 @@
+{
+  "checks": "passed",
+  "optimizations": 24,
+  "sources": 38,
+  "protocols": 16,
+  "word_counts_whitespace": {
+    "evidence-ledger.md": 1341,
+    "evidence-tables.md": 2051,
+    "experiments.md": 1667,
+    "README.md": 299,
+    "report.md": 5353
+  },
+  "limitations": [
+    "No ML benchmark executed",
+    "No full JSON Schema validation",
+    "External URL availability not checked by this script",
+    "Statistical intervals are illustrative, not estimated"
+  ]
+}

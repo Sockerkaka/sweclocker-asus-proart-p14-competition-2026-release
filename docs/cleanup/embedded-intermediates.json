@@ -1,0 +1,182 @@
+[
+  {
+    "source_path": "dist/m4b-preview-v1/build/HardwareBenchmark/HardwareBenchmark.pkg",
+    "archive_path": "dist/m4b-preview-v1/HardwareBenchmark-Windows-x64.zip",
+    "archive_sha256": "ce2ffd06be7e4c8375a9242f78cad5767af0376d9250930e9974247a29745e1e",
+    "zip_member": "HardwareBenchmark/HardwareBenchmark.exe",
+    "offset": 369664,
+    "length": 20981139,
+    "sha256": "e40b08f39f40de52a3cb30eba7c8d42f2cd10a52581e33079dbce6cc9294bb47"
+  },
+  {
+    "source_path": "dist/m4b-preview-v1/build/HardwareBenchmark/PYZ-00.pyz",
+    "archive_path": "dist/m4b-preview-v1/HardwareBenchmark-Windows-x64.zip",
+    "archive_sha256": "ce2ffd06be7e4c8375a9242f78cad5767af0376d9250930e9974247a29745e1e",
+    "zip_member": "HardwareBenchmark/HardwareBenchmark.exe",
+    "offset": 396798,
+    "length": 20953277,
+    "sha256": "30257e9fbad8551b6456bef00d2848328c77b1707759f6d137c0f4f92f770d6b"
+  },
+  {
+    "source_path": "dist/m4b-preview-v2/build/HardwareBenchmark/HardwareBenchmark.pkg",
+    "archive_path": "dist/m4b-preview-v2/HardwareBenchmark-Windows-x64.zip",
+    "archive_sha256": "2885f63d77c82d30cf1ca3ae7ec21dd79225f80c39d6bbedc59658cdadb97d5c",
+    "zip_member": "HardwareBenchmark/HardwareBenchmark.exe",
+    "offset": 369664,
+    "length": 20981740,
+    "sha256": "4aee1c8bb5ee56a848390791642d41aa72009977dcdd498c5f610c72eeff1ed8"
+  },
+  {
+    "source_path": "dist/m4b-preview-v2/build/HardwareBenchmark/PYZ-00.pyz",
+    "archive_path": "dist/m4b-preview-v2/HardwareBenchmark-Windows-x64.zip",
+    "archive_sha256": "2885f63d77c82d30cf1ca3ae7ec21dd79225f80c39d6bbedc59658cdadb97d5c",
+    "zip_member": "HardwareBenchmark/HardwareBenchmark.exe",
+    "offset": 396798,
+    "length": 20953878,
+    "sha256": "af6a58de454de3c485b87c8bfd8101ce2f02674a533f2c33e80d1ca7dc6ddf5c"
+  },
+  {
+    "source_path": "dist/m4b-preview-v3/build/HardwareBenchmark/HardwareBenchmark.pkg",
+    "archive_path": "dist/m4b-preview-v3/HardwareBenchmark-Windows-x64.zip",
+    "archive_sha256": "0d38ee92649b951a3e85a2d9d8e0605f3907cc8c9b8b0237a3f996d2d6b08691",
+    "zip_member": "HardwareBenchmark/HardwareBenchmark.exe",
+    "offset": 369664,
+    "length": 20981775,
+    "sha256": "f8f5fb0a46d03847e7165611013a17f4df509deba7c3e5d51087248c7e376ac3"
+  },
+  {
+    "source_path": "dist/m4b-preview-v3/build/HardwareBenchmark/PYZ-00.pyz",
+    "archive_path": "dist/m4b-preview-v3/HardwareBenchmark-Windows-x64.zip",
+    "archive_sha256": "0d38ee92649b951a3e85a2d9d8e0605f3907cc8c9b8b0237a3f996d2d6b08691",
+    "zip_member": "HardwareBenchmark/HardwareBenchmark.exe",
+    "offset": 396798,
+    "length": 20953913,
+    "sha256": "0a25690d0f39d5dce36294ce38433703a8c08679645b99c4fdcdc5aadece85cd"
+  },
+  {
+    "source_path": "dist/m4b-preview-v4/build/HardwareBenchmark/HardwareBenchmark.pkg",
+    "archive_path": "dist/m4b-preview-v4/HardwareBenchmark-Windows-x64.zip",
+    "archive_sha256": "caa650ef90330b28c8fffece721b1b6c17116a1079eddaf8a1b76ad8de4121b5",
+    "zip_member": "HardwareBenchmark/HardwareBenchmark.exe",
+    "offset": 369664,
+    "length": 20981683,
+    "sha256": "10a62f74f16d4d242b5c8e3fc74ff9ad228ad8fd55425dfa634f92e658fb3b66"
+  },
+  {
+    "source_path": "dist/m4b-preview-v4/build/HardwareBenchmark/PYZ-00.pyz",
+    "archive_path": "dist/m4b-preview-v4/HardwareBenchmark-Windows-x64.zip",
+    "archive_sha256": "caa650ef90330b28c8fffece721b1b6c17116a1079eddaf8a1b76ad8de4121b5",
+    "zip_member": "HardwareBenchmark/HardwareBenchmark.exe",
+    "offset": 396798,
+    "length": 20953821,
+    "sha256": "346568b20bd009ee16a0f9591824d561cbf9ffb8dedc03a9a7a51df2fde812b1"
+  },
+  {
+    "source_path": "dist/ce-package-01-build/build/portable/HardwareBenchmark.pkg",
+    "archive_path": "dist/ce-package-01-build/HardwareBenchmark-Windows-x64.zip",
+    "archive_sha256": "d3fd5446989e90fee6ac9ecf277ac76c04a9fe60c174867eeeb20f1878ff1072",
+    "zip_member": "HardwareBenchmark/HardwareBenchmark.exe",
+    "offset": 369664,
+    "length": 21109218,
+    "sha256": "f972bce9957f6695076de993fe000f8aee166f78b1c9c309b4692aa9d58d41b2"
+  },
+  {
+    "source_path": "dist/ce-package-01-build/build/portable/HardwareBenchmarkCLI.pkg",
+    "archive_path": "dist/ce-package-01-build/HardwareBenchmark-Windows-x64.zip",
+    "archive_sha256": "d3fd5446989e90fee6ac9ecf277ac76c04a9fe60c174867eeeb20f1878ff1072",
+    "zip_member": "HardwareBenchmark/HardwareBenchmarkCLI.exe",
+    "offset": 373248,
+    "length": 21109218,
+    "sha256": "f972bce9957f6695076de993fe000f8aee166f78b1c9c309b4692aa9d58d41b2"
+  },
+  {
+    "source_path": "dist/ce-package-01-build/build/portable/PYZ-00.pyz",
+    "archive_path": "dist/ce-package-01-build/HardwareBenchmark-Windows-x64.zip",
+    "archive_sha256": "d3fd5446989e90fee6ac9ecf277ac76c04a9fe60c174867eeeb20f1878ff1072",
+    "zip_member": "HardwareBenchmark/HardwareBenchmark.exe",
+    "offset": 396786,
+    "length": 21081352,
+    "sha256": "f42778f62e435abb7c52b913a4317d0ef2f184202db95a8f2065e46691fc19e3"
+  },
+  {
+    "source_path": "dist/cnn-package-2026-10-22/build/portable/HardwareBenchmark.pkg",
+    "archive_path": "dist/cnn-package-2026-10-22/HardwareBenchmark-Windows-x64.zip",
+    "archive_sha256": "2972388720feab61238353f43c02c4c8928ccf715d88a8053d3dd3bf629495d4",
+    "zip_member": "HardwareBenchmark/HardwareBenchmark.exe",
+    "offset": 369664,
+    "length": 48714804,
+    "sha256": "52effb9f809393222786e259d4f1fac01a26725d9c185e50656432a7731c4df0"
+  },
+  {
+    "source_path": "dist/cnn-package-2026-10-22/build/portable/HardwareBenchmarkCLI.pkg",
+    "archive_path": "dist/cnn-package-2026-10-22/HardwareBenchmark-Windows-x64.zip",
+    "archive_sha256": "2972388720feab61238353f43c02c4c8928ccf715d88a8053d3dd3bf629495d4",
+    "zip_member": "HardwareBenchmark/HardwareBenchmarkCLI.exe",
+    "offset": 373248,
+    "length": 48714804,
+    "sha256": "52effb9f809393222786e259d4f1fac01a26725d9c185e50656432a7731c4df0"
+  },
+  {
+    "source_path": "dist/cnn-package-2026-10-22/build/portable/PYZ-00.pyz",
+    "archive_path": "dist/cnn-package-2026-10-22/HardwareBenchmark-Windows-x64.zip",
+    "archive_sha256": "2972388720feab61238353f43c02c4c8928ccf715d88a8053d3dd3bf629495d4",
+    "zip_member": "HardwareBenchmark/HardwareBenchmark.exe",
+    "offset": 396786,
+    "length": 48686938,
+    "sha256": "874f0015df672cfb0a0d3eeb249b33a682a3f7c702ec3edbab3338fcf3df74a7"
+  },
+  {
+    "source_path": "dist/release-2026-10-25/build/portable/HardwareBenchmark.pkg",
+    "archive_path": "dist/release-2026-10-25/HardwareBenchmark-Windows-x64.zip",
+    "archive_sha256": "a5f58811c4971db88d63515243b5f1230bee07ce8f23e170f2ce86de7e1ae0ac",
+    "zip_member": "HardwareBenchmark/HardwareBenchmark.exe",
+    "offset": 369664,
+    "length": 48714804,
+    "sha256": "52effb9f809393222786e259d4f1fac01a26725d9c185e50656432a7731c4df0"
+  },
+  {
+    "source_path": "dist/release-2026-10-25/build/portable/HardwareBenchmarkCLI.pkg",
+    "archive_path": "dist/release-2026-10-25/HardwareBenchmark-Windows-x64.zip",
+    "archive_sha256": "a5f58811c4971db88d63515243b5f1230bee07ce8f23e170f2ce86de7e1ae0ac",
+    "zip_member": "HardwareBenchmark/HardwareBenchmarkCLI.exe",
+    "offset": 373248,
+    "length": 48714804,
+    "sha256": "52effb9f809393222786e259d4f1fac01a26725d9c185e50656432a7731c4df0"
+  },
+  {
+    "source_path": "dist/release-2026-10-25/build/portable/PYZ-00.pyz",
+    "archive_path": "dist/release-2026-10-25/HardwareBenchmark-Windows-x64.zip",
+    "archive_sha256": "a5f58811c4971db88d63515243b5f1230bee07ce8f23e170f2ce86de7e1ae0ac",
+    "zip_member": "HardwareBenchmark/HardwareBenchmark.exe",
+    "offset": 396786,
+    "length": 48686938,
+    "sha256": "874f0015df672cfb0a0d3eeb249b33a682a3f7c702ec3edbab3338fcf3df74a7"
+  },
+  {
+    "source_path": "dist/release-2026-10-25-r2/build/portable/HardwareBenchmark.pkg",
+    "archive_path": "dist/release-2026-10-25-r2/HardwareBenchmark-Windows-x64.zip",
+    "archive_sha256": "6cd1f7a761af84280a069f49425a8a73263845f37e3a9d1e0cdbdec65fe4c54c",
+    "zip_member": "HardwareBenchmark/HardwareBenchmark.exe",
+    "offset": 369664,
+    "length": 48714776,
+    "sha256": "22b5dca58c2ac306f60dceb02066875a04a4bb56cd6e0ebbe4c6a1d1f09ee0f8"
+  },
+  {
+    "source_path": "dist/release-2026-10-25-r2/build/portable/HardwareBenchmarkCLI.pkg",
+    "archive_path": "dist/release-2026-10-25-r2/HardwareBenchmark-Windows-x64.zip",
+    "archive_sha256": "6cd1f7a761af84280a069f49425a8a73263845f37e3a9d1e0cdbdec65fe4c54c",
+    "zip_member": "HardwareBenchmark/HardwareBenchmarkCLI.exe",
+    "offset": 373248,
+    "length": 48714776,
+    "sha256": "22b5dca58c2ac306f60dceb02066875a04a4bb56cd6e0ebbe4c6a1d1f09ee0f8"
+  },
+  {
+    "source_path": "dist/release-2026-10-25-r2/build/portable/PYZ-00.pyz",
+    "archive_path": "dist/release-2026-10-25-r2/HardwareBenchmark-Windows-x64.zip",
+    "archive_sha256": "6cd1f7a761af84280a069f49425a8a73263845f37e3a9d1e0cdbdec65fe4c54c",
+    "zip_member": "HardwareBenchmark/HardwareBenchmark.exe",
+    "offset": 396786,
+    "length": 48686910,
+    "sha256": "2ee82ca48a0daf2b6e8feaf4b7b1b5512ba6e556697e5fbdf4b3649f7dd8de73"
+  }
+]

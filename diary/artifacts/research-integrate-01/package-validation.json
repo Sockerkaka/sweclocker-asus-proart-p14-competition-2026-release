@@ -1,0 +1,36 @@
+{
+  "scope": "Offline artifact structure/arithmetic only, run in copied workspace, no external links or hardware verified",
+  "interpreter": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "packages": [
+    {
+      "package": "benchmark-coverage-2026-10-24",
+      "script": "build_catalogue.py",
+      "exit_code": 0,
+      "generated_differences": []
+    },
+    {
+      "package": "bottleneck-transitions-2026-10-23",
+      "script": "validate_analysis.py",
+      "exit_code": 0,
+      "generated_differences": []
+    },
+    {
+      "package": "cross-platform-execution-2026-10-24",
+      "script": "build_catalogue.py",
+      "exit_code": 0,
+      "generated_differences": []
+    },
+    {
+      "package": "dataset-properties-2026-10-24",
+      "script": "build_catalogue.py",
+      "exit_code": 0,
+      "generated_differences": []
+    },
+    {
+      "package": "quality-preserving-optimizations-2026-10-24",
+      "script": "build_catalogue.py",
+      "exit_code": 0,
+      "generated_differences": []
+    }
+  ]
+}

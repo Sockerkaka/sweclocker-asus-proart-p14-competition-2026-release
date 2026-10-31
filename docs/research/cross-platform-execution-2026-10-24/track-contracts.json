@@ -1,0 +1,74 @@
+{
+  "research_date": "2026-10-24",
+  "common_admission": [
+    "frozen_workload",
+    "correctness_gate",
+    "held_out_quality_gate",
+    "placement_evidence",
+    "explicit_timing_boundary",
+    "version_provenance"
+  ],
+  "tracks": [
+    {
+      "id": "A",
+      "name": "Controlled code",
+      "lanes": [
+        "primitive_or_block",
+        "model_graph",
+        "application"
+      ],
+      "controls": [
+        "checkpoint",
+        "tokenizer",
+        "input_schedule",
+        "semantic_work",
+        "batch",
+        "numerical_contract",
+        "compilation_policy",
+        "optimization_class",
+        "residency_boundary"
+      ],
+      "placement_lanes": [
+        "strict_declared_target",
+        "intentional_hybrid"
+      ],
+      "interpretation": "Common implementation performance on each supported platform; not pure hardware",
+      "missing_cell_policy": "retain_failure_reason_without_model_or_precision_substitution"
+    },
+    {
+      "id": "B",
+      "name": "Best supported backend",
+      "lanes": [
+        "B0",
+        "B1"
+      ],
+      "B0": "Same checkpoint and numerical contract; backend-specific implementation allowed",
+      "B1": "Quality-qualified transformed artifact; transformation and calibration disclosed",
+      "controls": [
+        "task",
+        "quality_gate",
+        "service_objective",
+        "resource_budget",
+        "tuning_budget",
+        "held_out_inputs"
+      ],
+      "required_costs": [
+        "conversion",
+        "calibration",
+        "compilation",
+        "load",
+        "cold",
+        "warm",
+        "sustained"
+      ],
+      "interpretation": "Best found system configuration within the declared search budget",
+      "missing_cell_policy": "retain_failures_and_rejected_candidates"
+    }
+  ],
+  "aggregation": {
+    "common_subset_required": true,
+    "coverage_denominator_required": true,
+    "failed_runs_are_zero_throughput": false,
+    "hardware_percentage_claim_without_counterfactuals": false
+  }
+}

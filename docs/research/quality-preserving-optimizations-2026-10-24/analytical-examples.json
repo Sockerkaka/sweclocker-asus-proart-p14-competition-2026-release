@@ -1,0 +1,86 @@
+{
+  "status": "hypothetical_analytical_examples_not_measurements",
+  "setup": {
+    "preparation_seconds": 120,
+    "baseline_seconds_per_call": 0.02,
+    "candidate_seconds_per_call": 0.012,
+    "break_even_calls": 15000.0,
+    "horizons": [
+      {
+        "calls": 1000,
+        "baseline_seconds": 20.0,
+        "candidate_seconds": 132.0
+      },
+      {
+        "calls": 100000,
+        "baseline_seconds": 2000.0,
+        "candidate_seconds": 1320.0
+      }
+    ]
+  },
+  "speculation": {
+    "assumption": "constant baseline target-step cost; no concurrency model",
+    "baseline_ms_per_token": 10,
+    "cycle_ms": 30,
+    "cases": [
+      {
+        "committed_tokens_per_cycle": 4,
+        "speedup": 1.3333333333333333
+      },
+      {
+        "committed_tokens_per_cycle": 2,
+        "speedup": 0.6666666666666666
+      }
+    ]
+  },
+  "amdahl": {
+    "optimized_fraction": 0.3,
+    "stage_speedup": 4,
+    "total_speedup": 1.2903225806451615
+  },
+  "cascade": {
+    "cheap_ms": 20,
+    "fallback_ms": 100,
+    "break_even_fallback_fraction": 0.8,
+    "quality_preservation_established": false
+  },
+  "energy": {
+    "baseline_joules": 2500,
+    "candidate_joules": 2240
+  },
+  "quality_gate": {
+    "unit": "percentage_points",
+    "margin": 0.5,
+    "intervals_are": "illustrative_inputs_not_estimated_from_data",
+    "cases": [
+      {
+        "interval": [
+          -0.4,
+          0.1
+        ],
+        "decision": "pass"
+      },
+      {
+        "interval": [
+          -0.8,
+          0.1
+        ],
+        "decision": "inconclusive"
+      },
+      {
+        "interval": [
+          -1.2,
+          -0.7
+        ],
+        "decision": "fail"
+      }
+    ]
+  },
+  "separate_source_derived_arithmetic": {
+    "source_id": "S27",
+    "status": "calculated_from_published_table_not_local_measurement",
+    "batch_4_speedup": 0.7142857142857143,
+    "batch_16_speedup": 1.2293519695044473,
+    "f1_difference_percentage_points": -0.44000000000001194
+  }
+}

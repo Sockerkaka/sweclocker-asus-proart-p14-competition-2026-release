@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "research_end": "2026-10-25",
+  "core_module_count": 6,
+  "application_family_count": 5,
+  "required_case_group_count": 17,
+  "specialist_pack_count": 10,
+  "distributed_topology_pack_count": 6,
+  "qualification_track_count": 1,
+  "source_count": 31,
+  "transition_mapping_count": 32,
+  "property_mapping_count": 11,
+  "local_links_checked": 19,
+  "word_counts": {
+    "core-suite.md": 2183,
+    "coverage-map.md": 1206,
+    "evidence-ledger.md": 938,
+    "extensions.md": 1743,
+    "README.md": 278,
+    "report.md": 2513,
+    "selection-method.md": 1930
+  },
+  "checks": [
+    "JSON parsing",
+    "unique identifiers and expected counts",
+    "case counts per module",
+    "source and owner references",
+    "complete prior transition/property ID coverage",
+    "local file links",
+    "unmeasured states and null observations",
+    "exact synthetic selector solution and infeasible/empty cases",
+    "embedding memory arithmetic"
+  ],
+  "not_validated": [
+    "source truth or external link availability",
+    "hardware execution",
+    "empirical redundancy",
+    "quality margins",
+    "runtime cost",
+    "global minimality"
+  ]
+}

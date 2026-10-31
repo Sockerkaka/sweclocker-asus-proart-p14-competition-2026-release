@@ -1,0 +1,8 @@
+{
+  "source": "benchmark_results\\release-2026-10-25\\core-runs\\cpu-baseline-2026-10-24_22-48-08-757247Z-8c624cab-9680-457d-951a-7b31b34aaac9.json",
+  "source_sha256": "f224c3244cef2b2120188cf2357e37d492e1d9a2c444f02443b048e706f2eae3",
+  "derivative_sha256": "f6bb955170b21a65385b55e42af4fe2ab659ae6a4685982c0aa94b68e854d7b5",
+  "redacted_fields": [],
+  "measurement_values_unchanged": true,
+  "review": "Local derivative; owner privacy/publication review remains required"
+}

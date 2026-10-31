@@ -1,0 +1,83 @@
+{
+  "date": "2026-10-26",
+  "revision": "private-revision-017",
+  "method": "Read source/targeted sections and existing test definitions; no fresh runtime execution",
+  "files": [
+    {
+      "path": "src/hardware_benchmark/experiments/rf_supervisor.py",
+      "sha256": "f6596cf9509f501ba6254b0fd48c65888151105472481094bd7078c00c7931ee"
+    },
+    {
+      "path": "src/hardware_benchmark/experiments/rf_execution.py",
+      "sha256": "86c1559bb5fb25992cf690e47857d27106b4782c4fca9d6c9d4061d684d1e9d4"
+    },
+    {
+      "path": "src/hardware_benchmark/experiments/rf_worker.py",
+      "sha256": "753a25d348e8d3162fb6b59e4bc7dc21d96692720c23b3622032fdede682b9a6"
+    },
+    {
+      "path": "src/hardware_benchmark/experiments/rf_profiles.py",
+      "sha256": "8c5c6baf2708ff086baad639baf551117e6e39f08db0ad96b9450d4f73268f0a"
+    },
+    {
+      "path": "src/hardware_benchmark/experiments/torch_execution.py",
+      "sha256": "658b60ab4547ea87a0090ac2d2dd5fe10a631dff1579f1431c8f25df532fb4ab"
+    },
+    {
+      "path": "src/hardware_benchmark/experiments/torch_cnn_profiles.py",
+      "sha256": "c1a921cc80143a5b67c9e4900b0d7cffe09f2fa9bbd6f470048efcf49b241a0c"
+    },
+    {
+      "path": "src/hardware_benchmark/benchmarks/random_forest.py",
+      "sha256": "836d59d5e4fc1abde8f34f7c1fe9501e438579e07d0ddc066d0bfeba102dcf2d"
+    },
+    {
+      "path": "src/hardware_benchmark/benchmarks/torch_training.py",
+      "sha256": "44e016459b1511b8fd6200f7d2e78d78e98e372eea1178f5dc7976fa67b907a2"
+    },
+    {
+      "path": "src/hardware_benchmark/benchmarks/torch_runtime.py",
+      "sha256": "641b05f4517be424fb4423ec3525f82979b8b5b355f56914aad8961fb1b2ffa5"
+    },
+    {
+      "path": "src/hardware_benchmark/benchmarks/cpu_baseline.py",
+      "sha256": "55b21c4ca6a4711a5f413961d5f4057d9abc19c62f7436a7109f145a83831301"
+    },
+    {
+      "path": "src/hardware_benchmark/datasets/random_forest.py",
+      "sha256": "219c42fb5c7e92af6e44eb0eb8ee8e92aee0e837460db382a98011cb05330e37"
+    },
+    {
+      "path": "src/hardware_benchmark/reports/rf_experiment_summary.py",
+      "sha256": "7f36e969264ca073371f22c45e1f88b020bffc263a5566af04bc56c176ce83c0"
+    },
+    {
+      "path": "src/hardware_benchmark/reports/rf_experiment_evidence.py",
+      "sha256": "169eb1e07a821043351318c69cf9aa5d1298b7be72a1ed8e3ff45329817d5cee"
+    },
+    {
+      "path": "src/hardware_benchmark/reports/torch_report.py",
+      "sha256": "06fe98530f213f8c6852db5f4d44a5fd45e7575b7fcbd6fd884c1656e4f90b9e"
+    },
+    {
+      "path": "src/hardware_benchmark/storage.py",
+      "sha256": "e32a44544b28ff604cf622db81faf4829c79dc66a301e3714ada08b4b64d9dbe"
+    },
+    {
+      "path": "src/hardware_benchmark/desktop/custom_controller.py",
+      "sha256": "818b3d104e97245875c16a74839d68111fbe01b00eea72b77c245529b7a2dd97"
+    },
+    {
+      "path": "src/hardware_benchmark/desktop/torch_controller.py",
+      "sha256": "6f4ea3d6b14db2f2995d74da86e1fe815e722fcf0b4e43f21497856fceaa802d"
+    },
+    {
+      "path": "tests/unit/test_torch_cnn.py",
+      "sha256": "f568b64a48b8fadbd09938c767a6390bc7e309426a43eedf90f7fd5813e9526c"
+    },
+    {
+      "path": "tests/unit/test_rf_execution.py",
+      "sha256": "69e3ab50cb58cc6afc0562edffb32dfc438a19604692c09c263f4025a53bd7e5"
+    }
+  ]
+}

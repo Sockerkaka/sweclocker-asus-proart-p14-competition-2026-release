@@ -1,0 +1,13 @@
+{
+    "files.encoding": "utf8",
+    "files.eol": "\r\n",
+    "python.analysis.typeCheckingMode": "strict",
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}/src"
+    ],
+    "python.testing.pytestEnabled": true,
+    "python.testing.unittestEnabled": false,
+    "python.testing.pytestArgs": [
+        "tests"
+    ]
+}

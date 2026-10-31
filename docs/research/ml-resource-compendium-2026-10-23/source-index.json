@@ -1,0 +1,390 @@
+{
+  "review_type": "scoping_research",
+  "accessed_date": "2026-10-23",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/1603.02754",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/1702.08734",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/1906.00091",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/1910.02054",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2001.08361",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2007.06700",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2104.08663",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2203.15556",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2205.14135",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2206.00927",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2210.17323",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2211.17192",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.14314",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2306.00978",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2308.14508",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.06180",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2312.00752",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2401.09670",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.02310",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.15204",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.19437",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.02872",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.13247",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.05116",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.05475",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.00146",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.23055",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.33947",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.13036",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.14389",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/html/2607.05475v2",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/html/2608.00146v1",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://arxiv.org/html/2610.14389v1",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://developer.nvidia.com/blog/nvidia-hopper-architecture-in-depth/",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://docs.cloud.google.com/tpu/docs/performance-guide?hl=en",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://docs.nvidia.com/nsight-compute/NsightCompute/index.html",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://docs.pytorch.org/tutorials/recipes/recipes/tuning_guide",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://docs.vllm.ai/en/latest/cli/bench/serve/",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://escholarship.org/uc/item/5tz795vq",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://github.com/dmlc/xgboost/blob/master/doc/tutorials/external_memory.rst",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/tree/master/tools/llama-bench",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://github.com/pdebench/PDEBench",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://huggingface.co/datasets/BeIR/beir/blob/main/README.md",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://ml-explore.github.io/mlx/build/html/index.html",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://mlcommons.org/2024/08/mlc-algoperf-benchmark-competition/",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://mlcommons.org/2026/09/mlperf-inference-v6-1-results/",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://mlcommons.org/benchmarks/algorithms/",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://mlcommons.org/benchmarks/inference-datacenter/",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://mlcommons.org/benchmarks/training/",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://ogb.stanford.edu/docs/leader_overview/",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://ogb.stanford.edu/docs/nodeprop/",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://onnxruntime.ai/docs/execution-providers/",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://openreview.net/attachment?id=VqkAKQibpq&name=pdf",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://papers.neurips.cc/paper_files/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://papers.neurips.cc/paper_files/paper/2024/file/7ede97c3e082c6df10a8d6103a2eebd2-Paper-Conference.pdf",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://scikit-learn.org/stable/computing/parallelism.html",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/gaussian_process.html",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.svm.SVC.html",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://www.amd.com/en/products/software/rocm.html",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://www.nvidia.com/en-gb/products/rtx-spark/specifications/",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://www.nvidia.com/en-us/products/workstations/dgx-spark/",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    },
+    {
+      "url": "https://xgboost.readthedocs.io/en/stable/gpu/",
+      "accessed_date": "2026-10-23",
+      "evidence_location": "compendium.md",
+      "note": "See linked discussion for claim scope; not an independent replication."
+    }
+  ]
+}

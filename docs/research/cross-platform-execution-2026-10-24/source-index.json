@@ -1,0 +1,308 @@
+[
+  {
+    "id": "S01",
+    "title": "Benanza",
+    "url": "https://arxiv.org/html/1911.06922v3",
+    "kind": "Research paper",
+    "inspection": "Relevant full-text methods and results",
+    "scope_and_limit": "Historical controlled software intervention; versions and model-specific effects matter",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S02",
+    "title": "Apple WWDC 2024 deployment session",
+    "url": "https://developer.apple.com/videos/play/wwdc2024/10161/",
+    "kind": "Vendor demonstration",
+    "inspection": "Transcript",
+    "scope_and_limit": "State-management example; not a general cross-platform comparison",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S03",
+    "title": "Edge inference study",
+    "url": "https://arxiv.org/html/2603.23640v2",
+    "kind": "Research preprint",
+    "inspection": "Relevant full-text methods and results",
+    "scope_and_limit": "Heterogeneous runtimes and measurement boundaries; do not derive a hardware-only ranking",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S04",
+    "title": "MultiKernelBench",
+    "url": "https://arxiv.org/abs/2507.17773",
+    "kind": "Research preprint",
+    "inspection": "Abstract",
+    "scope_and_limit": "Kernel coverage motivation; no detailed result claims drawn from abstract",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S05",
+    "title": "ORT execution providers",
+    "url": "https://onnxruntime.ai/docs/execution-providers/",
+    "kind": "Official documentation",
+    "inspection": "Page",
+    "scope_and_limit": "Partitioning and provider selection; availability does not prove placement",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S06",
+    "title": "OpenVINO supported devices",
+    "url": "https://docs.openvino.ai/2026/documentation/compatibility-and-support/supported-devices.html",
+    "kind": "Official documentation",
+    "inspection": "Indexed table",
+    "scope_and_limit": "Broad support summary; conflict with more specific preview documentation retained",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S07",
+    "title": "OpenVINO NPU device",
+    "url": "https://docs.openvino.ai/2026/openvino-workflow/running-inference/inference-devices-and-modes/npu-device.html",
+    "kind": "Official documentation",
+    "inspection": "Detailed indexed sections",
+    "scope_and_limit": "Conditional compiler, shape and lifecycle support; preview scope matters",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S08",
+    "title": "Ryzen AI model execution",
+    "url": "https://github.com/amd/ryzen-ai-documentation/blob/main/docs/modelrun.rst",
+    "kind": "Official project documentation",
+    "inspection": "Page",
+    "scope_and_limit": "Internal partition-report mechanism; main branch is mutable",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S09",
+    "title": "Ryzen AI installation example",
+    "url": "https://github.com/amd/ryzen-ai-documentation/blob/main/docs/inst.rst",
+    "kind": "Official project documentation",
+    "inspection": "Indexed example logs",
+    "scope_and_limit": "Demonstrates nested placement reporting; example counts are not universal",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S10",
+    "title": "OpenVINO AUTO",
+    "url": "https://docs.openvino.ai/2026/openvino-workflow/running-inference/inference-devices-and-modes/auto-device-selection.html",
+    "kind": "Official documentation",
+    "inspection": "Relevant page sections",
+    "scope_and_limit": "Startup, target identity and retry policy; explicit configuration required",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S11",
+    "title": "PyTorch MPS environment variables",
+    "url": "https://docs.pytorch.org/docs/2.14/mps_environment_variables.html",
+    "kind": "Official documentation",
+    "inspection": "Indexed content and page",
+    "scope_and_limit": "Numerical/fallback flags; version-specific interface",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S12",
+    "title": "ORT QNN provider",
+    "url": "https://onnxruntime.ai/docs/execution-providers/QNN-ExecutionProvider.html",
+    "kind": "Official documentation",
+    "inspection": "Relevant page sections",
+    "scope_and_limit": "HTP route and strict fallback controls; not all QNN capabilities in every integration",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S13",
+    "title": "ORT graph optimizations",
+    "url": "https://onnxruntime.ai/docs/performance/model-optimizations/graph-optimizations.html",
+    "kind": "Official documentation",
+    "inspection": "Detailed indexed sections",
+    "scope_and_limit": "Transformation stages and artifact assumptions; inspect effective configuration",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S14",
+    "title": "oneDNN verbose diagnostics",
+    "url": "https://uxlfoundation.github.io/oneDNN/dev_guide_verbose.html",
+    "kind": "Official project documentation",
+    "inspection": "Detailed indexed sections",
+    "scope_and_limit": "Implementation and reorder visibility; diagnostics are not clean timing",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S15",
+    "title": "JAX benchmarking",
+    "url": "https://docs.jax.dev/en/latest/benchmarking.html",
+    "kind": "Official documentation",
+    "inspection": "Page",
+    "scope_and_limit": "Timing methodology; tutorial numbers are not used as current hardware results",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S16",
+    "title": "MLX lazy evaluation",
+    "url": "https://ml-explore.github.io/mlx/build/html/usage/lazy_evaluation.html",
+    "kind": "Official project documentation",
+    "inspection": "Indexed page",
+    "scope_and_limit": "Materialization semantics only; no inference about absence of compilation",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S17",
+    "title": "TensorRT support matrix",
+    "url": "https://docs.nvidia.com/deeplearning/tensorrt/latest/getting-started/support-matrix.html",
+    "kind": "Official documentation",
+    "inspection": "Relevant page sections",
+    "scope_and_limit": "Engine portability and support tuple; mutable latest version",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S18",
+    "title": "ORT I/O binding",
+    "url": "https://onnxruntime.ai/docs/performance/tune-performance/iobinding.html",
+    "kind": "Official documentation",
+    "inspection": "Page",
+    "scope_and_limit": "Residency and transfer boundary; not proof of zero transfer everywhere",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S19",
+    "title": "MLX unified memory",
+    "url": "https://ml-explore.github.io/mlx/build/html/usage/unified_memory.html",
+    "kind": "Official project documentation",
+    "inspection": "Page and source text",
+    "scope_and_limit": "Shared-array memory model; no claim that physical traffic vanishes",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S20",
+    "title": "ORT threading",
+    "url": "https://onnxruntime.ai/docs/performance/tune-performance/threading.html",
+    "kind": "Official documentation",
+    "inspection": "Detailed indexed sections",
+    "scope_and_limit": "Threading, spinning and affinity controls; defaults may change",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S21",
+    "title": "Core ML compute-plan device usage",
+    "url": "https://developer.apple.com/documentation/coreml/mlcomputeplandeviceusage",
+    "kind": "Official API documentation",
+    "inspection": "Indexed API description",
+    "scope_and_limit": "Planned device use; corroborate actual execution separately",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S22",
+    "title": "PyTorch Intel GPU guide",
+    "url": "https://docs.pytorch.org/docs/stable/notes/get_start_xpu.html",
+    "kind": "Official documentation",
+    "inspection": "Detailed indexed guide",
+    "scope_and_limit": "GPU route and validation list; not an Intel NPU claim",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S23",
+    "title": "ROCm compatibility matrix",
+    "url": "https://rocm.docs.amd.com/en/latest/compatibility/compatibility-matrix.html",
+    "kind": "Official documentation",
+    "inspection": "Relevant page sections",
+    "scope_and_limit": "Exact support tuple; latest is mutable and not all AMD products qualify",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S24",
+    "title": "Windows ML on AMD NPU",
+    "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/ai-model-deployment-using-windows-ml-on-amd-npu.html",
+    "kind": "Vendor technical article",
+    "inspection": "Detailed indexed article",
+    "scope_and_limit": "Integration and transformation behavior; model-specific applicability",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S25",
+    "title": "DGX Spark hardware",
+    "url": "https://docs.nvidia.com/dgx/dgx-spark/hardware.html",
+    "kind": "Official specification",
+    "inspection": "Page",
+    "scope_and_limit": "Named configuration and metric conditions; no measured benchmark claim",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S26",
+    "title": "RTX Spark porting overview",
+    "url": "https://docs.nvidia.com/rtx-spark/rtx-spark-porting-guide/latest/overview.html",
+    "kind": "Official documentation",
+    "inspection": "Page",
+    "scope_and_limit": "Windows Arm route; distinct from DGX Spark",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S27",
+    "title": "NVIDIA local AI porting",
+    "url": "https://developer.nvidia.com/topics/ai/local-ai/port-apps",
+    "kind": "Vendor developer guidance",
+    "inspection": "Indexed page",
+    "scope_and_limit": "Native and compatibility deployment paths; dependency probes still required",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S28",
+    "title": "TPU performance guide",
+    "url": "https://docs.cloud.google.com/tpu/docs/performance-guide",
+    "kind": "Official documentation",
+    "inspection": "Detailed indexed sections",
+    "scope_and_limit": "Padding and compiler mechanisms; generation-specific tuning rules",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S29",
+    "title": "llama-bench",
+    "url": "https://github.com/ggml-org/llama.cpp/tree/master/tools/llama-bench",
+    "kind": "Official project documentation",
+    "inspection": "Page",
+    "scope_and_limit": "Benchmark boundary and controls; mutable tool defaults",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S30",
+    "title": "llama.cpp",
+    "url": "https://github.com/ggml-org/llama.cpp",
+    "kind": "Official project repository",
+    "inspection": "Indexed README",
+    "scope_and_limit": "Candidate backends and hybrid routes; not complete operator parity",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S31",
+    "title": "MLPerf Client",
+    "url": "https://mlcommons.org/benchmarks/client/",
+    "kind": "Benchmark organization",
+    "inspection": "Indexed current page",
+    "scope_and_limit": "Practical benchmark structure; not a hardware-only methodology",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S32",
+    "title": "MLPerf Client repository",
+    "url": "https://github.com/mlcommons/mlperf_client",
+    "kind": "Benchmark implementation",
+    "inspection": "Indexed documentation/configuration description",
+    "scope_and_limit": "Harness integration and overrides; integration absence does not prove hardware absence",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S33",
+    "title": "ORT DirectML provider",
+    "url": "https://onnxruntime.ai/docs/execution-providers/DirectML-ExecutionProvider.html",
+    "kind": "Official documentation",
+    "inspection": "Detailed indexed page",
+    "scope_and_limit": "Provider-specific execution constraints; not device-wide limitations",
+    "accessed": "2026-10-24"
+  },
+  {
+    "id": "S34",
+    "title": "ORT profiling",
+    "url": "https://onnxruntime.ai/docs/performance/tune-performance/profiling-tools.html",
+    "kind": "Official documentation",
+    "inspection": "Page",
+    "scope_and_limit": "Trace collection route; instrumentation can alter timings",
+    "accessed": "2026-10-24"
+  }
+]

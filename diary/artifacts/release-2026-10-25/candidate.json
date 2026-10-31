@@ -1,0 +1,10 @@
+{
+  "archive": "dist/release-2026-10-25-r3/HardwareBenchmark-Windows-x64.zip",
+  "sha256": "5f22e8a13542260ab6cc70abe8ba2fc0f3a84ab706f189de39324c5815c075ef",
+  "bytes": 259844411,
+  "revision": "private-revision-028",
+  "verified_hashes": 74,
+  "mismatches": [],
+  "source_repair_sha256": "c7ebd5866fcdf2b0b92d53626acc19574f6df3f34bbddf50bc826b27da359aa5",
+  "identity_note": "Base commit plus source-repair.patch; uncommitted presentation-only source repair (labels and preview height)"
+}

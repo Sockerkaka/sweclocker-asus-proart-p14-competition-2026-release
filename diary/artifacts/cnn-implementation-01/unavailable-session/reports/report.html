@@ -1,0 +1,543 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Synthetic CPU CNN report</title><style>body{font:16px system-ui;max-width:1050px;margin:2em auto;padding:1em}pre{white-space:pre-wrap;overflow-wrap:anywhere}meter{width:40%}summary{cursor:pointer}button{padding:.6em}</style><h1>Synthetic CPU CNN report</h1><p>Individual training observations (seconds). Missing outcomes have no bar.</p><details open><summary>Readable report and trial outcomes</summary><pre># Synthetic CPU CNN experiment
+
+How does training size affect this synthetic CPU CNN?
+
+Controlled synthetic classification; not evidence of real-world image-model performance.
+
+Varied: training image count. Fixed: 16×16 images, 50 parameters, float32 CPU, SGD 0.1, 100 epochs, batch 32.
+Trials reset models/optimizers; training data are shared. Epochs and five prediction samples are not independent trials.
+Training seconds sum epoch loops; stage wall time also includes checks/checkpoints. Prediction times exclude quality evaluation.
+
+| Trial | Status | Training seconds | Prediction median seconds | Held-out accuracy | Quality |
+| --- | --- | ---: | ---: | ---: | --- |
+| size-128-trial-0 | unavailable | — | — | — | not measured |
+
+size-128-trial-0: No package metadata was found for torch
+
+| size-256-trial-0 | unavailable | — | — | — | not measured |
+
+size-256-trial-0: No package metadata was found for torch
+
+| size-128-trial-1 | unavailable | — | — | — | not measured |
+
+size-128-trial-1: No package metadata was found for torch
+
+| size-256-trial-1 | unavailable | — | — | — | not measured |
+
+size-256-trial-1: No package metadata was found for torch
+
+| size-128-trial-2 | unavailable | — | — | — | not measured |
+
+size-128-trial-2: No package metadata was found for torch
+
+| size-256-trial-2 | unavailable | — | — | — | not measured |
+
+size-256-trial-2: No package metadata was found for torch
+
+
+## Summary populations
+
+Each statistic summarizes the listed successful trial IDs within one size. Sample SD uses n−1 and is absent for n&lt;2. Failed/incomplete trials are excluded with outcomes retained. Low-quality finite trials remain included.
+
+```json
+[
+  {
+    &quot;training_size&quot;: 128,
+    &quot;training_seconds&quot;: {
+      &quot;trial_ids&quot;: [],
+      &quot;n&quot;: 0,
+      &quot;mean&quot;: null,
+      &quot;median&quot;: null,
+      &quot;min&quot;: null,
+      &quot;max&quot;: null,
+      &quot;sample_sd&quot;: null
+    },
+    &quot;prediction_trial_median_seconds&quot;: {
+      &quot;trial_ids&quot;: [],
+      &quot;n&quot;: 0,
+      &quot;mean&quot;: null,
+      &quot;median&quot;: null,
+      &quot;min&quot;: null,
+      &quot;max&quot;: null,
+      &quot;sample_sd&quot;: null
+    },
+    &quot;held_out_accuracy&quot;: {
+      &quot;trial_ids&quot;: [],
+      &quot;n&quot;: 0,
+      &quot;mean&quot;: null,
+      &quot;median&quot;: null,
+      &quot;min&quot;: null,
+      &quot;max&quot;: null,
+      &quot;sample_sd&quot;: null
+    },
+    &quot;held_out_loss&quot;: {
+      &quot;trial_ids&quot;: [],
+      &quot;n&quot;: 0,
+      &quot;mean&quot;: null,
+      &quot;median&quot;: null,
+      &quot;min&quot;: null,
+      &quot;max&quot;: null,
+      &quot;sample_sd&quot;: null
+    }
+  },
+  {
+    &quot;training_size&quot;: 256,
+    &quot;training_seconds&quot;: {
+      &quot;trial_ids&quot;: [],
+      &quot;n&quot;: 0,
+      &quot;mean&quot;: null,
+      &quot;median&quot;: null,
+      &quot;min&quot;: null,
+      &quot;max&quot;: null,
+      &quot;sample_sd&quot;: null
+    },
+    &quot;prediction_trial_median_seconds&quot;: {
+      &quot;trial_ids&quot;: [],
+      &quot;n&quot;: 0,
+      &quot;mean&quot;: null,
+      &quot;median&quot;: null,
+      &quot;min&quot;: null,
+      &quot;max&quot;: null,
+      &quot;sample_sd&quot;: null
+    },
+    &quot;held_out_accuracy&quot;: {
+      &quot;trial_ids&quot;: [],
+      &quot;n&quot;: 0,
+      &quot;mean&quot;: null,
+      &quot;median&quot;: null,
+      &quot;min&quot;: null,
+      &quot;max&quot;: null,
+      &quot;sample_sd&quot;: null
+    },
+    &quot;held_out_loss&quot;: {
+      &quot;trial_ids&quot;: [],
+      &quot;n&quot;: 0,
+      &quot;mean&quot;: null,
+      &quot;median&quot;: null,
+      &quot;min&quot;: null,
+      &quot;max&quot;: null,
+      &quot;sample_sd&quot;: null
+    }
+  }
+]
+```
+
+Requested runtime threads are not a limit on all OS/library threads. Host architecture, runtime, background load and emulation can affect results. No cross-workload score or ranking is computed.
+</pre></details><details><summary>Exact configuration, context, epoch observations and raw samples</summary><pre>{
+  &quot;format&quot;: &quot;torch-cnn-summary-1&quot;,
+  &quot;plan&quot;: {
+    &quot;format&quot;: &quot;torch-cnn-plan-1&quot;,
+    &quot;identity&quot;: &quot;34d9da4f04e92fe03a17bfb8466a4e5fd6e4d5c28f11648f566cc53e6345eb73&quot;,
+    &quot;profile&quot;: {
+      &quot;dataset_seed&quot;: 42,
+      &quot;format&quot;: &quot;torch-cnn-profile-1&quot;,
+      &quot;model_seed&quot;: 43,
+      &quot;question&quot;: &quot;How does training size affect this synthetic CPU CNN?&quot;,
+      &quot;training_sizes&quot;: [
+        128,
+        256
+      ],
+      &quot;trials_per_case&quot;: 3
+    },
+    &quot;recipe&quot;: {
+      &quot;batch_size&quot;: 32,
+      &quot;dataset&quot;: &quot;synthetic-lines-f32-2&quot;,
+      &quot;deterministic_algorithms&quot;: true,
+      &quot;device&quot;: &quot;cpu&quot;,
+      &quot;dtype&quot;: &quot;float32&quot;,
+      &quot;epochs&quot;: 100,
+      &quot;filters&quot;: 4,
+      &quot;held_out_size&quot;: 128,
+      &quot;held_out_split&quot;: 3,
+      &quot;interop_threads&quot;: 1,
+      &quot;intraop_threads&quot;: 1,
+      &quot;kernel&quot;: 3,
+      &quot;learning_rate&quot;: 0.1,
+      &quot;momentum&quot;: 0,
+      &quot;numpy&quot;: &quot;2.5.4&quot;,
+      &quot;optimizer&quot;: &quot;SGD&quot;,
+      &quot;parameters&quot;: 50,
+      &quot;prediction_samples&quot;: 5,
+      &quot;prediction_warmups&quot;: 1,
+      &quot;runtime&quot;: &quot;torch==2.14.1+cpu&quot;,
+      &quot;shape&quot;: [
+        1,
+        16,
+        16
+      ],
+      &quot;timing&quot;: &quot;epoch-loop-sum-v1&quot;,
+      &quot;training_split&quot;: 0,
+      &quot;warmup_steps&quot;: 1,
+      &quot;weight_decay&quot;: 0,
+      &quot;workload&quot;: &quot;torch-tiny-lines-sgd-cpu-2&quot;
+    },
+    &quot;slots&quot;: [
+      {
+        &quot;expected_steps&quot;: 400,
+        &quot;ordinal&quot;: 0,
+        &quot;size&quot;: 128,
+        &quot;trial_id&quot;: &quot;size-128-trial-0&quot;
+      },
+      {
+        &quot;expected_steps&quot;: 800,
+        &quot;ordinal&quot;: 0,
+        &quot;size&quot;: 256,
+        &quot;trial_id&quot;: &quot;size-256-trial-0&quot;
+      },
+      {
+        &quot;expected_steps&quot;: 400,
+        &quot;ordinal&quot;: 1,
+        &quot;size&quot;: 128,
+        &quot;trial_id&quot;: &quot;size-128-trial-1&quot;
+      },
+      {
+        &quot;expected_steps&quot;: 800,
+        &quot;ordinal&quot;: 1,
+        &quot;size&quot;: 256,
+        &quot;trial_id&quot;: &quot;size-256-trial-1&quot;
+      },
+      {
+        &quot;expected_steps&quot;: 400,
+        &quot;ordinal&quot;: 2,
+        &quot;size&quot;: 128,
+        &quot;trial_id&quot;: &quot;size-128-trial-2&quot;
+      },
+      {
+        &quot;expected_steps&quot;: 800,
+        &quot;ordinal&quot;: 2,
+        &quot;size&quot;: 256,
+        &quot;trial_id&quot;: &quot;size-256-trial-2&quot;
+      }
+    ],
+    &quot;source_profile&quot;: &quot;{\&quot;dataset_seed\&quot;:42,\&quot;format\&quot;:\&quot;torch-cnn-profile-1\&quot;,\&quot;model_seed\&quot;:43,\&quot;question\&quot;:\&quot;How does training size affect this synthetic CPU CNN?\&quot;,\&quot;training_sizes\&quot;:[128,256],\&quot;trials_per_case\&quot;:3}\r\n&quot;,
+    &quot;source_sha256&quot;: &quot;ad954e7d112ed2035fd0d1118fa5619788f15f2db0012f29ef4f16ec7b1a13a7&quot;
+  },
+  &quot;coverage&quot;: {
+    &quot;cancelled&quot;: 0,
+    &quot;error&quot;: 0,
+    &quot;interrupted&quot;: 0,
+    &quot;invalid_result&quot;: 0,
+    &quot;not_run&quot;: 0,
+    &quot;ok&quot;: 0,
+    &quot;unavailable&quot;: 6,
+    &quot;unsupported&quot;: 0
+  },
+  &quot;trials&quot;: [
+    {
+      &quot;format&quot;: &quot;torch-cnn-trial-1&quot;,
+      &quot;slot&quot;: {
+        &quot;expected_steps&quot;: 400,
+        &quot;ordinal&quot;: 0,
+        &quot;size&quot;: 128,
+        &quot;trial_id&quot;: &quot;size-128-trial-0&quot;
+      },
+      &quot;status&quot;: &quot;unavailable&quot;,
+      &quot;reason&quot;: &quot;No package metadata was found for torch&quot;,
+      &quot;observations&quot;: {}
+    },
+    {
+      &quot;format&quot;: &quot;torch-cnn-trial-1&quot;,
+      &quot;slot&quot;: {
+        &quot;expected_steps&quot;: 800,
+        &quot;ordinal&quot;: 0,
+        &quot;size&quot;: 256,
+        &quot;trial_id&quot;: &quot;size-256-trial-0&quot;
+      },
+      &quot;status&quot;: &quot;unavailable&quot;,
+      &quot;reason&quot;: &quot;No package metadata was found for torch&quot;,
+      &quot;observations&quot;: {}
+    },
+    {
+      &quot;format&quot;: &quot;torch-cnn-trial-1&quot;,
+      &quot;slot&quot;: {
+        &quot;expected_steps&quot;: 400,
+        &quot;ordinal&quot;: 1,
+        &quot;size&quot;: 128,
+        &quot;trial_id&quot;: &quot;size-128-trial-1&quot;
+      },
+      &quot;status&quot;: &quot;unavailable&quot;,
+      &quot;reason&quot;: &quot;No package metadata was found for torch&quot;,
+      &quot;observations&quot;: {}
+    },
+    {
+      &quot;format&quot;: &quot;torch-cnn-trial-1&quot;,
+      &quot;slot&quot;: {
+        &quot;expected_steps&quot;: 800,
+        &quot;ordinal&quot;: 1,
+        &quot;size&quot;: 256,
+        &quot;trial_id&quot;: &quot;size-256-trial-1&quot;
+      },
+      &quot;status&quot;: &quot;unavailable&quot;,
+      &quot;reason&quot;: &quot;No package metadata was found for torch&quot;,
+      &quot;observations&quot;: {}
+    },
+    {
+      &quot;format&quot;: &quot;torch-cnn-trial-1&quot;,
+      &quot;slot&quot;: {
+        &quot;expected_steps&quot;: 400,
+        &quot;ordinal&quot;: 2,
+        &quot;size&quot;: 128,
+        &quot;trial_id&quot;: &quot;size-128-trial-2&quot;
+      },
+      &quot;status&quot;: &quot;unavailable&quot;,
+      &quot;reason&quot;: &quot;No package metadata was found for torch&quot;,
+      &quot;observations&quot;: {}
+    },
+    {
+      &quot;format&quot;: &quot;torch-cnn-trial-1&quot;,
+      &quot;slot&quot;: {
+        &quot;expected_steps&quot;: 800,
+        &quot;ordinal&quot;: 2,
+        &quot;size&quot;: 256,
+        &quot;trial_id&quot;: &quot;size-256-trial-2&quot;
+      },
+      &quot;status&quot;: &quot;unavailable&quot;,
+      &quot;reason&quot;: &quot;No package metadata was found for torch&quot;,
+      &quot;observations&quot;: {}
+    }
+  ],
+  &quot;groups&quot;: [
+    {
+      &quot;training_size&quot;: 128,
+      &quot;training_seconds&quot;: {
+        &quot;trial_ids&quot;: [],
+        &quot;n&quot;: 0,
+        &quot;mean&quot;: null,
+        &quot;median&quot;: null,
+        &quot;min&quot;: null,
+        &quot;max&quot;: null,
+        &quot;sample_sd&quot;: null
+      },
+      &quot;prediction_trial_median_seconds&quot;: {
+        &quot;trial_ids&quot;: [],
+        &quot;n&quot;: 0,
+        &quot;mean&quot;: null,
+        &quot;median&quot;: null,
+        &quot;min&quot;: null,
+        &quot;max&quot;: null,
+        &quot;sample_sd&quot;: null
+      },
+      &quot;held_out_accuracy&quot;: {
+        &quot;trial_ids&quot;: [],
+        &quot;n&quot;: 0,
+        &quot;mean&quot;: null,
+        &quot;median&quot;: null,
+        &quot;min&quot;: null,
+        &quot;max&quot;: null,
+        &quot;sample_sd&quot;: null
+      },
+      &quot;held_out_loss&quot;: {
+        &quot;trial_ids&quot;: [],
+        &quot;n&quot;: 0,
+        &quot;mean&quot;: null,
+        &quot;median&quot;: null,
+        &quot;min&quot;: null,
+        &quot;max&quot;: null,
+        &quot;sample_sd&quot;: null
+      }
+    },
+    {
+      &quot;training_size&quot;: 256,
+      &quot;training_seconds&quot;: {
+        &quot;trial_ids&quot;: [],
+        &quot;n&quot;: 0,
+        &quot;mean&quot;: null,
+        &quot;median&quot;: null,
+        &quot;min&quot;: null,
+        &quot;max&quot;: null,
+        &quot;sample_sd&quot;: null
+      },
+      &quot;prediction_trial_median_seconds&quot;: {
+        &quot;trial_ids&quot;: [],
+        &quot;n&quot;: 0,
+        &quot;mean&quot;: null,
+        &quot;median&quot;: null,
+        &quot;min&quot;: null,
+        &quot;max&quot;: null,
+        &quot;sample_sd&quot;: null
+      },
+      &quot;held_out_accuracy&quot;: {
+        &quot;trial_ids&quot;: [],
+        &quot;n&quot;: 0,
+        &quot;mean&quot;: null,
+        &quot;median&quot;: null,
+        &quot;min&quot;: null,
+        &quot;max&quot;: null,
+        &quot;sample_sd&quot;: null
+      },
+      &quot;held_out_loss&quot;: {
+        &quot;trial_ids&quot;: [],
+        &quot;n&quot;: 0,
+        &quot;mean&quot;: null,
+        &quot;median&quot;: null,
+        &quot;min&quot;: null,
+        &quot;max&quot;: null,
+        &quot;sample_sd&quot;: null
+      }
+    }
+  ],
+  &quot;context&quot;: {
+    &quot;provenance&quot;: &quot;native&quot;,
+    &quot;python&quot;: &quot;3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]&quot;,
+    &quot;host_architecture&quot;: &quot;ARM64&quot;,
+    &quot;interpreter&quot;: &quot;MSC v.1944 64 bit (AMD64)&quot;,
+    &quot;os&quot;: &quot;Windows-11-10.0.26200-SP0&quot;,
+    &quot;hardware&quot;: {
+      &quot;schema_version&quot;: &quot;0.1&quot;,
+      &quot;collected_at&quot;: &quot;2026-10-22T09:23:23.591913+00:00&quot;,
+      &quot;system&quot;: {
+        &quot;operating_system&quot;: &quot;Windows&quot;,
+        &quot;os_release&quot;: &quot;11&quot;,
+        &quot;architecture&quot;: &quot;ARM64&quot;,
+        &quot;python_version&quot;: &quot;3.14.7&quot;,
+        &quot;physical_cpu_core_count&quot;: 12,
+        &quot;logical_cpu_count&quot;: 12
+      },
+      &quot;devices&quot;: [
+        {
+          &quot;device_id&quot;: &quot;cpu_0&quot;,
+          &quot;name&quot;: &quot;Snapdragon(R) X 12-core X1E80100 @ 3.40 GHz&quot;,
+          &quot;manufacturer&quot;: &quot;Qualcomm Technologies Inc&quot;,
+          &quot;sources&quot;: [
+            &quot;windows_cim&quot;
+          ],
+          &quot;device_type&quot;: &quot;cpu&quot;,
+          &quot;attributes&quot;: {
+            &quot;scope&quot;: &quot;package&quot;,
+            &quot;physical_core_count&quot;: 12,
+            &quot;logical_processor_count&quot;: 12
+          }
+        },
+        {
+          &quot;device_id&quot;: &quot;gpu_0&quot;,
+          &quot;name&quot;: &quot;Qualcomm(R) Adreno(TM) X1-85 GPU&quot;,
+          &quot;manufacturer&quot;: &quot;Qualcomm Incorporated&quot;,
+          &quot;sources&quot;: [
+            &quot;windows_cim&quot;
+          ],
+          &quot;device_type&quot;: &quot;gpu&quot;,
+          &quot;attributes&quot;: {
+            &quot;integrated&quot;: null,
+            &quot;driver_name&quot;: null,
+            &quot;driver_version&quot;: &quot;31.0.133.1&quot;,
+            &quot;pci_address&quot;: null
+          }
+        },
+        {
+          &quot;device_id&quot;: &quot;memory_0&quot;,
+          &quot;name&quot;: &quot;System memory&quot;,
+          &quot;manufacturer&quot;: null,
+          &quot;sources&quot;: [
+            &quot;psutil.virtual_memory&quot;
+          ],
+          &quot;device_type&quot;: &quot;memory&quot;,
+          &quot;attributes&quot;: {
+            &quot;memory_role&quot;: &quot;system&quot;,
+            &quot;total_bytes&quot;: 16757260288
+          }
+        }
+      ],
+      &quot;collection_results&quot;: {
+        &quot;cpu&quot;: {
+          &quot;status&quot;: &quot;ok&quot;,
+          &quot;message&quot;: null
+        },
+        &quot;gpu&quot;: {
+          &quot;status&quot;: &quot;ok&quot;,
+          &quot;message&quot;: null
+        },
+        &quot;memory&quot;: {
+          &quot;status&quot;: &quot;ok&quot;,
+          &quot;message&quot;: null
+        }
+      }
+    },
+    &quot;source_hashes&quot;: {
+      &quot;hardware_benchmark/__init__.py&quot;: &quot;03f8424a32fd231f867381366ca53bad142fb9f6fbf1c7018b736a001e28d329&quot;,
+      &quot;hardware_benchmark/__main__.py&quot;: &quot;ca82e8c5ab6ba899719864de4bb52b0a9e7320e822327e00a9c8b7d2e63478d7&quot;,
+      &quot;hardware_benchmark/benchmarks/__init__.py&quot;: &quot;4e9d9fc8ab9c8c5f4f487ab06f24399fd73d07951cf155eabcf239c1e9a2baf6&quot;,
+      &quot;hardware_benchmark/benchmarks/cnn.py&quot;: &quot;ab25c4c6c47d01e78ffb9c0e65a876e435cddf76d6ecc955274eeaae68d89b62&quot;,
+      &quot;hardware_benchmark/benchmarks/cnn_config.py&quot;: &quot;0a652cf0ec34cb7eaae45645a801801d7ffb7c9c8f74aeff5e9a0e149b76812b&quot;,
+      &quot;hardware_benchmark/benchmarks/cpu_baseline.py&quot;: &quot;55b21c4ca6a4711a5f413961d5f4057d9abc19c62f7436a7109f145a83831301&quot;,
+      &quot;hardware_benchmark/benchmarks/ml_runtime.py&quot;: &quot;7a286fce873940db7dfc76a31d847f085a00369a64ae07dc5180f2cb828ec845&quot;,
+      &quot;hardware_benchmark/benchmarks/random_forest.py&quot;: &quot;836d59d5e4fc1abde8f34f7c1fe9501e438579e07d0ddc066d0bfeba102dcf2d&quot;,
+      &quot;hardware_benchmark/benchmarks/torch_runtime.py&quot;: &quot;641b05f4517be424fb4423ec3525f82979b8b5b355f56914aad8961fb1b2ffa5&quot;,
+      &quot;hardware_benchmark/benchmarks/torch_training.py&quot;: &quot;44e016459b1511b8fd6200f7d2e78d78e98e372eea1178f5dc7976fa67b907a2&quot;,
+      &quot;hardware_benchmark/cli.py&quot;: &quot;c2218ec5b5e8e216cf3281b47c0b9b1bb960534078f5ca2c5e62493cd2325e0a&quot;,
+      &quot;hardware_benchmark/cnn_cli.py&quot;: &quot;fa31499fa86cb053ebbf99c337330b4a1dccea35be0591bc82e55a0aa508ed4f&quot;,
+      &quot;hardware_benchmark/comparison_cli.py&quot;: &quot;59ab5b10ec0b1f61b458ddbe6f419093fd5e378fcf1fdf0fbdcdb068117f756e&quot;,
+      &quot;hardware_benchmark/datasets/__init__.py&quot;: &quot;5e55fcd49edcc4fc1c378e77cbb0071652b0ad1bd6b11626f2cc6988d7287f91&quot;,
+      &quot;hardware_benchmark/datasets/cnn.py&quot;: &quot;2dd4e9d3d940046f6b8ba8c0cb22e832dda2ce7e944fea5447bdf3a9b8c2fe30&quot;,
+      &quot;hardware_benchmark/datasets/random_forest.py&quot;: &quot;219c42fb5c7e92af6e44eb0eb8ee8e92aee0e837460db382a98011cb05330e37&quot;,
+      &quot;hardware_benchmark/datasets/torch_cnn.py&quot;: &quot;19595db13c08b9f9bca57c839f5f57833909aa6e9e34db287f7c9c89b2ee195f&quot;,
+      &quot;hardware_benchmark/desktop/__init__.py&quot;: &quot;893b31e4cc766731638f6470db276747971ab129fbaab71e3349e38747a70f9f&quot;,
+      &quot;hardware_benchmark/desktop/__main__.py&quot;: &quot;23d239f28461463d29e608537bb3ad507b789b6fa54f79508a795343bb65fb2e&quot;,
+      &quot;hardware_benchmark/desktop/app.py&quot;: &quot;46c2f40bb5e2cf42e2986bdbe8ca87948e0dd7d8c82726559cbec924635b243b&quot;,
+      &quot;hardware_benchmark/desktop/controller.py&quot;: &quot;3d2f85bc962d8aed06768b66d02048430fa2afd8ac5b7ddff29409715e7b2ea5&quot;,
+      &quot;hardware_benchmark/desktop/custom_controller.py&quot;: &quot;818b3d104e97245875c16a74839d68111fbe01b00eea72b77c245529b7a2dd97&quot;,
+      &quot;hardware_benchmark/desktop/custom_window.py&quot;: &quot;6bdf9ff9e0cd79f20b7df8ddfd208e076253fc0c0d394fee00f9f7aad57cb706&quot;,
+      &quot;hardware_benchmark/desktop/profiles.py&quot;: &quot;f064d51b4b3ff24ae055f7ce185ef3839acf0fa4279dce9c7540f5eeb7c1877e&quot;,
+      &quot;hardware_benchmark/desktop/session.py&quot;: &quot;9fb7c50e2d72dcc6d351fdb8639293a9379e3e35cecef77086600c0af7e553b3&quot;,
+      &quot;hardware_benchmark/desktop/torch_controller.py&quot;: &quot;ae304c0876b0d2acd434389152d064bae09365160d7ce5d2244635f7a47bd548&quot;,
+      &quot;hardware_benchmark/desktop/worker.py&quot;: &quot;e84815c6e5cde0a6e8860ed86a80846dec4342018239f1be885c88b7e245447c&quot;,
+      &quot;hardware_benchmark/discovery/__init__.py&quot;: &quot;1cd4ed2a3029ded984c3bad9ace3b618ceee89d9bebb79330dc5f85224d9efaf&quot;,
+      &quot;hardware_benchmark/discovery/commands.py&quot;: &quot;e866c55c7b89ef2a169274972fcc30459f7ecf99513183f05dea918410316e38&quot;,
+      &quot;hardware_benchmark/discovery/cpu.py&quot;: &quot;b093917dca2362f990337b51c10b525bb1fdc4e78730e1065825a777c947bf5c&quot;,
+      &quot;hardware_benchmark/discovery/devices.py&quot;: &quot;18f2b8b9a8ed6ed1d9b29b7f29703ba38e978114e6f27d3fe99ebd1646465d86&quot;,
+      &quot;hardware_benchmark/discovery/gpu.py&quot;: &quot;6e33f375b7c187af92ac43da553a6528ed1b2fcac97665e3956cb9a25884150c&quot;,
+      &quot;hardware_benchmark/discovery/memory.py&quot;: &quot;6ce58a1d8c0f9a4d28f045f1fc7cfc593a00f18f97400d5c8ea8695938363af7&quot;,
+      &quot;hardware_benchmark/discovery/models.py&quot;: &quot;ecea83c8689e511e9d9ec7836763fa75550fd2a0fc604353af821a4e691b0b4f&quot;,
+      &quot;hardware_benchmark/discovery/report.py&quot;: &quot;3efa36c805ac8ba0fe836bd57b176a5d06820cf69af95f30ebbee7261bdd1aff&quot;,
+      &quot;hardware_benchmark/discovery/validation.py&quot;: &quot;f37645fc08ee16493a47020514862b0a056083a1039890876025c6882760fd55&quot;,
+      &quot;hardware_benchmark/experiments/__init__.py&quot;: &quot;c36d0cfbc5ec5e8ad2a8cbfbcb5d6bf15e37f7a6abeaedcb5d35110648d67d25&quot;,
+      &quot;hardware_benchmark/experiments/cnn.py&quot;: &quot;89d1573c23a5995ea86fe8dfc9cfd063179babc34caa796cffa8ce64732d8473&quot;,
+      &quot;hardware_benchmark/experiments/cnn_plan.py&quot;: &quot;c2b7d0da042b0ec1878f9add08f60f44ee51d3244c859038feb04b673bf0a730&quot;,
+      &quot;hardware_benchmark/experiments/comparison_cases.py&quot;: &quot;b9be48abc126c8ac4422fcfc97575278dd7d8f68fddf62fd375f8705f7197b24&quot;,
+      &quot;hardware_benchmark/experiments/cpu_comparison.py&quot;: &quot;9db7d4f4377092d95162e0ccfa7ff4a119f5a68f3112bc0f5e1b32022a179dc2&quot;,
+      &quot;hardware_benchmark/experiments/rf_comparison.py&quot;: &quot;e94a67f0fb8dbac045cd2b7a1b40d94a307bcc6e28f0b0f669a5f479cb122035&quot;,
+      &quot;hardware_benchmark/experiments/rf_execution.py&quot;: &quot;86c1559bb5fb25992cf690e47857d27106b4782c4fca9d6c9d4061d684d1e9d4&quot;,
+      &quot;hardware_benchmark/experiments/rf_presets.py&quot;: &quot;59bbb39979af6b2bade497eaa2f40e52e2744a771d64bcb1c5f0792a3ae016aa&quot;,
+      &quot;hardware_benchmark/experiments/rf_profiles.py&quot;: &quot;8c5c6baf2708ff086baad639baf551117e6e39f08db0ad96b9450d4f73268f0a&quot;,
+      &quot;hardware_benchmark/experiments/rf_supervisor.py&quot;: &quot;f6596cf9509f501ba6254b0fd48c65888151105472481094bd7078c00c7931ee&quot;,
+      &quot;hardware_benchmark/experiments/rf_worker.py&quot;: &quot;753a25d348e8d3162fb6b59e4bc7dc21d96692720c23b3622032fdede682b9a6&quot;,
+      &quot;hardware_benchmark/experiments/torch_cnn_profiles.py&quot;: &quot;c7d594a32177e89583eb94ed14807bda4c95ce9f524d6d9bdef84f807ab80cdd&quot;,
+      &quot;hardware_benchmark/experiments/torch_execution.py&quot;: &quot;658b60ab4547ea87a0090ac2d2dd5fe10a631dff1579f1431c8f25df532fb4ab&quot;,
+      &quot;hardware_benchmark/portable.py&quot;: &quot;5a2f3056c11e02b63a2ca78a0e99d6bb20df1a894c402dff75f2a64d999e6e0b&quot;,
+      &quot;hardware_benchmark/presentation/__init__.py&quot;: &quot;bb800724c7504045f10cdc7ee739342bca9c65367bf3f32c9e712f8e09509061&quot;,
+      &quot;hardware_benchmark/presentation/rf_assets.py&quot;: &quot;df835b90d5bcd2f1370ca99004383c323d3c0869b0eac8936cb4f9f8d6d90985&quot;,
+      &quot;hardware_benchmark/presentation/rf_experiment_render.py&quot;: &quot;5b2125b480c9543186a5633132b71b0a470987663b40bb7b999c5a1196366df9&quot;,
+      &quot;hardware_benchmark/presentation/rf_html.py&quot;: &quot;be0ab452eff7174ebba7fb3cecb64b84c739a99d37c5b45a08e6097d0fafe4fb&quot;,
+      &quot;hardware_benchmark/reporting.py&quot;: &quot;dea0f2e7ed245b0e5735f312b4239dfcc7c09b470562cebad9c68a3c70a4e12d&quot;,
+      &quot;hardware_benchmark/reports/__init__.py&quot;: &quot;f800dff65db81442fedf1b1a9ec81dcbe348e5e5f5cf358af9de74c268b7f8d9&quot;,
+      &quot;hardware_benchmark/reports/cnn.py&quot;: &quot;b8496c19afbac4e5624a476fcb32c33a81bf8ae636312168f2084813ca4c19f7&quot;,
+      &quot;hardware_benchmark/reports/comparison.py&quot;: &quot;031c1a133559bc6db9ade600cfbf012df0c75ad33feaab5853f47ed90918005b&quot;,
+      &quot;hardware_benchmark/reports/export.py&quot;: &quot;4e6e6e8df08a60420cb2491ab141c75fae8dc2decd2ac6f9d10743b792cd5278&quot;,
+      &quot;hardware_benchmark/reports/markdown.py&quot;: &quot;7a1fc018ebfb64399d5768109ceb9bc683c8cd0a765d34aa66e89bfbf915930f&quot;,
+      &quot;hardware_benchmark/reports/reader.py&quot;: &quot;69e84f17a051a890aa83ddb72c2a58473a8d9fb0023c6e097b8f9eeb1771b1e5&quot;,
+      &quot;hardware_benchmark/reports/rf_experiment_evidence.py&quot;: &quot;169eb1e07a821043351318c69cf9aa5d1298b7be72a1ed8e3ff45329817d5cee&quot;,
+      &quot;hardware_benchmark/reports/rf_experiment_summary.py&quot;: &quot;7f36e969264ca073371f22c45e1f88b020bffc263a5566af04bc56c176ce83c0&quot;,
+      &quot;hardware_benchmark/reports/rf_summary.py&quot;: &quot;246a29b618b16ca9b8a264f29cc411cfe234560315b970ebb8d4ffe258a3814e&quot;,
+      &quot;hardware_benchmark/reports/rf_validation.py&quot;: &quot;469b057ac29fd438bb957b47b0c1e4766b6fce65e4e5bf780773b32359ebc7bd&quot;,
+      &quot;hardware_benchmark/reports/torch_report.py&quot;: &quot;e33a1a4fdd0049056bacd5aa405e095cffcde2239fc6a2ef475cda5fa39f4db7&quot;,
+      &quot;hardware_benchmark/reports/validation.py&quot;: &quot;cab38cfba181837f37c71f33ab53b79ea31151fe05d933b07305771e80cc1663&quot;,
+      &quot;hardware_benchmark/rf_cli.py&quot;: &quot;098680dca1460f4c63b5d4675d5c7ead07687fb1348f84fcb2fca1c71a3e36d5&quot;,
+      &quot;hardware_benchmark/rf_experiment_cli.py&quot;: &quot;1dc2744d47e8ea2fcbcc62f3549b8c497fb68ee975689eabb33bf8ce00ddd641&quot;,
+      &quot;hardware_benchmark/storage.py&quot;: &quot;e32a44544b28ff604cf622db81faf4829c79dc66a301e3714ada08b4b64d9dbe&quot;,
+      &quot;hardware_benchmark/torch_cli.py&quot;: &quot;8cb23740ce6ee811ed052ed66a861ec5961b87fc54971255bd2efba833994d41&quot;
+    },
+    &quot;numpy&quot;: &quot;2.5.4&quot;,
+    &quot;requested_device&quot;: &quot;cpu&quot;,
+    &quot;effective_device&quot;: null,
+    &quot;requested_threads&quot;: {
+      &quot;intraop&quot;: 1,
+      &quot;interop&quot;: 1
+    },
+    &quot;effective_threads&quot;: null,
+    &quot;thread_environment&quot;: {
+      &quot;OMP_NUM_THREADS&quot;: null,
+      &quot;MKL_NUM_THREADS&quot;: null,
+      &quot;OPENBLAS_NUM_THREADS&quot;: null
+    }
+  },
+  &quot;datasets&quot;: null
+}</pre></details></html>

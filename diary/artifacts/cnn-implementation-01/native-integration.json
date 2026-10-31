@@ -1,0 +1,62 @@
+{
+  "completed": {
+    "cancelled": 0,
+    "error": 0,
+    "interrupted": 0,
+    "invalid_result": 0,
+    "not_run": 0,
+    "ok": 6,
+    "unavailable": 0,
+    "unsupported": 0
+  },
+  "quality": [
+    {
+      "loss": 0.4900100529193878,
+      "accuracy": 0.984375
+    },
+    {
+      "loss": 0.16418324410915375,
+      "accuracy": 1.0
+    },
+    {
+      "loss": 0.5189265012741089,
+      "accuracy": 1.0
+    },
+    {
+      "loss": 0.15811647474765778,
+      "accuracy": 1.0
+    },
+    {
+      "loss": 0.6368095874786377,
+      "accuracy": 1.0
+    },
+    {
+      "loss": 0.26946964859962463,
+      "accuracy": 1.0
+    }
+  ],
+  "cancelled native": [
+    "cancelled",
+    "not_run",
+    "not_run",
+    "not_run",
+    "not_run",
+    "not_run"
+  ],
+  "forced native": [
+    "interrupted",
+    "not_run",
+    "not_run",
+    "not_run",
+    "not_run",
+    "not_run"
+  ],
+  "desktop_shared_controller": {
+    "path": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\cnn-implementation-2026-10-22\\cnn-e7230a21847f413da93f455348a7d78a",
+    "outcome": {
+      "status": "completed",
+      "message": "CNN trial outcomes: {'cancelled': 0, 'error': 0, 'interrupted': 0, 'invalid_result': 0, 'not_run': 0, 'ok': 6, 'unavailable': 0, 'unsupported': 0}. Evidence and reports: C:\\Users\\benchmark-user\\OneDrive\\Documents\\GitHub\\sweclocker-asus-proart-p14-competition-2026\\benchmark_results\\cnn-implementation-2026-10-22\\cnn-e7230a21847f413da93f455348a7d78a"
+    },
+    "equivalent_plan": true
+  }
+}

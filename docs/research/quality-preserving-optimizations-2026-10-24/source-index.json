@@ -1,0 +1,385 @@
+{
+  "research_cutoff": "2026-10-24",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "FlashAttention",
+      "url": "https://arxiv.org/abs/2205.14135",
+      "accessed": "2026-10-24",
+      "inspection": "Abstract; mechanism also covered in prior study",
+      "supports": "IO-aware exact dense attention versus separate sparse extension",
+      "applicability_limit": "Original baseline and hardware generations; not a modern universal speedup",
+      "independently_replicated": false
+    },
+    {
+      "id": "S02",
+      "title": "PyTorch numerical accuracy, 2.14",
+      "url": "https://docs.pytorch.org/docs/2.14/notes/numerical_accuracy.html",
+      "accessed": "2026-10-24",
+      "inspection": "Documentation sections",
+      "supports": "Floating-point nonidentity and conditioning risks",
+      "applicability_limit": "Versioned implementation guidance; no application-specific tolerance",
+      "independently_replicated": false
+    },
+    {
+      "id": "S03",
+      "title": "torch.compile API",
+      "url": "https://docs.pytorch.org/docs/stable/generated/torch.compile",
+      "accessed": "2026-10-24",
+      "inspection": "Documentation",
+      "supports": "Guards, compilation cache and fallback behavior",
+      "applicability_limit": "Stable URL may change; runtime revision must be pinned",
+      "independently_replicated": false
+    },
+    {
+      "id": "S04",
+      "title": "Reducing compile time",
+      "url": "https://docs.pytorch.org/docs/main/user_guide/torch_compiler/compile/programming_model.reducing_compile_time.html",
+      "accessed": "2026-10-24",
+      "inspection": "Documentation",
+      "supports": "Cold-start and shape-driven preparation costs",
+      "applicability_limit": "Main-branch guidance; no measured break-even for this project",
+      "independently_replicated": false
+    },
+    {
+      "id": "S05",
+      "title": "Enhancing Training Efficiency Using Packing with Flash Attention",
+      "url": "https://arxiv.org/abs/2407.09105",
+      "accessed": "2026-10-24",
+      "inspection": "Abstract; relevant v2 sections in previous study",
+      "supports": "Packing implementation and training-control issues",
+      "applicability_limit": "Versions differ; no numerical result transferred here",
+      "independently_replicated": false
+    },
+    {
+      "id": "S06",
+      "title": "PagedAttention",
+      "url": "https://arxiv.org/abs/2309.06180",
+      "accessed": "2026-10-24",
+      "inspection": "Abstract",
+      "supports": "Allocation and KV-sharing mechanism",
+      "applicability_limit": "Original serving-system comparison includes system-level changes",
+      "independently_replicated": false
+    },
+    {
+      "id": "S07",
+      "title": "vLLM automatic prefix caching",
+      "url": "https://docs.vllm.ai/en/latest/features/automatic_prefix_caching.html",
+      "accessed": "2026-10-24",
+      "inspection": "Documentation",
+      "supports": "Prefix reuse and prefill-specific savings",
+      "applicability_limit": "Latest documentation is mutable; no all-workload guarantee",
+      "independently_replicated": false
+    },
+    {
+      "id": "S08",
+      "title": "Sarathi-Serve",
+      "url": "https://arxiv.org/abs/2403.02310",
+      "accessed": "2026-10-24",
+      "inspection": "Abstract",
+      "supports": "Chunked prefill and latency-constrained capacity",
+      "applicability_limit": "Particular model/hardware/SLO combinations",
+      "independently_replicated": false
+    },
+    {
+      "id": "S09",
+      "title": "DistServe",
+      "url": "https://arxiv.org/abs/2401.09670",
+      "accessed": "2026-10-24",
+      "inspection": "Abstract",
+      "supports": "Phase separation and bandwidth-aware placement",
+      "applicability_limit": "Not evidence that disaggregation helps low load",
+      "independently_replicated": false
+    },
+    {
+      "id": "S10",
+      "title": "PyTorch checkpointing, 2.14",
+      "url": "https://docs.pytorch.org/docs/2.14/checkpoint.html",
+      "accessed": "2026-10-24",
+      "inspection": "Documentation, warnings and parameters",
+      "supports": "Recomputation, RNG and state limitations",
+      "applicability_limit": "Correct usage still needs application-level gradient checks",
+      "independently_replicated": false
+    },
+    {
+      "id": "S11",
+      "title": "ZeRO-Infinity",
+      "url": "https://arxiv.org/abs/2104.07857",
+      "accessed": "2026-10-24",
+      "inspection": "Abstract; prior compendium context",
+      "supports": "GPU/CPU/NVMe state management",
+      "applicability_limit": "Cluster demonstration does not establish laptop throughput",
+      "independently_replicated": false
+    },
+    {
+      "id": "S12",
+      "title": "FFCV",
+      "url": "https://arxiv.org/abs/2306.12517",
+      "accessed": "2026-10-24",
+      "inspection": "Abstract; prior study full-text context",
+      "supports": "Combined input-pipeline optimization",
+      "applicability_limit": "Full-recipe benefit cannot be assigned to one component",
+      "independently_replicated": false
+    },
+    {
+      "id": "S13",
+      "title": "Mixed Precision Training",
+      "url": "https://arxiv.org/abs/1710.03740",
+      "accessed": "2026-10-24",
+      "inspection": "Abstract",
+      "supports": "Master weights and loss-scaling recipe",
+      "applicability_limit": "Not a blanket guarantee for all reduced-precision operations",
+      "independently_replicated": false
+    },
+    {
+      "id": "S14",
+      "title": "Scaling FP8 training to trillion-token LLMs",
+      "url": "https://arxiv.org/abs/2409.12517",
+      "accessed": "2026-10-24",
+      "inspection": "Abstract, v2",
+      "supports": "Long-horizon stabilization and reported Gaudi2 result",
+      "applicability_limit": "Experimental tables not audited; recipe-specific claim",
+      "independently_replicated": false
+    },
+    {
+      "id": "S15",
+      "title": "Apertus v1 technical report",
+      "url": "https://arxiv.org/html/2509.14233v2",
+      "accessed": "2026-10-24",
+      "inspection": "Sections on FP8 and appendix D",
+      "supports": "Delayed numerical regression and rollback",
+      "applicability_limit": "One late-training recipe; not a verdict on FP8 generally",
+      "independently_replicated": false
+    },
+    {
+      "id": "S16",
+      "title": "GPTQ",
+      "url": "https://arxiv.org/abs/2210.17323",
+      "accessed": "2026-10-24",
+      "inspection": "Abstract",
+      "supports": "Post-training weight quantization and implementation results",
+      "applicability_limit": "Original model/task scope; no guarantee for current workloads",
+      "independently_replicated": false
+    },
+    {
+      "id": "S17",
+      "title": "AWQ",
+      "url": "https://arxiv.org/abs/2306.00978",
+      "accessed": "2026-10-24",
+      "inspection": "Abstract, v6",
+      "supports": "Activation-informed scaling and packed implementation",
+      "applicability_limit": "Framework gains combine quantization and implementation changes",
+      "independently_replicated": false
+    },
+    {
+      "id": "S18",
+      "title": "SmoothQuant",
+      "url": "https://arxiv.org/html/2211.10438v7",
+      "accessed": "2026-10-24",
+      "inspection": "Efficiency sections",
+      "supports": "Context/decode distinction and quantization overhead contrast",
+      "applicability_limit": "OPT/A100 measurements; cannot transfer their ratios directly",
+      "independently_replicated": false
+    },
+    {
+      "id": "S19",
+      "title": "Exploring the Trade-Offs: Quantization Methods, Task Difficulty, and Model Size",
+      "url": "https://arxiv.org/abs/2409.11055",
+      "accessed": "2026-10-24",
+      "inspection": "Abstract, v6; IJCAI 2025",
+      "supports": "Wider task-dependent evaluation",
+      "applicability_limit": "Earlier versions have different titles/scope; no universal method ranking",
+      "independently_replicated": false
+    },
+    {
+      "id": "S20",
+      "title": "Does quantization affect models' performance on long-context tasks?",
+      "url": "https://arxiv.org/html/2505.20276v3",
+      "accessed": "2026-10-24",
+      "inspection": "Results sections and task breakdowns",
+      "supports": "Context, language and task sensitivity",
+      "applicability_limit": "Quality study; not a throughput ranking or noninferiority certification",
+      "independently_replicated": false
+    },
+    {
+      "id": "S21",
+      "title": "KIVI",
+      "url": "https://arxiv.org/html/2402.02750v2",
+      "accessed": "2026-10-24",
+      "inspection": "Mechanism and efficiency section 4.2.4",
+      "supports": "Asymmetric cache quantization and capacity-enabled batching",
+      "applicability_limit": "Throughput experiment changes batch; short average prompt lengths",
+      "independently_replicated": false
+    },
+    {
+      "id": "S22",
+      "title": "The Pitfalls of KV Cache Compression",
+      "url": "https://arxiv.org/abs/2510.00231",
+      "accessed": "2026-10-24",
+      "inspection": "Abstract; primary author PDF excerpt; v2 ACL 2026",
+      "supports": "Multi-instruction degradation under eviction",
+      "applicability_limit": "Two tested backbones; does not establish every eviction policy fails",
+      "independently_replicated": false
+    },
+    {
+      "id": "S23",
+      "title": "Hold Onto That Thought",
+      "url": "https://arxiv.org/abs/2512.12008",
+      "accessed": "2026-10-24",
+      "inspection": "Abstract",
+      "supports": "Reasoning workload dependence and trace-length effects",
+      "applicability_limit": "Preprint; detailed runtime attribution not audited",
+      "independently_replicated": false
+    },
+    {
+      "id": "S24",
+      "title": "Fast Inference from Transformers via Speculative Decoding",
+      "url": "https://arxiv.org/abs/2211.17192",
+      "accessed": "2026-10-24",
+      "inspection": "Abstract and stated guarantee",
+      "supports": "Exact target-distribution preservation under the algorithm",
+      "applicability_limit": "Implementation compliance must be checked separately",
+      "independently_replicated": false
+    },
+    {
+      "id": "S25",
+      "title": "SPEED-Bench",
+      "url": "https://arxiv.org/html/2604.09557v2",
+      "accessed": "2026-10-24",
+      "inspection": "Overview and experimental section 8",
+      "supports": "Real-workload, draft-cost and concurrency effects",
+      "applicability_limit": "B200 configurations and selected engines; no universal acceptance threshold",
+      "independently_replicated": false
+    },
+    {
+      "id": "S26",
+      "title": "SparseGPT",
+      "url": "https://arxiv.org/abs/2301.00774",
+      "accessed": "2026-10-24",
+      "inspection": "Abstract",
+      "supports": "Pruning feasibility in evaluated large models",
+      "applicability_limit": "Perplexity and sparsity do not establish end-to-end task equivalence",
+      "independently_replicated": false
+    },
+    {
+      "id": "S27",
+      "title": "PyTorch semi-structured sparse BERT tutorial",
+      "url": "https://docs.pytorch.org/tutorials/advanced/semi_structured_sparse.html",
+      "accessed": "2026-10-24",
+      "inspection": "Documentation, setup and result table",
+      "supports": "Shape-dependent runtime and residual F1 difference",
+      "applicability_limit": "A100-tested tutorial; prose/table rounding differs; no uncertainty estimate",
+      "independently_replicated": false
+    },
+    {
+      "id": "S28",
+      "title": "QLoRA",
+      "url": "https://arxiv.org/abs/2305.14314",
+      "accessed": "2026-10-24",
+      "inspection": "Abstract",
+      "supports": "Memory-efficient quantized-base adaptation",
+      "applicability_limit": "Selected task quality is not full-finetuning equivalence everywhere",
+      "independently_replicated": false
+    },
+    {
+      "id": "S29",
+      "title": "LoRA Learns Less and Forgets Less",
+      "url": "https://arxiv.org/abs/2405.09673",
+      "accessed": "2026-10-24",
+      "inspection": "Abstract, v2; TMLR 2024",
+      "supports": "Learning/retention tradeoffs",
+      "applicability_limit": "Tested adaptation domains and ranks; not all adapters",
+      "independently_replicated": false
+    },
+    {
+      "id": "S30",
+      "title": "Latent Consistency Models",
+      "url": "https://arxiv.org/abs/2310.04378",
+      "accessed": "2026-10-24",
+      "inspection": "Abstract",
+      "supports": "Few-step distilled image generation and preparation cost",
+      "applicability_limit": "Not distributional equivalence to the teacher",
+      "independently_replicated": false
+    },
+    {
+      "id": "S31",
+      "title": "Faiss index documentation",
+      "url": "https://github.com/facebookresearch/faiss/wiki/Faiss-indexes",
+      "accessed": "2026-10-24",
+      "inspection": "Documentation overview",
+      "supports": "Exhaustive versus approximate/compressed index choices",
+      "applicability_limit": "Index quality does not determine downstream answer quality alone",
+      "independently_replicated": false
+    },
+    {
+      "id": "S32",
+      "title": "Billion-scale similarity search with GPUs",
+      "url": "https://arxiv.org/abs/1702.08734",
+      "accessed": "2026-10-24",
+      "inspection": "Abstract",
+      "supports": "Exact and approximate GPU search implementation",
+      "applicability_limit": "Historical hardware/baseline; no modern hardware speed ranking here",
+      "independently_replicated": false
+    },
+    {
+      "id": "S33",
+      "title": "Cluster-GCN",
+      "url": "https://arxiv.org/abs/1905.07953",
+      "accessed": "2026-10-24",
+      "inspection": "Abstract",
+      "supports": "Graph-cluster training mechanism",
+      "applicability_limit": "Sampling changes training; full-graph equivalence not established",
+      "independently_replicated": false
+    },
+    {
+      "id": "S34",
+      "title": "GPyTorch BBMM",
+      "url": "https://arxiv.org/abs/1809.11165",
+      "accessed": "2026-10-24",
+      "inspection": "Abstract; prior-study context",
+      "supports": "Iterative matrix operations and preconditioning",
+      "applicability_limit": "Model exactness differs from finite numerical accuracy",
+      "independently_replicated": false
+    },
+    {
+      "id": "S35",
+      "title": "XGBoost tree methods",
+      "url": "https://xgboost.readthedocs.io/en/stable/treemethod.html",
+      "accessed": "2026-10-24",
+      "inspection": "Documentation, 3.4.2",
+      "supports": "Exact, approximate and histogram split methods",
+      "applicability_limit": "Split-search accuracy is not held-out generalization",
+      "independently_replicated": false
+    },
+    {
+      "id": "S36",
+      "title": "MLPerf inference submission guidelines",
+      "url": "https://github.com/mlcommons/inference/blob/master/Submission_Guidelines.md",
+      "accessed": "2026-10-24",
+      "inspection": "Official guidelines",
+      "supports": "Separate quality/performance qualification",
+      "applicability_limit": "Mutable rules; benchmark-specific relative targets",
+      "independently_replicated": false
+    },
+    {
+      "id": "S37",
+      "title": "MLCommons AlgoPerf",
+      "url": "https://mlcommons.org/benchmarks/algorithms/",
+      "accessed": "2026-10-24",
+      "inspection": "Official benchmark description",
+      "supports": "Time-to-target and nonattainment accounting",
+      "applicability_limit": "Ruleset-specific comparison; not a universal optimizer ranking",
+      "independently_replicated": false
+    },
+    {
+      "id": "S38",
+      "title": "Towards Easier-to-Tune Training Algorithms",
+      "url": "https://arxiv.org/abs/2610.13036",
+      "accessed": "2026-10-24",
+      "inspection": "Abstract, 9 October 2026 preprint",
+      "supports": "Steps versus wall time under fixed-system benchmark",
+      "applicability_limit": "Recent self-tuning results; full experiment audit remains outstanding",
+      "independently_replicated": false
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "imported_on": "2026-10-25",
+  "original_root": "C:\\Users\\benchmark-user\\OneDrive\\Documents\\ChatGPT\\sweclockers ai competition\\research",
+  "policy": "Byte-preserved import; no scientific claims reverified; source IDs retain package scope",
+  "files": [
+    {
+      "path": "benchmark-coverage-2026-10-24/build_catalogue.py",
+      "bytes": 13923,
+      "sha256": "6df7b5fd43961145f65621fcc1987b37b9b432728b462c2405a4fd42feeca5a1"
+    },
+    {
+      "path": "benchmark-coverage-2026-10-24/case-index.json",
+      "bytes": 6248,
+      "sha256": "2e3cb6c3ac35ee26dfff737fead56716a9a9f12d3b000ebb0478b9d2b51ff5d0"
+    },
+    {
+      "path": "benchmark-coverage-2026-10-24/core-suite.md",
+      "bytes": 15145,
+      "sha256": "bbfa77b59168c378da575a9e4e04ea4e1651f77714843661eafdcf73e99c9dea"
+    },
+    {
+      "path": "benchmark-coverage-2026-10-24/coverage-map.json",
+      "bytes": 15216,
+      "sha256": "1d7cc49d5c4a5ffedbc161f505edf2427829a838f291c34ee039ad6d89c1d8f6"
+    },
+    {
+      "path": "benchmark-coverage-2026-10-24/coverage-map.md",
+      "bytes": 7710,
+      "sha256": "ffad5ff4429b196e1c1de434d50dfa24f49333655261bb944027144ff2bf5ff7"
+    },
+    {
+      "path": "benchmark-coverage-2026-10-24/evidence-ledger.md",
+      "bytes": 7979,
+      "sha256": "de5be04bbb3737722f01f89f8753b2d3edb812632767cb56414f850fa28aa11b"
+    },
+    {
+      "path": "benchmark-coverage-2026-10-24/extensions.md",
+      "bytes": 12927,
+      "sha256": "ca7f7fdc7c58df1d42837f698fa71e99dc922c6b4076c585a485b65e6f653f2d"
+    },
+    {
+      "path": "benchmark-coverage-2026-10-24/pilot-record-template.json",
+      "bytes": 2420,
+      "sha256": "7debe735974447bf25a737748bb51b6fb796db45163e5bf3022403c85820b8ef"
+    },
+    {
+      "path": "benchmark-coverage-2026-10-24/README.md",
+      "bytes": 2578,
+      "sha256": "592edbde961ab6aa46767200384c8dc0f2a2b9e1ef7bfe6e43f7dae062d0c950"
+    },
+    {
+      "path": "benchmark-coverage-2026-10-24/report.md",
+      "bytes": 19588,
+      "sha256": "42421aa0bb9dc61f1a905454de0e31b8791c56066cd7b3dc457764d468ae2cc7"
+    },
+    {
+      "path": "benchmark-coverage-2026-10-24/selection-example.json",
+      "bytes": 1588,
+      "sha256": "f607b80d38bc99667bed178563b7f4aac911f69a0e1a2854e6309d16b7a58957"
+    },
+    {
+      "path": "benchmark-coverage-2026-10-24/selection-method.md",
+      "bytes": 13249,
+      "sha256": "cb2a690227e40595ea70910d5061a45c40244e521d245e72fc22521047a52210"
+    },
+    {
+      "path": "benchmark-coverage-2026-10-24/source-index.json",
+      "bytes": 11791,
+      "sha256": "ab1ba19e04091bc14fd92a51df9632995addfca1c64131b12a09ae829b0ab60d"
+    },
+    {
+      "path": "benchmark-coverage-2026-10-24/suite-catalogue.json",
+      "bytes": 11506,
+      "sha256": "cad3febb5134085898d4e4d290113c4af3aad7f123364052b1057e72ecff1c39"
+    },
+    {
+      "path": "benchmark-coverage-2026-10-24/validation-summary.json",
+      "bytes": 1204,
+      "sha256": "62f32c90a4c632bedf1be58050dd9a3e1fde66a9c69bb55c947b58f7b3e3ac08"
+    },
+    {
+      "path": "bottleneck-transitions-2026-10-23/analytical-examples.json",
+      "bytes": 5221,
+      "sha256": "68eea7337657a00d73296a525662dd6e6f17af82200e702ef41277053b90ab96"
+    },
+    {
+      "path": "bottleneck-transitions-2026-10-23/evidence-ledger.md",
+      "bytes": 19766,
+      "sha256": "1d7ae6e0a475c3edd7b2324007455ac9fd89a6b4faf753b05f75f5ac66d7f4ab"
+    },
+    {
+      "path": "bottleneck-transitions-2026-10-23/README.md",
+      "bytes": 1784,
+      "sha256": "e4b5436ca60db312c8e101a95736a6d13e8c23f00f83c9c0ec71e35ff29b6459"
+    },
+    {
+      "path": "bottleneck-transitions-2026-10-23/report.md",
+      "bytes": 70855,
+      "sha256": "6ee3f63d3f31cb07e42a994bd8488912e94c0cf8ed5c9be57a36f90ce06fe241"
+    },
+    {
+      "path": "bottleneck-transitions-2026-10-23/transition-atlas.md",
+      "bytes": 22810,
+      "sha256": "bf957e7d60a886b451da95e13c147996bbfdca9b1a5617e620d3ee107b3f8ba1"
+    },
+    {
+      "path": "bottleneck-transitions-2026-10-23/transition-record-template.json",
+      "bytes": 2808,
+      "sha256": "a146ca781816e812ac0ad51075747ba42eb271da0d3eb6cd8f3bc437e4256b9c"
+    },
+    {
+      "path": "bottleneck-transitions-2026-10-23/validate_analysis.py",
+      "bytes": 7626,
+      "sha256": "7bf7e0bba3308e35e9641f970bf7f38a7cb2b267239ee98329e86045609e640a"
+    },
+    {
+      "path": "cross-platform-execution-2026-10-24/analytical-examples.json",
+      "bytes": 1727,
+      "sha256": "d9cad4003d24dd72d9e37515b4ad91305bfba2bda3fa1a7d6f7ca82ad17ee636"
+    },
+    {
+      "path": "cross-platform-execution-2026-10-24/build_catalogue.py",
+      "bytes": 12180,
+      "sha256": "95bbde8f7814ff5c8b5760602ff4b20ff131897ce93ff8043a7e732684fccc20"
+    },
+    {
+      "path": "cross-platform-execution-2026-10-24/capability-matrix.json",
+      "bytes": 10739,
+      "sha256": "87b6821dce52b7215f1433c668d72b0e507753ff2c08a24df3694d6ab0542dc8"
+    },
+    {
+      "path": "cross-platform-execution-2026-10-24/capability-matrix.md",
+      "bytes": 10866,
+      "sha256": "da42341d5156f1a2190f566e5e8cd59ff0c9da70bb427fba89fcec4be5554de8"
+    },
+    {
+      "path": "cross-platform-execution-2026-10-24/evidence-ledger.md",
+      "bytes": 10256,
+      "sha256": "1d8ba816e880aa839fa66948c10697e14b655a4401cf20e22d1119b4a8afce7a"
+    },
+    {
+      "path": "cross-platform-execution-2026-10-24/execution-record-template.json",
+      "bytes": 3830,
+      "sha256": "49d2d925aca716eb2fd4b03619cfd118408d34c97cba6ba81fafff57ba723825"
+    },
+    {
+      "path": "cross-platform-execution-2026-10-24/experiment-index.json",
+      "bytes": 6607,
+      "sha256": "a90aa143fe7fde699e9c9c3a0700d2c804b7424f2922ac7befe87f628c6a1c3f"
+    },
+    {
+      "path": "cross-platform-execution-2026-10-24/README.md",
+      "bytes": 2782,
+      "sha256": "bc2a6f5f7ee56be72772c89bc64ddb4338f8e312b2c11b1bc8e046882a497de5"
+    },
+    {
+      "path": "cross-platform-execution-2026-10-24/report.md",
+      "bytes": 28429,
+      "sha256": "a9b4693df8e48db9d51e016ce585e40f1a0ed82aa0139ecb13a104f8cc43a1a4"
+    },
+    {
+      "path": "cross-platform-execution-2026-10-24/source-index.json",
+      "bytes": 12195,
+      "sha256": "5274c3339dff1e0c79c081d6fe1cf439a826c9bd3907db5e6cff7506f82adfef"
+    },
+    {
+      "path": "cross-platform-execution-2026-10-24/testing-tracks.md",
+      "bytes": 15635,
+      "sha256": "b0ce6be87bb2727d9317b5c8e89c79a8590f9cf86fe2b5df73281bdb2c18685e"
+    },
+    {
+      "path": "cross-platform-execution-2026-10-24/track-contracts.json",
+      "bytes": 2075,
+      "sha256": "4168d5a5a90b332a49d0408a17ea06307e872cad617add2714f2af0ce514d112"
+    },
+    {
+      "path": "cross-platform-execution-2026-10-24/validation-summary.json",
+      "bytes": 794,
+      "sha256": "a5f9c040c5373c82657f1df0933d258ea06cebfebcbd0aa02d8af459842461a7"
+    },
+    {
+      "path": "dataset-properties-2026-10-24/analytical-examples.json",
+      "bytes": 4370,
+      "sha256": "42d2066ea17cd950890697f4bfbdaca1ed5e22e11f755f7d2ceb1a0c46faba0c"
+    },
+    {
+      "path": "dataset-properties-2026-10-24/build_catalogue.py",
+      "bytes": 24527,
+      "sha256": "faa942f2384825f751cc554f3a5b1e10b56638b217c4acab8f188b847838df1a"
+    },
+    {
+      "path": "dataset-properties-2026-10-24/dataset-profile-template.json",
+      "bytes": 13014,
+      "sha256": "be372423a283a05e7e0571e4935d91ef413efd83bc3d41bff1a31728c84bc0c5"
+    },
+    {
+      "path": "dataset-properties-2026-10-24/dataset-profile.schema.json",
+      "bytes": 3282,
+      "sha256": "eb3f4938d5a9946eeb16c6c3e18e42263b898303439414da77d27e9b3410a70e"
+    },
+    {
+      "path": "dataset-properties-2026-10-24/evidence-ledger.md",
+      "bytes": 12231,
+      "sha256": "e5c35a2d7bec922c011f049804b51b6d1fa01a3823d94f800fa227c2bf192782"
+    },
+    {
+      "path": "dataset-properties-2026-10-24/example-profile.json",
+      "bytes": 1257,
+      "sha256": "86b7d181aae4ebca49bb9f5e3296f0b59dccfd40d75d4dff5e38a3fc169acada"
+    },
+    {
+      "path": "dataset-properties-2026-10-24/experiment-index.json",
+      "bytes": 17728,
+      "sha256": "aefac085690939bc1482f7c21b0b71f8cac841e32504b766b9f950f9a61ad865"
+    },
+    {
+      "path": "dataset-properties-2026-10-24/experiments.md",
+      "bytes": 12834,
+      "sha256": "4885c7ef9c6cb6d34741bbf42fd75d1531015a3171511b001e866e466b5a305a"
+    },
+    {
+      "path": "dataset-properties-2026-10-24/property-taxonomy.json",
+      "bytes": 19877,
+      "sha256": "4fbcc8081b076eb7c174667f9b1fe2e6e006b066d603e813e8996b9915805e5d"
+    },
+    {
+      "path": "dataset-properties-2026-10-24/README.md",
+      "bytes": 2656,
+      "sha256": "005b4e5858a0ac54a55bc1273ec3a92c4a8cf1d88c0a9000d5d989e2c944b3ff"
+    },
+    {
+      "path": "dataset-properties-2026-10-24/report.md",
+      "bytes": 49555,
+      "sha256": "5558c5b4e292b684a189e84200fef912a0ddc42840ed5b02f90968687df1e11c"
+    },
+    {
+      "path": "dataset-properties-2026-10-24/source-index.json",
+      "bytes": 4201,
+      "sha256": "0542bdc65e24456cb696d6100f46cb76dfcb02689b9244581912fd553a74917b"
+    },
+    {
+      "path": "dataset-properties-proposal-2026-10-24.md",
+      "bytes": 23220,
+      "sha256": "669d351d024e31f492c17cd39421f09c9a4aa260c257170e1bcd053ac5bfbfc7"
+    },
+    {
+      "path": "ml-resource-compendium-2026-10-23/compendium.md",
+      "bytes": 68659,
+      "sha256": "7bfb049f526a12eba6e187d2f39868ca5b59dec055857ef4765d4005bccedd4d"
+    },
+    {
+      "path": "ml-resource-compendium-2026-10-23/experiment-catalogue.json",
+      "bytes": 22601,
+      "sha256": "95455a7b5c9776d0d30877b9811e825f0063916c107a8ac6720df7c9d048d521"
+    },
+    {
+      "path": "ml-resource-compendium-2026-10-23/experiment-catalogue.md",
+      "bytes": 22228,
+      "sha256": "1bcc54dfd4f21682224bd0e5c5eb781bd0e322c5313ded1e0d93d65e503ec48c"
+    },
+    {
+      "path": "ml-resource-compendium-2026-10-23/README.md",
+      "bytes": 1937,
+      "sha256": "e55d2b1388ea789d23e94278e3404e7adb895e1ab8f50218af349e1a9d15b46c"
+    },
+    {
+      "path": "ml-resource-compendium-2026-10-23/run-record-template.json",
+      "bytes": 3246,
+      "sha256": "0d863adfb396e23c6ff4afd63a0cdd6fcacf059c22e8c7e8ca58f6168dcf6853"
+    },
+    {
+      "path": "ml-resource-compendium-2026-10-23/source-index.json",
+      "bytes": 16050,
+      "sha256": "c782d29c5c4b9697f86aa116fc878bf5abcc5ae6396fd88a0e60ba6e079b5873"
+    },
+    {
+      "path": "quality-preserving-optimizations-2026-10-24/analytical-examples.json",
+      "bytes": 2056,
+      "sha256": "4bf1787a5707337ad830127aecaaf36d3d69b878cacf1b0cd854d882c0cb57ae"
+    },
+    {
+      "path": "quality-preserving-optimizations-2026-10-24/build_catalogue.py",
+      "bytes": 13632,
+      "sha256": "56a286bbced7b201e0cff402b4c2baded4ca9c73aa2d30d3e71a3fd2097d72e9"
+    },
+    {
+      "path": "quality-preserving-optimizations-2026-10-24/evaluation-record-template.json",
+      "bytes": 4755,
+      "sha256": "c33e11d9e22e81e3be0c2f0f3834f98a8042a4635e1ca05091aa4d387d3e3295"
+    },
+    {
+      "path": "quality-preserving-optimizations-2026-10-24/evidence-ledger.md",
+      "bytes": 11205,
+      "sha256": "be2c31aac9ca34fa1cb81d898d0177d34cb8943b3a8b9bda9843a33e2a913362"
+    },
+    {
+      "path": "quality-preserving-optimizations-2026-10-24/evidence-tables.md",
+      "bytes": 16192,
+      "sha256": "2fb12bd116461d14129a825e7f8d2f07f9b05bfbae3734a60442fabfce31cb59"
+    },
+    {
+      "path": "quality-preserving-optimizations-2026-10-24/experiment-index.json",
+      "bytes": 3781,
+      "sha256": "c11fd843ac61a800905de10073216ceb81af0340d65fbaf0159c283a29c36a15"
+    },
+    {
+      "path": "quality-preserving-optimizations-2026-10-24/experiments.md",
+      "bytes": 12345,
+      "sha256": "f7454e6c4ddb8a496287fc413b8544a8d5aea9b620064f10aa66c456552d9b9c"
+    },
+    {
+      "path": "quality-preserving-optimizations-2026-10-24/optimization-catalogue.json",
+      "bytes": 24980,
+      "sha256": "58178d06bc11ca4964d10fede6538cdabea3bf7f7c06dbf6e5da8cfd89cfc0bf"
+    },
+    {
+      "path": "quality-preserving-optimizations-2026-10-24/README.md",
+      "bytes": 2701,
+      "sha256": "1558f373f59c689ac284985a6615fa8545d6f51a286a8cfc010591ce58bff672"
+    },
+    {
+      "path": "quality-preserving-optimizations-2026-10-24/report.md",
+      "bytes": 41852,
+      "sha256": "d7e629f299abb07482b44863b6687c7349afbb1fe67f02a889150e234daa4d84"
+    },
+    {
+      "path": "quality-preserving-optimizations-2026-10-24/source-index.json",
+      "bytes": 16201,
+      "sha256": "796b5b7c4e29516a26727c20bcadf934bceb648fe53d15fcb85c1a7af47b3be8"
+    },
+    {
+      "path": "quality-preserving-optimizations-2026-10-24/validation-summary.json",
+      "bytes": 488,
+      "sha256": "1ea03c32b7903da54da4b35361edb49d308693291422da142271ec47bedadab0"
+    }
+  ]
+}

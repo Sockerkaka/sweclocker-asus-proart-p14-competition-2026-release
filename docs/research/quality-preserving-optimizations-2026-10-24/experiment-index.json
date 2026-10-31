@@ -1,0 +1,165 @@
+{
+  "research_cutoff": "2026-10-24",
+  "protocols": [
+    {
+      "id": "QX-01",
+      "title": "Exact operator and fused-kernel controls",
+      "status": "proposed_not_executed",
+      "optimization_ids": [
+        "QO-01"
+      ]
+    },
+    {
+      "id": "QX-02",
+      "title": "Compilation across deployment horizons",
+      "status": "proposed_not_executed",
+      "optimization_ids": [
+        "QO-02"
+      ]
+    },
+    {
+      "id": "QX-03",
+      "title": "Packing without changing the learning problem",
+      "status": "proposed_not_executed",
+      "optimization_ids": [
+        "QO-03"
+      ]
+    },
+    {
+      "id": "QX-04",
+      "title": "Cache correctness and hit-rate sensitivity",
+      "status": "proposed_not_executed",
+      "optimization_ids": [
+        "QO-04",
+        "QO-05"
+      ]
+    },
+    {
+      "id": "QX-05",
+      "title": "Scheduling and disaggregation under SLO",
+      "status": "proposed_not_executed",
+      "optimization_ids": [
+        "QO-06",
+        "QO-07"
+      ]
+    },
+    {
+      "id": "QX-06",
+      "title": "Checkpoint and offload correctness before capacity tuning",
+      "status": "proposed_not_executed",
+      "optimization_ids": [
+        "QO-08",
+        "QO-09"
+      ]
+    },
+    {
+      "id": "QX-07",
+      "title": "Input optimization with exact decoded-data controls",
+      "status": "proposed_not_executed",
+      "optimization_ids": [
+        "QO-10"
+      ]
+    },
+    {
+      "id": "QX-08",
+      "title": "Mixed precision with delayed-failure tests",
+      "status": "proposed_not_executed",
+      "optimization_ids": [
+        "QO-11",
+        "QO-12"
+      ]
+    },
+    {
+      "id": "QX-09",
+      "title": "Quantization calibration and domain shift",
+      "status": "proposed_not_executed",
+      "optimization_ids": [
+        "QO-13",
+        "QO-14"
+      ]
+    },
+    {
+      "id": "QX-10",
+      "title": "KV memory versus retained capability",
+      "status": "proposed_not_executed",
+      "optimization_ids": [
+        "QO-15",
+        "QO-16"
+      ]
+    },
+    {
+      "id": "QX-11",
+      "title": "Speculation across acceptance and load",
+      "status": "proposed_not_executed",
+      "optimization_ids": [
+        "QO-17"
+      ]
+    },
+    {
+      "id": "QX-12",
+      "title": "Sparsity: zeros, format and batch",
+      "status": "proposed_not_executed",
+      "optimization_ids": [
+        "QO-18"
+      ]
+    },
+    {
+      "id": "QX-13",
+      "title": "Adaptation at equal new-task and retention targets",
+      "status": "proposed_not_executed",
+      "optimization_ids": [
+        "QO-19"
+      ]
+    },
+    {
+      "id": "QX-14",
+      "title": "Fewer diffusion steps at useful image quality",
+      "status": "proposed_not_executed",
+      "optimization_ids": [
+        "QO-20"
+      ]
+    },
+    {
+      "id": "QX-15",
+      "title": "Approximate components in downstream systems",
+      "status": "proposed_not_executed",
+      "optimization_ids": [
+        "QO-21",
+        "QO-22",
+        "QO-23",
+        "QO-24"
+      ]
+    },
+    {
+      "id": "QX-16",
+      "title": "Composition and sustained deployment",
+      "status": "proposed_not_executed",
+      "optimization_ids": [
+        "QO-01",
+        "QO-02",
+        "QO-03",
+        "QO-04",
+        "QO-05",
+        "QO-06",
+        "QO-07",
+        "QO-08",
+        "QO-09",
+        "QO-10",
+        "QO-11",
+        "QO-12",
+        "QO-13",
+        "QO-14",
+        "QO-15",
+        "QO-16",
+        "QO-17",
+        "QO-18",
+        "QO-19",
+        "QO-20",
+        "QO-21",
+        "QO-22",
+        "QO-23",
+        "QO-24"
+      ]
+    }
+  ]
+}

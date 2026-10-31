@@ -1,0 +1,229 @@
+[
+  {
+    "id": "CP-01",
+    "route": "x86 CPU",
+    "status": "documented_candidate_not_locally_verified",
+    "controlled_entry": "Common PyTorch or ONNX graph; fixed threads and ISA policy",
+    "best_backend_candidates": "oneDNN-backed execution; ORT CPU; optimized model-specific CPU engine",
+    "capability_conditions": "Inference and training depend on frontend; low precision and sparse paths require matching ISA and kernels; NUMA and layout matter",
+    "required_placement_evidence": "CPU primitive implementation, ISA, reorders, affinity and thread traces",
+    "source_ids": [
+      "S14",
+      "S20",
+      "S30"
+    ],
+    "local_probe_result": null
+  },
+  {
+    "id": "CP-02",
+    "route": "Arm CPU",
+    "status": "documented_candidate_not_locally_verified",
+    "controlled_entry": "Same semantic graph or portable CPU implementation; native process",
+    "best_backend_candidates": "Native Arm runtime and model-specific CPU kernels",
+    "capability_conditions": "OS and ABI determine package availability; native Arm64 and translated x64 are separate configurations; vector capability varies by CPU",
+    "required_placement_evidence": "Process and dependency architectures, selected CPU kernels, thread placement",
+    "source_ids": [
+      "S27",
+      "S30"
+    ],
+    "local_probe_result": null
+  },
+  {
+    "id": "CP-03",
+    "route": "NVIDIA discrete client GPU",
+    "status": "documented_candidate_not_locally_verified",
+    "controlled_entry": "PyTorch CUDA or common ONNX graph; identical math policy",
+    "best_backend_candidates": "CUDA libraries; TensorRT; CUDA model-specific engine",
+    "capability_conditions": "Training via suitable framework; compiled inference has separate shape and precision constraints; laptop power limits are SKU-specific",
+    "required_placement_evidence": "CUDA device events, kernel identities, graph partitions, host-device transfers",
+    "source_ids": [
+      "S05",
+      "S17",
+      "S30"
+    ],
+    "local_probe_result": null
+  },
+  {
+    "id": "CP-04",
+    "route": "NVIDIA server GPU",
+    "status": "documented_candidate_not_locally_verified",
+    "controlled_entry": "Same single-device CUDA contract; distributed track separate",
+    "best_backend_candidates": "CUDA/TensorRT and workload-specific serving stack",
+    "capability_conditions": "Capacity, HBM bandwidth, topology and partitioning vary; multi-device results require explicit sharding and collective settings",
+    "required_placement_evidence": "Per-device timelines, communication, host scheduling and residency",
+    "source_ids": [
+      "S05",
+      "S17"
+    ],
+    "local_probe_result": null
+  },
+  {
+    "id": "CP-05",
+    "route": "DGX Spark Linux Arm",
+    "status": "documented_candidate_not_locally_verified",
+    "controlled_entry": "Native Arm CUDA application with common workload contract",
+    "best_backend_candidates": "Supported native Arm CUDA and model-specific stack",
+    "capability_conditions": "Exact GB10 configuration and native dependencies; coherent LPDDR memory is not server HBM; compiled-artifact compatibility must be checked",
+    "required_placement_evidence": "Process ABI, CUDA trace, shared-memory pressure, actual kernel path",
+    "source_ids": [
+      "S17",
+      "S25",
+      "S30"
+    ],
+    "local_probe_result": null
+  },
+  {
+    "id": "CP-06",
+    "route": "RTX Spark Windows Arm",
+    "status": "documented_candidate_not_locally_verified",
+    "controlled_entry": "Native Windows Arm application where dependencies exist",
+    "best_backend_candidates": "Supported Windows Arm CUDA stack; compatible inference engines",
+    "capability_conditions": "Distinct OS/ABI from Linux Arm; emulation path separately labeled; framework wheels and plugins need individual checks",
+    "required_placement_evidence": "Native versus emulated process, loaded dependency architectures, device trace",
+    "source_ids": [
+      "S26",
+      "S27"
+    ],
+    "local_probe_result": null
+  },
+  {
+    "id": "CP-07",
+    "route": "AMD GPU through ROCm",
+    "status": "documented_candidate_not_locally_verified",
+    "controlled_entry": "PyTorch HIP/ROCm or supported common graph route",
+    "best_backend_candidates": "ROCm libraries; compatible model-specific HIP backend",
+    "capability_conditions": "Exact GPU, OS, driver and framework tuple required; Instinct, Radeon and Ryzen support cannot be inferred from brand alone",
+    "required_placement_evidence": "HIP/device trace, library/kernel selection, transfer and CPU partition logs",
+    "source_ids": [
+      "S23",
+      "S30"
+    ],
+    "local_probe_result": null
+  },
+  {
+    "id": "CP-08",
+    "route": "Intel GPU through XPU",
+    "status": "documented_candidate_not_locally_verified",
+    "controlled_entry": "Common PyTorch source on XPU where supported",
+    "best_backend_candidates": "PyTorch XPU eager or compiled; supported optimized inference route",
+    "capability_conditions": "Listed GPU/OS combinations; documented FP32/BF16/FP16 and training/inference paths remain operation-specific",
+    "required_placement_evidence": "XPU events, compilation reports, selected kernels and CPU graph regions",
+    "source_ids": [
+      "S22"
+    ],
+    "local_probe_result": null
+  },
+  {
+    "id": "CP-09",
+    "route": "Apple GPU through MPS or MLX",
+    "status": "documented_candidate_not_locally_verified",
+    "controlled_entry": "PyTorch MPS common source; MLX requires a separately validated implementation",
+    "best_backend_candidates": "MPS, MLX or model-specific Metal backend",
+    "capability_conditions": "GPU route; no inference of Neural Engine use; lazy execution, precision and fallback flags must be recorded",
+    "required_placement_evidence": "Materialized output and synchronization, Metal events, MPS fallback settings",
+    "source_ids": [
+      "S11",
+      "S16",
+      "S19",
+      "S30"
+    ],
+    "local_probe_result": null
+  },
+  {
+    "id": "CP-10",
+    "route": "Apple Core ML including Neural Engine",
+    "status": "documented_candidate_not_locally_verified",
+    "controlled_entry": "Converted common model with explicit conversion equivalence checks",
+    "best_backend_candidates": "Core ML with declared compute-unit policy",
+    "capability_conditions": "Deployment-oriented route; CPU/GPU/ANE placement depends on model and OS; supported compute plan is not proof of actual placement",
+    "required_placement_evidence": "Compute-plan information plus execution profiling; state representation and conversion record",
+    "source_ids": [
+      "S02",
+      "S21"
+    ],
+    "local_probe_result": null
+  },
+  {
+    "id": "CP-11",
+    "route": "Intel NPU through OpenVINO",
+    "status": "documented_candidate_not_locally_verified",
+    "controlled_entry": "Converted common graph with fixed shape first",
+    "best_backend_candidates": "OpenVINO NPU; AUTO only in labeled system track",
+    "capability_conditions": "General training is not established by this route; bounded-dynamic preview is restricted by generation, compiler and driver; summary docs differ",
+    "required_placement_evidence": "Explicit target, execution-device identity, compiler identity, startup and runtime fallback logs",
+    "source_ids": [
+      "S06",
+      "S07",
+      "S10"
+    ],
+    "local_probe_result": null
+  },
+  {
+    "id": "CP-12",
+    "route": "AMD NPU through Ryzen AI",
+    "status": "documented_candidate_not_locally_verified",
+    "controlled_entry": "Converted/calibrated common ONNX workload",
+    "best_backend_candidates": "Ryzen AI provider; supported Windows ML integration",
+    "capability_conditions": "Inference graph subset; internal CPU partition possible; precision transformations require quality checks; compiler and firmware matter",
+    "required_placement_evidence": "Provider-internal NPU/CPU report, not only outer ORT provider labels",
+    "source_ids": [
+      "S08",
+      "S09",
+      "S24"
+    ],
+    "local_probe_result": null
+  },
+  {
+    "id": "CP-13",
+    "route": "Qualcomm NPU through QNN",
+    "status": "documented_candidate_not_locally_verified",
+    "controlled_entry": "Supported fixed-shape ONNX graph",
+    "best_backend_candidates": "QNN HTP backend through ORT or supported native deployment",
+    "capability_conditions": "HTP must be selected explicitly; documented ORT route has dynamic-shape/control-flow limitations; CPU backend is a different target",
+    "required_placement_evidence": "Backend library identity, partition report, CPU fallback disabled for strict probe, runtime trace",
+    "source_ids": [
+      "S12"
+    ],
+    "local_probe_result": null
+  },
+  {
+    "id": "CP-14",
+    "route": "Windows GPU through DirectML",
+    "status": "documented_candidate_not_locally_verified",
+    "controlled_entry": "Same supported ONNX graph across compatible GPUs",
+    "best_backend_candidates": "ORT DirectML when suitable for workload",
+    "capability_conditions": "ORT EP requires sequential execution mode and disabled memory patterns; same-session concurrent Run is restricted; not a universal GPU concurrency limit",
+    "required_placement_evidence": "DML graph execution, CPU fallback, copies; separate-session concurrency record",
+    "source_ids": [
+      "S33"
+    ],
+    "local_probe_result": null
+  },
+  {
+    "id": "CP-15",
+    "route": "GPU through Vulkan model engine",
+    "status": "documented_candidate_not_locally_verified",
+    "controlled_entry": "Same model engine, artifact and offload settings",
+    "best_backend_candidates": "Supported Vulkan backend in model-specific engine",
+    "capability_conditions": "Portable API does not imply identical kernels, numerical behavior or operator coverage; not a general training capability claim",
+    "required_placement_evidence": "Selected backend, offloaded layers, device activity and CPU operators",
+    "source_ids": [
+      "S30"
+    ],
+    "local_probe_result": null
+  },
+  {
+    "id": "CP-16",
+    "route": "TPU through JAX and XLA",
+    "status": "documented_candidate_not_locally_verified",
+    "controlled_entry": "Common JAX semantic program and numerical contract",
+    "best_backend_candidates": "XLA-compiled JAX workload",
+    "capability_conditions": "Shape specialization, physical padding, sharding and generation-specific matrix units; compare logical and physical work separately",
+    "required_placement_evidence": "Compile logs, synchronized completion, device profile, padding and communication",
+    "source_ids": [
+      "S15",
+      "S28"
+    ],
+    "local_probe_result": null
+  }
+]

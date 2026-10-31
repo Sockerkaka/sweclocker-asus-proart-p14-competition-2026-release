@@ -1,0 +1,18 @@
+{
+  "mode": "packaged worker; no GUI automation",
+  "exit_code": 0,
+  "outcome": {
+    "status": "completed",
+    "message": "Benchmark completed. All three cases passed their checks."
+  },
+  "successful_cases": 3,
+  "archive_sha256": "22592f886fba81e69567f69d57f2e88fb3c402943cb7b8dcd07c64a8337ed3a2",
+  "archive_bytes": 78936185,
+  "source_identity_verified": true,
+  "reports": {
+    "report.html": "1a78f13832b6e3b9108be69810272a0d3bb506488ad389ec8040a7d6b415269f",
+    "report.md": "ba47ec158af521323063475edc220488c89a7dddec1648513a74c552f5d61283",
+    "benchmark_results.json": "d4469f0ae0fa5f314340eb01747fc834af45753c7daa4753f7da61785f4f9655",
+    "evidence/manifest.json": "e3e9ac10c94ead22780e12902271aad4cdde5057b810ff14406d408602538481"
+  }
+}

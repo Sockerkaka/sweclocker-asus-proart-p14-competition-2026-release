@@ -1,0 +1,33 @@
+"""One bounded withdrawn-widget check; no visual usability claim."""
+import json
+import sys
+import tkinter as tk
+from pathlib import Path
+from hardware_benchmark.desktop.custom_window import CustomWindow
+from hardware_benchmark.experiments.torch_cnn_profiles import load_profile, resolve
+
+folder = Path(sys.argv[1])
+root = tk.Tk()
+root.withdraw()
+window = CustomWindow(root, folder, cnn_workload=True)
+window.window.withdraw()
+window.preview()
+assert window.cnn_plan is not None
+expected = resolve(load_profile(folder / 'profile with spaces.json'))
+assert all(window.cnn_plan.wire()[key] == expected.wire()[key] for key in ('profile', 'recipe', 'slots'))
+window.dataset_seed.set('44')
+assert window.cnn_plan is None
+window.dataset_seed.set('42')
+window.sync()
+saved = window.save_selected(folder / 'gui saved profile.json')
+assert all(resolve(load_profile(saved)).wire()[key] == expected.wire()[key] for key in ('profile', 'recipe', 'slots'))
+try:
+    window.save_selected(saved)
+except FileExistsError:
+    pass
+else:
+    raise AssertionError('original overwritten')
+window.window.destroy()
+root.destroy()
+(folder / 'gui-check.json').write_text(json.dumps({'withdrawn_widgets': 'passed', 'preview_equivalence': True, 'edit_invalidates_plan': True, 'profile_roundtrip': True, 'collision_preserves_original': True, 'visible_window_review': 'not performed'}), encoding='utf-8')
+print('Bounded withdrawn CNN widget check passed')

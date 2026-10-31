@@ -1,0 +1,180 @@
+{
+  "research_cutoff": "2026-10-24",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Efficient Sequence Packing without Cross-contamination",
+      "urls": [
+        "https://arxiv.org/html/2107.02027v2"
+      ]
+    },
+    {
+      "id": "S02",
+      "title": "Enhancing Training Efficiency Using Packing with Flash Attention",
+      "urls": [
+        "https://arxiv.org/html/2407.09105v2"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "Prepacking",
+      "urls": [
+        "https://arxiv.org/abs/2404.09529"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "Transformers padding-free training",
+      "urls": [
+        "https://huggingface.co/docs/transformers/main/padding_free"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "Learning Sparse Matrix Row Permutations for Efficient SpMM",
+      "urls": [
+        "https://d1qx31qr3h6wln.cloudfront.net/publications/ISPASS_2021_Sparse_Row_Permutations.pdf"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "XGBoost GPU memory documentation",
+      "urls": [
+        "https://xgboost.readthedocs.io/en/stable/gpu/"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "RSH-SpMM",
+      "urls": [
+        "https://arxiv.org/abs/2603.08734"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "RecShard",
+      "urls": [
+        "https://cs.stanford.edu/people/trippel/pubs/RecShard-Sethi-ASPLOS-22.pdf"
+      ]
+    },
+    {
+      "id": "S09",
+      "title": "Herald",
+      "urls": [
+        "https://www.usenix.org/conference/nsdi24/presentation/zeng"
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "Parquet encoding specification",
+      "urls": [
+        "https://parquet.apache.org/docs/file-format/data-pages/encodings/"
+      ]
+    },
+    {
+      "id": "S11",
+      "title": "GNNAdvisor",
+      "urls": [
+        "https://arxiv.org/html/2006.06608v3"
+      ]
+    },
+    {
+      "id": "S12",
+      "title": "NetworkX double-edge swap",
+      "urls": [
+        "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.swap.double_edge_swap.html"
+      ]
+    },
+    {
+      "id": "S13",
+      "title": "NaViT",
+      "urls": [
+        "https://arxiv.org/html/2307.06304v1"
+      ]
+    },
+    {
+      "id": "S14",
+      "title": "FFCV",
+      "urls": [
+        "https://arxiv.org/html/2306.12517v1"
+      ]
+    },
+    {
+      "id": "S15",
+      "title": "Seneca",
+      "urls": [
+        "https://www.usenix.org/system/files/fast26-desai.pdf"
+      ]
+    },
+    {
+      "id": "S16",
+      "title": "nvCOMP",
+      "urls": [
+        "https://docs.nvidia.com/cuda/nvcomp/"
+      ]
+    },
+    {
+      "id": "S17",
+      "title": "Scaling Multi-Node MoE Inference Using Expert Activation Patterns",
+      "urls": [
+        "https://arxiv.org/abs/2604.23150"
+      ]
+    },
+    {
+      "id": "S18",
+      "title": "Local routing consistency of MoE models",
+      "urls": [
+        "https://arxiv.org/abs/2505.16056"
+      ]
+    },
+    {
+      "id": "S19",
+      "title": "GPyTorch and BBMM",
+      "urls": [
+        "https://arxiv.org/abs/1809.11165"
+      ]
+    },
+    {
+      "id": "S20",
+      "title": "SuiteSparse Matrix Collection",
+      "urls": [
+        "https://sparse.tamu.edu/"
+      ]
+    },
+    {
+      "id": "S21",
+      "title": "Open Graph Benchmark node datasets",
+      "urls": [
+        "https://ogb.stanford.edu/docs/nodeprop/"
+      ]
+    },
+    {
+      "id": "S22",
+      "title": "Criteo click logs",
+      "urls": [
+        "https://ailab.criteo.com/download-criteo-1tb-click-logs-dataset/"
+      ]
+    },
+    {
+      "id": "S23",
+      "title": "Open Images",
+      "urls": [
+        "https://storage.googleapis.com/openimages/web/index.html"
+      ]
+    },
+    {
+      "id": "S24",
+      "title": "OrcaMath dataset",
+      "urls": [
+        "https://huggingface.co/datasets/microsoft/orca-math-word-problems-200k"
+      ]
+    },
+    {
+      "id": "S25",
+      "title": "FLAN",
+      "urls": [
+        "https://github.com/google-research/FLAN"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+from pathlib import Path
+import subprocess
+import json
+import hashlib
+
+repo = Path(r'C:\Users\benchmark-user\OneDrive\Documents\GitHub\sweclocker-asus-proart-p14-competition-2026')
+out = repo / 'diary/artifacts/ce-package-01'
+ignore = repo / '.gitignore'
+source = ignore.read_text(encoding='utf-8')
+if '!tools/portable.spec' not in source:
+    ignore.write_text(source + '\n# Maintained shared GUI/CLI packaging specification.\n!tools/portable.spec\n', encoding='utf-8')
+python = str(repo / '.venv/Scripts/python.exe')
+checks = []
+commands = [
+    [python, '-m', 'pytest', '-q'],
+    [python, '-m', 'pyright'],
+    [python, '-m', 'ruff', 'check', '.'],
+    [python, '-m', 'ruff', 'format', '--check', '.'],
+    [python, '-m', 'hardware_benchmark', 'rf-experiment', 'run', str(out / 'user data/repeatability.json'), '--output-dir', str(out / 'source acceptance'), '--host-label', 'development-source', '--source-revision', 'private-revision-048-working-package'],
+    ['node', 'tests/support/rf_experiment_chart_checks.cjs', str(out / 'user data/console run/reports/report.html')],
+    ['git', 'diff', '--check'],
+]
+for command in commands:
+    result = subprocess.run(command, cwd=repo, capture_output=True, text=True, encoding='utf-8', errors='replace')
+    checks.append({'command': command, 'exit_code': result.returncode, 'stdout': result.stdout, 'stderr': result.stderr})
+    print(command[1:4], result.returncode, result.stdout[-250:], flush=True)
+    (out / 'checks.json').write_text(json.dumps(checks, indent=2), encoding='utf-8')
+assert all(check['exit_code'] == 0 for check in checks)
+source_plan = json.loads((out / 'source acceptance/evidence/plan.json').read_text(encoding='utf-8'))
+native_plan = json.loads((out / 'user data/console run/evidence/plan.json').read_text(encoding='utf-8'))
+assert source_plan == native_plan
+assert json.loads((out / 'source acceptance/reports/summary.json').read_text(encoding='utf-8'))['coverage'] == {'ok': 6}
+(out / 'source-sha256.json').write_text(json.dumps({str(p.relative_to(repo)): hashlib.sha256(p.read_bytes()).hexdigest() for p in (repo / 'src').rglob('*.py')}, indent=2), encoding='utf-8')
+print('All gates passed; source and packaged plans match.')

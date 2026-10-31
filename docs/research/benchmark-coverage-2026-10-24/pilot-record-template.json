@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "record_status": "blank_template_not_a_measurement",
+  "run_id": null,
+  "suite_revision": null,
+  "module_id": null,
+  "case_id": null,
+  "track": null,
+  "lane": null,
+  "execution_record_path": null,
+  "platform": {
+    "hardware": null,
+    "backend": null,
+    "software_digest": null,
+    "power_mode": null,
+    "memory_topology": null,
+    "actual_placement": null
+  },
+  "workload": {
+    "model_hash": null,
+    "data_hash": null,
+    "generator_version": null,
+    "seed": null,
+    "shape": null,
+    "batch": null,
+    "precision_contract": null,
+    "natural_or_synthetic": null,
+    "baseline_or_stress": null,
+    "dataset_properties": {},
+    "comparison_invariants": [],
+    "intervention": null
+  },
+  "correctness_and_quality": {
+    "result_type": null,
+    "reference": null,
+    "numerical_tolerance": null,
+    "numerical_pass": null,
+    "task_metric": null,
+    "task_margin": null,
+    "task_quality_pass": null,
+    "learning_target": null,
+    "learning_target_reached": null
+  },
+  "cost": {
+    "preparation_s": null,
+    "shared_setup_group": null,
+    "shared_setup_s": null,
+    "conversion_s": null,
+    "compile_s": null,
+    "quality_evaluation_s": null,
+    "measurement_s": null,
+    "profiling_s": null,
+    "total_wall_s": null,
+    "peak_memory_bytes": null,
+    "artifact_bytes": null,
+    "energy_j": null,
+    "energy_boundary": null
+  },
+  "observations": {
+    "timing_boundary": null,
+    "latency_ms": null,
+    "throughput": null,
+    "throughput_unit": null,
+    "raw_data": null,
+    "independent_runs": null,
+    "confidence_interval": null,
+    "signature_features": {},
+    "response_ratios": {},
+    "transition_evidence": [],
+    "profile_path": null
+  },
+  "coverage": {
+    "candidate_mechanisms": [],
+    "exercised_mechanisms": [],
+    "exposed_mechanisms": [],
+    "intervention_supported_mechanisms": [],
+    "not_established": []
+  },
+  "selection_validation": {
+    "split": null,
+    "held_out_platform_group": null,
+    "held_out_input_regime": null,
+    "redundancy_partner": null,
+    "prediction_error": null,
+    "missed_failure": null,
+    "decision_reversal": null,
+    "deletion_accepted": null
+  },
+  "outcome": {
+    "status": null,
+    "failure_reason": null,
+    "budget_censored": null,
+    "limitations": []
+  }
+}

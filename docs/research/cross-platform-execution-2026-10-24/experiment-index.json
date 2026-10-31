@@ -1,0 +1,257 @@
+[
+  {
+    "id": "CX-01",
+    "title": "Capability and placement audit",
+    "tracks": [
+      "A",
+      "B"
+    ],
+    "intervention": "Run operator fixtures and complete graph; compare strict and permissive placement",
+    "primary_observable": "Compilation status, output validity, CPU regions, boundary tensors",
+    "source_ids": [
+      "S05",
+      "S08",
+      "S09",
+      "S12",
+      "S34"
+    ],
+    "status": "proposed_not_executed"
+  },
+  {
+    "id": "CX-02",
+    "title": "Hardware by stack bridge",
+    "tracks": [
+      "A",
+      "B0"
+    ],
+    "intervention": "Two hardware systems crossed with two supported stacks",
+    "primary_observable": "Four latency cells, within-device stack effects and interaction",
+    "source_ids": [
+      "S01"
+    ],
+    "status": "proposed_not_executed"
+  },
+  {
+    "id": "CX-03",
+    "title": "Primitive to graph gap",
+    "tracks": [
+      "A"
+    ],
+    "intervention": "Compare isolated kernels, block and full graph at identical shapes",
+    "primary_observable": "Kernel path, dispatch gaps, fusion and materialization",
+    "source_ids": [
+      "S01",
+      "S04",
+      "S14"
+    ],
+    "status": "proposed_not_executed"
+  },
+  {
+    "id": "CX-04",
+    "title": "Compilation lifecycle",
+    "tracks": [
+      "A",
+      "B"
+    ],
+    "intervention": "Clear/preserve caches; restart process; vary first-seen shapes",
+    "primary_observable": "Conversion, compile, first-result and warm costs; break-even volume",
+    "source_ids": [
+      "S07",
+      "S15",
+      "S16",
+      "S17"
+    ],
+    "status": "proposed_not_executed"
+  },
+  {
+    "id": "CX-05",
+    "title": "Shape and layout dispatch",
+    "tracks": [
+      "A",
+      "B"
+    ],
+    "intervention": "Sweep alignment, strides, resolution and length around boundaries",
+    "primary_observable": "Kernel changes, padding, reorders, recompilation and rejection",
+    "source_ids": [
+      "S13",
+      "S14",
+      "S28"
+    ],
+    "status": "proposed_not_executed"
+  },
+  {
+    "id": "CX-06",
+    "title": "Precision implementation audit",
+    "tracks": [
+      "A",
+      "B1"
+    ],
+    "intervention": "Fix semantic task; vary numerical policy explicitly",
+    "primary_observable": "Effective arithmetic, quality, unpack costs and throughput",
+    "source_ids": [
+      "S07",
+      "S11",
+      "S22",
+      "S24"
+    ],
+    "status": "proposed_not_executed"
+  },
+  {
+    "id": "CX-07",
+    "title": "Transfer and residency",
+    "tracks": [
+      "A",
+      "B"
+    ],
+    "intervention": "Host I/O versus device-bound I/O; shared-memory pressure sweep",
+    "primary_observable": "Request versus resident time, bytes moved, peak residency",
+    "source_ids": [
+      "S18",
+      "S19"
+    ],
+    "status": "proposed_not_executed"
+  },
+  {
+    "id": "CX-08",
+    "title": "Fallback sensitivity",
+    "tracks": [
+      "A",
+      "B"
+    ],
+    "intervention": "Replace or force one model region; compare fixed target and fallback",
+    "primary_observable": "Critical-path CPU work, transfer amplification, retry behavior",
+    "source_ids": [
+      "S05",
+      "S08",
+      "S10",
+      "S12"
+    ],
+    "status": "proposed_not_executed"
+  },
+  {
+    "id": "CX-09",
+    "title": "Native and emulated process",
+    "tracks": [
+      "A",
+      "B"
+    ],
+    "intervention": "Native Arm64 versus supported translated path on same system",
+    "primary_observable": "Process ABI, dependency path, host overhead and end-to-end latency",
+    "source_ids": [
+      "S26",
+      "S27"
+    ],
+    "status": "proposed_not_executed"
+  },
+  {
+    "id": "CX-10",
+    "title": "CPU resource interference",
+    "tracks": [
+      "A",
+      "B"
+    ],
+    "intervention": "Sweep threads/affinity; introduce declared CPU background load",
+    "primary_observable": "Accelerator feed gaps, CPU model time, tail latency and energy",
+    "source_ids": [
+      "S14",
+      "S20"
+    ],
+    "status": "proposed_not_executed"
+  },
+  {
+    "id": "CX-11",
+    "title": "Stateful decoder boundary",
+    "tracks": [
+      "A",
+      "B"
+    ],
+    "intervention": "Same context/decode schedule; change state representation and offload",
+    "primary_observable": "Prefill, first token, inter-token latency, state movement",
+    "source_ids": [
+      "S02",
+      "S29",
+      "S30"
+    ],
+    "status": "proposed_not_executed"
+  },
+  {
+    "id": "CX-12",
+    "title": "Sustained power and thermal behavior",
+    "tracks": [
+      "A",
+      "B"
+    ],
+    "intervention": "Short burst versus stable long run; AC/battery and power modes separated",
+    "primary_observable": "Throughput trajectory, power, temperature, throttling and quality",
+    "source_ids": [
+      "S03",
+      "S25"
+    ],
+    "status": "proposed_not_executed"
+  },
+  {
+    "id": "CX-13",
+    "title": "Coverage and failure accounting",
+    "tracks": [
+      "A",
+      "B"
+    ],
+    "intervention": "Run complete predeclared workload grid including boundary cases",
+    "primary_observable": "Supported intersection, failure classes and selection bias",
+    "source_ids": [
+      "S04",
+      "S05",
+      "S31",
+      "S32"
+    ],
+    "status": "proposed_not_executed"
+  },
+  {
+    "id": "CX-14",
+    "title": "Concurrency and service objective",
+    "tracks": [
+      "B"
+    ],
+    "intervention": "Sweep arrival rate, batches, streams and supported session count",
+    "primary_observable": "Useful throughput at latency target; queues and retry rate",
+    "source_ids": [
+      "S10",
+      "S20",
+      "S33"
+    ],
+    "status": "proposed_not_executed"
+  },
+  {
+    "id": "CX-15",
+    "title": "Training and distributed extension",
+    "tracks": [
+      "A",
+      "B"
+    ],
+    "intervention": "Probe forward/backward/update separately; scale replicas or shards",
+    "primary_observable": "Time to quality, unsupported stages, communication and memory",
+    "source_ids": [
+      "S22",
+      "S23",
+      "S28"
+    ],
+    "status": "proposed_not_executed"
+  },
+  {
+    "id": "CX-16",
+    "title": "Stack upgrade regression",
+    "tracks": [
+      "A",
+      "B"
+    ],
+    "intervention": "Pin old and new full environments on same hardware",
+    "primary_observable": "Quality/placement/latency changes and artifact portability",
+    "source_ids": [
+      "S13",
+      "S17",
+      "S23",
+      "S32"
+    ],
+    "status": "proposed_not_executed"
+  }
+]

@@ -1,0 +1,680 @@
+{
+  "schema_version": "0.1",
+  "research_cutoff": "2026-10-24",
+  "status": "research_catalogue_not_benchmark_results",
+  "optimizations": [
+    {
+      "id": "QO-01",
+      "name": "Exact fused attention",
+      "preservation_claim": "N",
+      "prerequisites_and_favorable_regime": "Supported dtype, mask, head dimension and kernel; attention traffic materially limits execution",
+      "quality_effects_and_checks": "Compare outputs and gradients; retain causal and padding semantics; sparse attention is a separate approximation",
+      "overhead_and_failure_probes": "Layout conversions, unsupported dispatch, small shapes, or another dominant stage reduce benefit",
+      "failure_probe_status": "Synthesis; not all probes are source-observed failures",
+      "sources": [
+        "S01",
+        "S02"
+      ],
+      "transition_ids": [
+        "BT-02",
+        "BT-05",
+        "BT-08"
+      ],
+      "dataset_property_ids": [
+        "DP-04",
+        "DP-09"
+      ],
+      "protocol_ids": [
+        "QX-01",
+        "QX-16"
+      ],
+      "local_evaluation_status": "not_measured",
+      "universal_speedup": null
+    },
+    {
+      "id": "QO-02",
+      "name": "Compilation and graph replay",
+      "preservation_claim": "N",
+      "prerequisites_and_favorable_regime": "Reused code and compatible shapes/control flow; enough invocations to amortize preparation",
+      "quality_effects_and_checks": "Validate dynamic branches and shapes; compare eager and compiled task results",
+      "overhead_and_failure_probes": "Compilation, guards, graph breaks, recompilation, capture memory; intermittent jobs may never break even",
+      "failure_probe_status": "Synthesis; not all probes are source-observed failures",
+      "sources": [
+        "S03",
+        "S04"
+      ],
+      "transition_ids": [
+        "BT-01",
+        "BT-05",
+        "BT-23"
+      ],
+      "dataset_property_ids": [
+        "DP-04",
+        "DP-06",
+        "DP-09"
+      ],
+      "protocol_ids": [
+        "QX-02",
+        "QX-16"
+      ],
+      "local_evaluation_status": "not_measured",
+      "universal_speedup": null
+    },
+    {
+      "id": "QO-03",
+      "name": "Packing and length bucketing",
+      "preservation_claim": "N or T",
+      "prerequisites_and_favorable_regime": "Ragged sequences and padding waste; correct boundary metadata and loss weighting",
+      "quality_effects_and_checks": "Check segment isolation, positions, labels, sample/token weighting, and global updates; ordering changes need convergence tests",
+      "overhead_and_failure_probes": "Sorting, packing metadata, shape diversity, added copies; short uniform inputs offer little saving",
+      "failure_probe_status": "Synthesis; not all probes are source-observed failures",
+      "sources": [
+        "S05"
+      ],
+      "transition_ids": [
+        "BT-08",
+        "BT-18",
+        "BT-21"
+      ],
+      "dataset_property_ids": [
+        "DP-04",
+        "DP-09"
+      ],
+      "protocol_ids": [
+        "QX-03",
+        "QX-16"
+      ],
+      "local_evaluation_status": "not_measured",
+      "universal_speedup": null
+    },
+    {
+      "id": "QO-04",
+      "name": "Paged KV allocation",
+      "preservation_claim": "N",
+      "prerequisites_and_favorable_regime": "Variable live sequence lengths and allocation waste; supported attention backend",
+      "quality_effects_and_checks": "Preserve every intended KV entry and position; test allocation, sharing, growth and reclamation",
+      "overhead_and_failure_probes": "Block metadata, indirection, allocator overhead; benefit diminishes without fragmentation or capacity pressure",
+      "failure_probe_status": "Synthesis; not all probes are source-observed failures",
+      "sources": [
+        "S06"
+      ],
+      "transition_ids": [
+        "BT-09"
+      ],
+      "dataset_property_ids": [
+        "DP-04",
+        "DP-09"
+      ],
+      "protocol_ids": [
+        "QX-04",
+        "QX-16"
+      ],
+      "local_evaluation_status": "not_measured",
+      "universal_speedup": null
+    },
+    {
+      "id": "QO-05",
+      "name": "Exact prefix reuse",
+      "preservation_claim": "N",
+      "prerequisites_and_favorable_regime": "Repeated token prefixes, compatible model state, correct cache identity",
+      "quality_effects_and_checks": "Compare cold/warm execution; invalidate changed model, adapter, positional and multimodal state; do not substitute similar prompts",
+      "overhead_and_failure_probes": "Hashing, cache population and residency; low hit rate or decode-dominated requests offer limited benefit",
+      "failure_probe_status": "Synthesis; not all probes are source-observed failures",
+      "sources": [
+        "S07"
+      ],
+      "transition_ids": [
+        "BT-03",
+        "BT-09"
+      ],
+      "dataset_property_ids": [
+        "DP-04",
+        "DP-08"
+      ],
+      "protocol_ids": [
+        "QX-04",
+        "QX-16"
+      ],
+      "local_evaluation_status": "not_measured",
+      "universal_speedup": null
+    },
+    {
+      "id": "QO-06",
+      "name": "Continuous batching and chunked prefill",
+      "preservation_claim": "N",
+      "prerequisites_and_favorable_regime": "Concurrent requests; scheduler tuned to input/output mix and latency requirements",
+      "quality_effects_and_checks": "Preserve per-request sampling and stopping; count timeouts and truncations as outcomes",
+      "overhead_and_failure_probes": "Scheduling and chunks; low load may not amortize overhead; throughput can rise while tail latency fails",
+      "failure_probe_status": "Synthesis; not all probes are source-observed failures",
+      "sources": [
+        "S08"
+      ],
+      "transition_ids": [
+        "BT-14",
+        "BT-15"
+      ],
+      "dataset_property_ids": [
+        "DP-02",
+        "DP-04"
+      ],
+      "protocol_ids": [
+        "QX-05",
+        "QX-16"
+      ],
+      "local_evaluation_status": "not_measured",
+      "universal_speedup": null
+    },
+    {
+      "id": "QO-07",
+      "name": "Prefill/decode disaggregation",
+      "preservation_claim": "N",
+      "prerequisites_and_favorable_regime": "Sufficient scale and bandwidth; phase imbalance or interference; explicit SLO",
+      "quality_effects_and_checks": "Preserve KV state and sampler configuration across stages; check transfer/retry correctness",
+      "overhead_and_failure_probes": "KV transfer, extra workers, coordination and idle capacity; weak interconnect or low load can reverse gains",
+      "failure_probe_status": "Synthesis; not all probes are source-observed failures",
+      "sources": [
+        "S09"
+      ],
+      "transition_ids": [
+        "BT-14",
+        "BT-15",
+        "BT-19"
+      ],
+      "dataset_property_ids": [
+        "DP-02",
+        "DP-04",
+        "DP-08"
+      ],
+      "protocol_ids": [
+        "QX-05",
+        "QX-16"
+      ],
+      "local_evaluation_status": "not_measured",
+      "universal_speedup": null
+    },
+    {
+      "id": "QO-08",
+      "name": "Activation checkpointing",
+      "preservation_claim": "N or T",
+      "prerequisites_and_favorable_regime": "Activation-limited training; correct recomputation with controlled state",
+      "quality_effects_and_checks": "Inspect gradients and updates; retain RNG behavior and avoid mutable-state mismatches",
+      "overhead_and_failure_probes": "Extra forward compute and RNG bookkeeping; may slow a model that already fits; altered batch is a separate comparison",
+      "failure_probe_status": "Synthesis; not all probes are source-observed failures",
+      "sources": [
+        "S10"
+      ],
+      "transition_ids": [
+        "BT-18",
+        "BT-21"
+      ],
+      "dataset_property_ids": [
+        "DP-04",
+        "DP-06",
+        "DP-09"
+      ],
+      "protocol_ids": [
+        "QX-06",
+        "QX-16"
+      ],
+      "local_evaluation_status": "not_measured",
+      "universal_speedup": null
+    },
+    {
+      "id": "QO-09",
+      "name": "Sharding and CPU/NVMe offload",
+      "preservation_claim": "N or T",
+      "prerequisites_and_favorable_regime": "State capacity is limiting; suitable topology and overlap; same effective optimizer update",
+      "quality_effects_and_checks": "Compare gradients, reductions, global batch and state precision; validate restore/resume",
+      "overhead_and_failure_probes": "Collectives, transfers, synchronization, pinned RAM, storage and paging; more capacity can mean slower steps",
+      "failure_probe_status": "Synthesis; not all probes are source-observed failures",
+      "sources": [
+        "S11"
+      ],
+      "transition_ids": [
+        "BT-16",
+        "BT-17",
+        "BT-18",
+        "BT-19"
+      ],
+      "dataset_property_ids": [
+        "DP-04",
+        "DP-06",
+        "DP-09"
+      ],
+      "protocol_ids": [
+        "QX-06",
+        "QX-16"
+      ],
+      "local_evaluation_status": "not_measured",
+      "universal_speedup": null
+    },
+    {
+      "id": "QO-10",
+      "name": "Input prefetch and lossless caching",
+      "preservation_claim": "B at decoded-data boundary; N or T downstream",
+      "prerequisites_and_favorable_regime": "Input starvation, reusable deterministic transforms, available host resources",
+      "quality_effects_and_checks": "Check decoded records and labels; preserve sampling and fresh stochastic augmentation",
+      "overhead_and_failure_probes": "Conversion, cache construction, decoding, extra workers/buffers; RAM contention or cached augmentation can regress",
+      "failure_probe_status": "Synthesis; not all probes are source-observed failures",
+      "sources": [
+        "S12"
+      ],
+      "transition_ids": [
+        "BT-17",
+        "BT-22",
+        "BT-30",
+        "BT-31"
+      ],
+      "dataset_property_ids": [
+        "DP-06",
+        "DP-07",
+        "DP-08",
+        "DP-09"
+      ],
+      "protocol_ids": [
+        "QX-07",
+        "QX-16"
+      ],
+      "local_evaluation_status": "not_measured",
+      "universal_speedup": null
+    },
+    {
+      "id": "QO-11",
+      "name": "FP16/BF16 mixed precision",
+      "preservation_claim": "E and T",
+      "prerequisites_and_favorable_regime": "Native efficient kernels; suitable range, accumulation, master-state and scaling recipe",
+      "quality_effects_and_checks": "Check loss, gradients, skipped updates, validation and convergence; dtype conversion is not exact",
+      "overhead_and_failure_probes": "Casts, scaling and fallback; overflow/underflow, unstable updates, or unsupported low-precision hardware",
+      "failure_probe_status": "Synthesis; not all probes are source-observed failures",
+      "sources": [
+        "S02",
+        "S13"
+      ],
+      "transition_ids": [
+        "BT-02",
+        "BT-18",
+        "BT-21",
+        "BT-30"
+      ],
+      "dataset_property_ids": [
+        "DP-10",
+        "DP-11"
+      ],
+      "protocol_ids": [
+        "QX-08",
+        "QX-16"
+      ],
+      "local_evaluation_status": "not_measured",
+      "universal_speedup": null
+    },
+    {
+      "id": "QO-12",
+      "name": "FP8 training and state recipes",
+      "preservation_claim": "E and T",
+      "prerequisites_and_favorable_regime": "Hardware/backend support; scaling and outlier treatment validated over intended training horizon",
+      "quality_effects_and_checks": "Monitor activation/gradient ranges, delayed instability, task quality and recovery; short pilots are insufficient",
+      "overhead_and_failure_probes": "Scaling and conversion, selective higher precision, tuning and rollback; saved step time can be lost to recovery",
+      "failure_probe_status": "Synthesis; not all probes are source-observed failures",
+      "sources": [
+        "S14",
+        "S15"
+      ],
+      "transition_ids": [
+        "BT-02",
+        "BT-18",
+        "BT-21",
+        "BT-30"
+      ],
+      "dataset_property_ids": [
+        "DP-10",
+        "DP-11"
+      ],
+      "protocol_ids": [
+        "QX-08",
+        "QX-16"
+      ],
+      "local_evaluation_status": "not_measured",
+      "universal_speedup": null
+    },
+    {
+      "id": "QO-13",
+      "name": "Weight-only quantization",
+      "preservation_claim": "E",
+      "prerequisites_and_favorable_regime": "Representative calibration where required; efficient packed kernels; weights constrain bandwidth or capacity",
+      "quality_effects_and_checks": "Evaluate domain, language, instructions, long context and rare cases; distinguish large-quantized versus small-dense comparison",
+      "overhead_and_failure_probes": "Calibration, packing, scales, dequantization; unsupported shapes, poor calibration or weak task robustness",
+      "failure_probe_status": "Synthesis; not all probes are source-observed failures",
+      "sources": [
+        "S16",
+        "S17",
+        "S19",
+        "S20"
+      ],
+      "transition_ids": [
+        "BT-02",
+        "BT-05",
+        "BT-06",
+        "BT-32"
+      ],
+      "dataset_property_ids": [
+        "DP-02",
+        "DP-04",
+        "DP-09",
+        "DP-10",
+        "DP-11"
+      ],
+      "protocol_ids": [
+        "QX-09",
+        "QX-16"
+      ],
+      "local_evaluation_status": "not_measured",
+      "universal_speedup": null
+    },
+    {
+      "id": "QO-14",
+      "name": "Weight-and-activation quantization",
+      "preservation_claim": "E",
+      "prerequisites_and_favorable_regime": "Supported low-precision matrix kernels; calibrated activation ranges and appropriate scaling",
+      "quality_effects_and_checks": "Check outliers and domain shifts; algebraic rescaling before rounding does not make quantization exact",
+      "overhead_and_failure_probes": "Calibration, rescaling, casts, outlier paths and fallback; smaller tensors may not repay overhead",
+      "failure_probe_status": "Synthesis; not all probes are source-observed failures",
+      "sources": [
+        "S18",
+        "S19"
+      ],
+      "transition_ids": [
+        "BT-02",
+        "BT-05",
+        "BT-32"
+      ],
+      "dataset_property_ids": [
+        "DP-02",
+        "DP-04",
+        "DP-09",
+        "DP-10",
+        "DP-11"
+      ],
+      "protocol_ids": [
+        "QX-09",
+        "QX-16"
+      ],
+      "local_evaluation_status": "not_measured",
+      "universal_speedup": null
+    },
+    {
+      "id": "QO-15",
+      "name": "KV quantization",
+      "preservation_claim": "E",
+      "prerequisites_and_favorable_regime": "KV capacity or traffic matters; suitable key/value granularity, scales and residual region",
+      "quality_effects_and_checks": "Test long-context retrieval, actual generation, instruction constraints and task quality at each setting",
+      "overhead_and_failure_probes": "Quantize/dequantize, residual cache, metadata; short contexts may not benefit; added batching must be disclosed",
+      "failure_probe_status": "Synthesis; not all probes are source-observed failures",
+      "sources": [
+        "S21"
+      ],
+      "transition_ids": [
+        "BT-06",
+        "BT-07",
+        "BT-09"
+      ],
+      "dataset_property_ids": [
+        "DP-04",
+        "DP-08",
+        "DP-10"
+      ],
+      "protocol_ids": [
+        "QX-10",
+        "QX-16"
+      ],
+      "local_evaluation_status": "not_measured",
+      "universal_speedup": null
+    },
+    {
+      "id": "QO-16",
+      "name": "KV eviction or sparse context",
+      "preservation_claim": "E",
+      "prerequisites_and_favorable_regime": "Task tolerates selective state retention; selection cost justified; complete reference available",
+      "quality_effects_and_checks": "Test instruction order, relevant evidence position, multi-hop tasks, actual trace lengths and answer quality",
+      "overhead_and_failure_probes": "Scoring, gathering and compaction; removed evidence, longer outputs, retries, and low-budget collapse",
+      "failure_probe_status": "Synthesis; not all probes are source-observed failures",
+      "sources": [
+        "S22",
+        "S23"
+      ],
+      "transition_ids": [
+        "BT-06",
+        "BT-07",
+        "BT-09"
+      ],
+      "dataset_property_ids": [
+        "DP-04",
+        "DP-08",
+        "DP-10"
+      ],
+      "protocol_ids": [
+        "QX-10",
+        "QX-16"
+      ],
+      "local_evaluation_status": "not_measured",
+      "universal_speedup": null
+    },
+    {
+      "id": "QO-17",
+      "name": "Exact speculative decoding",
+      "preservation_claim": "D relative to actual target",
+      "prerequisites_and_favorable_regime": "Correct acceptance/correction sampler; adequate accepted work; spare verification parallelism",
+      "quality_effects_and_checks": "Verify distributional assumptions and sampler implementation; quantized target needs separate E gate versus original",
+      "overhead_and_failure_probes": "Draft execution/training, verification, coordination and extra memory; poor acceptance or high load causes slowdowns",
+      "failure_probe_status": "Synthesis; not all probes are source-observed failures",
+      "sources": [
+        "S24",
+        "S25"
+      ],
+      "transition_ids": [
+        "BT-10",
+        "BT-15"
+      ],
+      "dataset_property_ids": [
+        "DP-04",
+        "DP-10",
+        "DP-11"
+      ],
+      "protocol_ids": [
+        "QX-11",
+        "QX-16"
+      ],
+      "local_evaluation_status": "not_measured",
+      "universal_speedup": null
+    },
+    {
+      "id": "QO-18",
+      "name": "Pruning and structured sparsity",
+      "preservation_claim": "E; N only for exploiting existing exact zeros",
+      "prerequisites_and_favorable_regime": "Suitable sparsity pattern, compressed layout, sparse kernels and shapes; recovery if needed",
+      "quality_effects_and_checks": "Evaluate pruned model before and after recovery; perplexity alone is insufficient; retain subgroup checks",
+      "overhead_and_failure_probes": "Pruning/calibration, compression metadata, retraining; dense zero tensors gain nothing; small sparse kernels may lose",
+      "failure_probe_status": "Synthesis; not all probes are source-observed failures",
+      "sources": [
+        "S26",
+        "S27"
+      ],
+      "transition_ids": [
+        "BT-02",
+        "BT-04",
+        "BT-05",
+        "BT-32"
+      ],
+      "dataset_property_ids": [
+        "DP-01",
+        "DP-09"
+      ],
+      "protocol_ids": [
+        "QX-12",
+        "QX-16"
+      ],
+      "local_evaluation_status": "not_measured",
+      "universal_speedup": null
+    },
+    {
+      "id": "QO-19",
+      "name": "LoRA and QLoRA adaptation",
+      "preservation_claim": "E and T",
+      "prerequisites_and_favorable_regime": "Adaptation task supports chosen rank/placement; activation and base-model memory fit",
+      "quality_effects_and_checks": "Test new-task learning and retention; use fair tuning budgets; not equivalent to full-parameter updates",
+      "overhead_and_failure_probes": "Adapter operations, dequantization, rank search, paging and merge; insufficient rank or difficult adaptation can miss target",
+      "failure_probe_status": "Synthesis; not all probes are source-observed failures",
+      "sources": [
+        "S28",
+        "S29"
+      ],
+      "transition_ids": [
+        "BT-18",
+        "BT-21"
+      ],
+      "dataset_property_ids": [
+        "DP-02",
+        "DP-10"
+      ],
+      "protocol_ids": [
+        "QX-13",
+        "QX-16"
+      ],
+      "local_evaluation_status": "not_measured",
+      "universal_speedup": null
+    },
+    {
+      "id": "QO-20",
+      "name": "Distillation and fewer-step diffusion",
+      "preservation_claim": "E and T for preparation",
+      "prerequisites_and_favorable_regime": "Suitable teacher/student or distilled sampler; deployment volume repays preparation",
+      "quality_effects_and_checks": "Check task-specific fidelity, prompt adherence, diversity and rare cases; not teacher-distribution identity",
+      "overhead_and_failure_probes": "Teacher inference, distillation, tuning, fixed encoders/decoders; fewer steps may reduce quality or offer limited total savings",
+      "failure_probe_status": "Synthesis; not all probes are source-observed failures",
+      "sources": [
+        "S30"
+      ],
+      "transition_ids": [
+        "BT-28",
+        "BT-29"
+      ],
+      "dataset_property_ids": [
+        "DP-06",
+        "DP-10"
+      ],
+      "protocol_ids": [
+        "QX-14",
+        "QX-16"
+      ],
+      "local_evaluation_status": "not_measured",
+      "universal_speedup": null
+    },
+    {
+      "id": "QO-21",
+      "name": "Approximate nearest-neighbor retrieval",
+      "preservation_claim": "E; N for separate exhaustive acceleration",
+      "prerequisites_and_favorable_regime": "Index suited to vectors, filters and queries; acceptable recall target; enough queries to amortize build",
+      "quality_effects_and_checks": "Compare to exact search, rare-query recall and downstream task quality; same embedding model and metric",
+      "overhead_and_failure_probes": "Index training/build, memory, updates, host transfer and reranking; high required recall or distribution shift erodes gains",
+      "failure_probe_status": "Synthesis; not all probes are source-observed failures",
+      "sources": [
+        "S31",
+        "S32"
+      ],
+      "transition_ids": [
+        "BT-03",
+        "BT-27"
+      ],
+      "dataset_property_ids": [
+        "DP-02",
+        "DP-03",
+        "DP-08",
+        "DP-10"
+      ],
+      "protocol_ids": [
+        "QX-15",
+        "QX-16"
+      ],
+      "local_evaluation_status": "not_measured",
+      "universal_speedup": null
+    },
+    {
+      "id": "QO-22",
+      "name": "Graph cluster or neighbor sampling",
+      "preservation_claim": "E and T",
+      "prerequisites_and_favorable_regime": "Graph/task supports sampling; locality exploited without leakage; explicit inference policy",
+      "quality_effects_and_checks": "Compare convergence and task metrics by degree/partition; training and evaluation graph semantics fixed",
+      "overhead_and_failure_probes": "Partitioning, sampling, duplicates, gathers; missing cross-cluster information or more training iterations",
+      "failure_probe_status": "Synthesis; not all probes are source-observed failures",
+      "sources": [
+        "S33"
+      ],
+      "transition_ids": [
+        "BT-26"
+      ],
+      "dataset_property_ids": [
+        "DP-01",
+        "DP-02",
+        "DP-05",
+        "DP-08",
+        "DP-10"
+      ],
+      "protocol_ids": [
+        "QX-15",
+        "QX-16"
+      ],
+      "local_evaluation_status": "not_measured",
+      "universal_speedup": null
+    },
+    {
+      "id": "QO-23",
+      "name": "Iterative GP solves and preconditioning",
+      "preservation_claim": "N for target equations; E for resulting predictions",
+      "prerequisites_and_favorable_regime": "Kernel structure, conditioning and preconditioner justify iterations; declared tolerances",
+      "quality_effects_and_checks": "Check solve residuals, posterior means/variances and calibration; finite/stochastic numerics are not exact arithmetic",
+      "overhead_and_failure_probes": "Preconditioner setup, iterations and stochastic probes; poor conditioning or too-loose tolerance harms cost or quality",
+      "failure_probe_status": "Synthesis; not all probes are source-observed failures",
+      "sources": [
+        "S34"
+      ],
+      "transition_ids": [
+        "BT-25"
+      ],
+      "dataset_property_ids": [
+        "DP-10"
+      ],
+      "protocol_ids": [
+        "QX-15",
+        "QX-16"
+      ],
+      "local_evaluation_status": "not_measured",
+      "universal_speedup": null
+    },
+    {
+      "id": "QO-24",
+      "name": "Histogram tree training",
+      "preservation_claim": "E and T",
+      "prerequisites_and_favorable_regime": "Bins capture useful splits; feature semantics preserved; fair hyperparameter budget",
+      "quality_effects_and_checks": "Compare task score and calibration; exact split enumeration does not guarantee superior generalization",
+      "overhead_and_failure_probes": "Quantile/bin construction, histogram memory and tuning; coarse bins can hide predictive thresholds",
+      "failure_probe_status": "Synthesis; not all probes are source-observed failures",
+      "sources": [
+        "S35"
+      ],
+      "transition_ids": [
+        "BT-24"
+      ],
+      "dataset_property_ids": [
+        "DP-01",
+        "DP-02",
+        "DP-03",
+        "DP-10"
+      ],
+      "protocol_ids": [
+        "QX-15",
+        "QX-16"
+      ],
+      "local_evaluation_status": "not_measured",
+      "universal_speedup": null
+    }
+  ]
+}

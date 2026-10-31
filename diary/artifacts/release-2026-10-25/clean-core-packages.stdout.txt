@@ -1,0 +1,3 @@
+hardware-benchmark @ file:///<repo>/benchmark_results/release-2026-10-25/source-snapshot
+numpy==2.5.4
+psutil==7.2.2

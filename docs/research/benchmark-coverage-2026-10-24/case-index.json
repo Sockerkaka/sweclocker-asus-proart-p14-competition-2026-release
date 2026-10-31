@@ -1,0 +1,172 @@
+[
+  {
+    "id": "CC-01",
+    "module_id": "BC-00",
+    "name": "Dispatch and materialization",
+    "contrast": "Small operation chain versus supported fused/captured path; same outputs",
+    "primary_output": "Completed latency, host gaps, kernel count, setup cost",
+    "status": "proposed_not_benchmarked",
+    "measured_cost_s": null,
+    "validated_coverage": null
+  },
+  {
+    "id": "CC-02",
+    "module_id": "BC-00",
+    "name": "Dense reuse and layout",
+    "contrast": "Projection row count, neighboring alignment and stride variants",
+    "primary_output": "Time, effective work rate, kernel choice and reorders",
+    "status": "proposed_not_benchmarked",
+    "measured_cost_s": null,
+    "validated_coverage": null
+  },
+  {
+    "id": "CC-03",
+    "module_id": "BC-00",
+    "name": "Residency and transfer",
+    "contrast": "Same tensors device-resident versus application input/output boundary",
+    "primary_output": "Both elapsed times, transfer evidence and peak memory",
+    "status": "proposed_not_benchmarked",
+    "measured_cost_s": null,
+    "validated_coverage": null
+  },
+  {
+    "id": "CC-04",
+    "module_id": "BC-00",
+    "name": "Compilation and placement",
+    "contrast": "Cold/warm and new shape; strict target versus declared hybrid",
+    "primary_output": "Compile events, actual placement, failures and first result",
+    "status": "proposed_not_benchmarked",
+    "measured_cost_s": null,
+    "validated_coverage": null
+  },
+  {
+    "id": "CC-05",
+    "module_id": "BC-01",
+    "name": "Prefill",
+    "contrast": "Short versus long prompt and batch variation",
+    "primary_output": "Prefill latency, useful input tokens/s and temporary memory",
+    "status": "proposed_not_benchmarked",
+    "measured_cost_s": null,
+    "validated_coverage": null
+  },
+  {
+    "id": "CC-06",
+    "module_id": "BC-01",
+    "name": "Incremental decode",
+    "contrast": "Fixed generated length at two initial context lengths",
+    "primary_output": "First-token and per-step latency, state size and phase profile",
+    "status": "proposed_not_benchmarked",
+    "measured_cost_s": null,
+    "validated_coverage": null
+  },
+  {
+    "id": "CC-07",
+    "module_id": "BC-01",
+    "name": "KV pressure",
+    "contrast": "Batch/context sweep with same checkpoint and cache precision",
+    "primary_output": "Feasibility boundary, allocation/offload behavior and throughput",
+    "status": "proposed_not_benchmarked",
+    "measured_cost_s": null,
+    "validated_coverage": null
+  },
+  {
+    "id": "CC-08",
+    "module_id": "BC-01",
+    "name": "Dense training execution",
+    "contrast": "Fixed small decoder, microbatch/length sweep, complete update",
+    "primary_output": "Forward/backward/update times, peak memory and gradient checks",
+    "status": "proposed_not_benchmarked",
+    "measured_cost_s": null,
+    "validated_coverage": null
+  },
+  {
+    "id": "CC-09",
+    "module_id": "BC-02",
+    "name": "Resident convolutional inference",
+    "contrast": "Batch and spatial-shape sweep with fixed architecture",
+    "primary_output": "Latency, convolution path, workspace and output checks",
+    "status": "proposed_not_benchmarked",
+    "measured_cost_s": null,
+    "validated_coverage": null
+  },
+  {
+    "id": "CC-10",
+    "module_id": "BC-02",
+    "name": "Image input pipeline",
+    "contrast": "Same logical pixels from tensors versus lossless encoded files",
+    "primary_output": "Loading/decode time, accelerator idle time and application latency",
+    "status": "proposed_not_benchmarked",
+    "measured_cost_s": null,
+    "validated_coverage": null
+  },
+  {
+    "id": "CC-11",
+    "module_id": "BC-02",
+    "name": "Convolutional training execution",
+    "contrast": "Microbatch sweep with fixed update semantics",
+    "primary_output": "Step breakdown, activation memory and gradient/update checks",
+    "status": "proposed_not_benchmarked",
+    "measured_cost_s": null,
+    "validated_coverage": null
+  },
+  {
+    "id": "CC-12",
+    "module_id": "BC-03",
+    "name": "Uniform embedding access",
+    "contrast": "Table cardinality sweep, then batching at fixed total lookup count",
+    "primary_output": "Lookup/reduction latency, table bytes and memory behavior",
+    "status": "proposed_not_benchmarked",
+    "measured_cost_s": null,
+    "validated_coverage": null
+  },
+  {
+    "id": "CC-13",
+    "module_id": "BC-03",
+    "name": "Skewed embedding access",
+    "contrast": "Same table and lookup count, changed hot-set distribution",
+    "primary_output": "Locality sensitivity, cache evidence and tail latency",
+    "status": "proposed_not_benchmarked",
+    "measured_cost_s": null,
+    "validated_coverage": null
+  },
+  {
+    "id": "CC-14",
+    "module_id": "BC-04",
+    "name": "Natural graph pipeline",
+    "contrast": "Sampling plus compute versus precomputed same neighborhoods",
+    "primary_output": "Sampling, feature movement, aggregation and task-anchor outputs",
+    "status": "proposed_not_benchmarked",
+    "measured_cost_s": null,
+    "validated_coverage": null
+  },
+  {
+    "id": "CC-15",
+    "module_id": "BC-04",
+    "name": "Degree imbalance",
+    "contrast": "Synthetic balanced versus heavy-tailed graphs with matched nodes/edges",
+    "primary_output": "Aggregation latency, load imbalance and correctness",
+    "status": "proposed_not_benchmarked",
+    "measured_cost_s": null,
+    "validated_coverage": null
+  },
+  {
+    "id": "CC-16",
+    "module_id": "BC-05",
+    "name": "Histogram construction and fitting",
+    "contrast": "Fixed algorithm; feature/bin/depth or sparsity contrast",
+    "primary_output": "Build/fit breakdown, histogram memory and validation metric",
+    "status": "proposed_not_benchmarked",
+    "measured_cost_s": null,
+    "validated_coverage": null
+  },
+  {
+    "id": "CC-17",
+    "module_id": "BC-05",
+    "name": "Tree prediction",
+    "contrast": "Same fitted trees; small and bulk query batches",
+    "primary_output": "Traversal latency, throughput, branch behavior and output agreement",
+    "status": "proposed_not_benchmarked",
+    "measured_cost_s": null,
+    "validated_coverage": null
+  }
+]

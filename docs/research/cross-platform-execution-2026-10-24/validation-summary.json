@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "research_date": "2026-10-24",
+  "source_count": 34,
+  "route_count": 16,
+  "experiment_count": 16,
+  "local_links_checked": 17,
+  "word_counts": {
+    "capability-matrix.md": 1554,
+    "evidence-ledger.md": 1160,
+    "README.md": 297,
+    "report.md": 3663,
+    "testing-tracks.md": 2235
+  },
+  "checks": [
+    "JSON parsing",
+    "unique IDs and expected counts",
+    "source-reference integrity",
+    "local file links",
+    "track identifiers",
+    "unmeasured status and null observations",
+    "synthetic example arithmetic"
+  ],
+  "not_validated": [
+    "external source truth or ongoing availability",
+    "hardware capability",
+    "benchmark measurements",
+    "statistical power",
+    "complete execution-record schema"
+  ]
+}
